@@ -1,0 +1,54 @@
+{
+  "workId": "wu-yi-xiang",
+  "pronunciationNotes": [
+    {
+      "text": "「夕陽斜」的「斜」主讀 ㄒㄧㄝˊ；古詩詞押韻時亦可讀作 ㄒㄧㄚˊ。",
+      "candidateNumber": 27,
+      "enabled": true,
+      "reviewStatus": "local-display-approved-publication-pending",
+      "originalText": "「夕陽斜」的「斜」主讀 ㄒㄧㄝˊ，表示西斜；傳統詩歌押韻時也有讀作 ㄒㄧㄚˊ 的情況。",
+      "sourceRecord": {
+        "code": "決",
+        "basis": "媽媽確認的特殊顯示規格。"
+      }
+    },
+    {
+      "text": "「堂前燕」的「燕」讀 ㄧㄢˋ，指燕子。",
+      "candidateNumber": 28,
+      "enabled": true,
+      "reviewStatus": "local-display-approved-publication-pending",
+      "sourceRecord": {
+        "code": "簡",
+        "dictionaryEntryId": "41896",
+        "basis": "媽媽本次施工單提供的教育部詞條識別碼；作字詞音義及語境核對依據，不宣稱詞條直接引用本詩。"
+      }
+    }
+  ],
+  "lineGroups": [
+    2
+  ],
+  "schoolTranslation": {
+    "label": "教材版語意",
+    "paragraphs": [
+      "朱雀橋邊野草開滿了花，烏衣巷口，只見夕陽斜掛；往昔王、謝兩望族堂前的燕子，如今已飛入平常老百姓的家。"
+    ],
+    "lineGroups": [
+      2
+    ]
+  },
+  "childExplanation": {
+    "label": "姐姐版淺白解說",
+    "version": "1.0",
+    "paragraphs": [
+      "昔日繁華的地方，如今長滿野草，只有夕陽斜照。從前在富貴人家屋簷下築巢的燕子，如今飛進普通百姓的家，讓人感受到時代的變化。"
+    ],
+    "lineGroups": [
+      2
+    ]
+  },
+  "contentReview": {
+    "textbook": "2026-12-07 已與媽媽本次提供的四張完整 G4 教材原圖逐字終核篇名、作者、原文、標點及教材語意；未發現轉錄錯誤，保留已核准教材版本及三處作者校訂。對應原圖：codex-clipboard-182a995a-688e-4b80-8ff8-21f03f09cc2d.png",
+    "childExplanation": "媽媽本次提供的十八篇施工內容，已逐字匯入，本機待驗收。",
+    "pronunciationNotes": "38 筆候選完整保留；依媽媽最終施工單本機啟用 36 筆，屬、翰兩筆停用，未正式發布。"
+  }
+}

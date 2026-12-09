@@ -13,7 +13,9 @@ function restoreList(saved){requestAnimationFrame(()=>requestAnimationFrame(()=>
 function chapterNavigation(w,view){
  const id=view+'-chapter-nav';
  $(id)?.remove();$(id+'-bottom')?.remove();
- const baseGroup=works.find(g=>g.children?.some(c=>c.id===w.id));
+ const g4List=view==='reading'&&['4','all'].includes(gradeSelection)?library?.publishedCurricula.find(c=>c.id==='g4-poetry-year-pending'):null;
+ const g4Reading=Boolean(g4List?.items.some(item=>item.workId===w.id));
+ const baseGroup=g4Reading?{id:'g4-poetry-reading',children:[...g4List.items].sort((a,b)=>a.order-b.order).map(item=>({...works.find(work=>work.id===item.workId),sortOrder:item.order}))}:works.find(g=>g.children?.some(c=>c.id===w.id));
  if(!baseGroup)return;
  const group={...baseGroup,children:selectedLunyuChildren(baseGroup,library?.academicYear,gradeSelection)};
  const n=chapterNeighbors(group,w.id),boxes=[];
@@ -41,9 +43,9 @@ function chapterNavigation(w,view){
  for(const position of positions){
   const box=el('nav',undefined,'chapter-navigation');
   box.id=id+(position==='bottom'?'-bottom':'');
-  box.setAttribute('aria-label',position==='bottom'?'底部章句導覽':'章句導覽');
-  box.append(el('span',group.id==='lunyu'?`${w.title}／已選 ${n.total} 則`:`第 ${n.index+1} 則／共 ${n.total} 則`));
-  for(const [label,target] of [['上一則',n.previous],['下一則',n.next]]){
+  box.setAttribute('aria-label',g4Reading?'古詩篇目導覽':position==='bottom'?'底部章句導覽':'章句導覽');
+  box.append(el('span',g4Reading?`第 ${n.index+1} 篇／共 ${n.total} 篇`:group.id==='lunyu'?`${w.title}／已選 ${n.total} 則`:`第 ${n.index+1} 則／共 ${n.total} 則`));
+  for(const [label,target] of [[g4Reading?'上一篇':'上一則',n.previous],[g4Reading?'下一篇':'下一則',n.next]]){
    const button=el('button',label);button.disabled=!target;
    button.onclick=()=>requestSwitch(target,box);box.append(button);
   }

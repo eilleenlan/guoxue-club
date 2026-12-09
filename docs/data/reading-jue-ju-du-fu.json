@@ -1,0 +1,66 @@
+{
+  "workId": "jue-ju-du-fu",
+  "pronunciationNotes": [
+    {
+      "text": "「一行白鷺」的「行」讀 ㄏㄤˊ，表示一列。",
+      "candidateNumber": 16,
+      "enabled": true,
+      "reviewStatus": "local-display-approved-publication-pending",
+      "sourceRecord": {
+        "code": "簡",
+        "dictionaryEntryId": "19765",
+        "basis": "媽媽本次施工單提供的教育部詞條識別碼；作字詞音義及語境核對依據，不宣稱詞條直接引用本詩。"
+      }
+    },
+    {
+      "text": "「門泊」的「泊」讀 ㄅㄛˊ，表示船停靠。",
+      "candidateNumber": 17,
+      "enabled": true,
+      "reviewStatus": "local-display-approved-publication-pending",
+      "sourceRecord": {
+        "code": "簡",
+        "dictionaryEntryId": "166",
+        "basis": "媽媽本次施工單提供的教育部詞條識別碼；作字詞音義及語境核對依據，不宣稱詞條直接引用本詩。"
+      }
+    },
+    {
+      "candidateNumber": 37,
+      "character": "鷺",
+      "text": "「白鷺」的「鷺」讀 ㄌㄨˋ。",
+      "enabled": true,
+      "reviewStatus": "local-display-approved-publication-pending",
+      "sourceRecord": {
+        "code": "簡",
+        "dictionaryEntryId": "15383",
+        "basis": "媽媽本次施工單提供的教育部詞條識別碼；作字詞音義及語境核對依據，不宣稱詞條直接引用本詩。"
+      }
+    }
+  ],
+  "lineGroups": [
+    2
+  ],
+  "schoolTranslation": {
+    "label": "教材版語意",
+    "paragraphs": [
+      "兩隻黃鸝在翠綠的柳枝間鳴叫，一行白鷺向湛藍的高空里飛翔。坐在窗前可以看見西嶺千年不化的積雪，門口停泊著萬里之外東吳開來的船。"
+    ],
+    "lineGroups": [
+      2
+    ]
+  },
+  "childExplanation": {
+    "label": "姐姐版淺白解說",
+    "version": "1.0",
+    "paragraphs": [
+      "黃鸝在翠綠的柳樹間歌唱，白鷺排成一列飛向藍天。窗外是積雪的遠山，門前停著遠方來的船隻，像一幅色彩鮮明的風景畫。"
+    ],
+    "lineGroups": [
+      2
+    ]
+  },
+  "contentReview": {
+    "textbook": "2026-12-07 已與媽媽本次提供的四張完整 G4 教材原圖逐字終核篇名、作者、原文、標點及教材語意；未發現轉錄錯誤，保留已核准教材版本及三處作者校訂。對應原圖：codex-clipboard-546621bd-4a96-4494-8cd0-56a69cb27415.png",
+    "childExplanation": "媽媽本次提供的十八篇施工內容，已逐字匯入，本機待驗收。",
+    "pronunciationNotes": "38 筆候選完整保留；依媽媽最終施工單本機啟用 36 筆，屬、翰兩筆停用，未正式發布。"
+  }
+}

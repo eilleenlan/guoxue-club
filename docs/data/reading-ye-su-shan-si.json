@@ -1,0 +1,45 @@
+{
+  "workId": "ye-su-shan-si",
+  "pronunciationNotes": [
+    {
+      "scope": "title",
+      "character": "宿",
+      "text": "「宿」讀 ㄙㄨˋ，表示過夜。",
+      "candidateNumber": 11,
+      "enabled": true,
+      "reviewStatus": "local-display-approved-publication-pending",
+      "sourceRecord": {
+        "code": "簡",
+        "dictionaryEntryId": "39040",
+        "basis": "媽媽本次施工單提供的教育部詞條識別碼；作字詞音義及語境核對依據，不宣稱詞條直接引用本詩。"
+      }
+    }
+  ],
+  "lineGroups": [
+    2
+  ],
+  "schoolTranslation": {
+    "label": "教材版語意",
+    "paragraphs": [
+      "這座高聳的樓一定有一百尺那麼高吧！站在這高樓上，仿佛只要一伸出手，就可以摘到天上的星星。在這麼高的地方，我不由得放低音量，只因為害怕會驚動了天上的神仙們！"
+    ],
+    "lineGroups": [
+      2
+    ]
+  },
+  "childExplanation": {
+    "label": "姐姐版淺白解說",
+    "version": "1.0",
+    "paragraphs": [
+      "山上的寺院高得彷彿伸手就能摘到星星。詩人甚至不敢大聲說話，怕驚動天上的神仙。這是用誇張的方式形容寺院非常高。"
+    ],
+    "lineGroups": [
+      2
+    ]
+  },
+  "contentReview": {
+    "textbook": "2026-12-07 已與媽媽本次提供的四張完整 G4 教材原圖逐字終核篇名、作者、原文、標點及教材語意；未發現轉錄錯誤，保留已核准教材版本及三處作者校訂。對應原圖：codex-clipboard-981acff3-3496-417f-8a03-f86d9d6bd118.png",
+    "childExplanation": "媽媽本次提供的十八篇施工內容，已逐字匯入，本機待驗收。",
+    "pronunciationNotes": "38 筆候選完整保留；依媽媽最終施工單本機啟用 36 筆，屬、翰兩筆停用，未正式發布。"
+  }
+}

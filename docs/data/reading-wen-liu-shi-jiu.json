@@ -1,0 +1,54 @@
+{
+  "workId": "wen-liu-shi-jiu",
+  "pronunciationNotes": [
+    {
+      "text": "「綠螘」的「螘」：整詞讀 ㄌㄨˋ ㄧˇ，形容新酒表面的小泡沫；「螘」同「蟻」。",
+      "candidateNumber": 14,
+      "enabled": true,
+      "reviewStatus": "local-display-approved-publication-pending",
+      "sourceRecord": {
+        "code": "重",
+        "dictionaryEntryId": "66056",
+        "basis": "媽媽本次施工單提供的教育部詞條識別碼；作字詞音義及語境核對依據，不宣稱詞條直接引用本詩。"
+      }
+    },
+    {
+      "text": "「醅」讀 ㄆㄟ，指未過濾的酒。",
+      "candidateNumber": 15,
+      "enabled": true,
+      "reviewStatus": "local-display-approved-publication-pending",
+      "sourceRecord": {
+        "code": "簡",
+        "dictionaryEntryId": "2601",
+        "basis": "媽媽本次施工單提供的教育部詞條識別碼；作字詞音義及語境核對依據，不宣稱詞條直接引用本詩。"
+      }
+    }
+  ],
+  "lineGroups": [
+    2
+  ],
+  "schoolTranslation": {
+    "label": "教材版語意",
+    "paragraphs": [
+      "我家新釀的米酒還沒過濾，表面泛起一層綠泡，香味四溢。用紅泥燒製的燙酒壺，已經準備好了，天色漸暗，即將下雪，能否留下來共飲一杯酒。"
+    ],
+    "lineGroups": [
+      2
+    ]
+  },
+  "childExplanation": {
+    "label": "姐姐版淺白解說",
+    "version": "1.1",
+    "paragraphs": [
+      "新釀的米酒還沒有過濾，酒面浮著細小的綠色泡沫，紅泥小火爐也已經準備好了。傍晚眼看就要下雪了，詩人邀請朋友來一起喝杯酒。"
+    ],
+    "lineGroups": [
+      2
+    ]
+  },
+  "contentReview": {
+    "textbook": "2026-12-07 已與媽媽本次提供的四張完整 G4 教材原圖逐字終核篇名、作者、原文、標點及教材語意；未發現轉錄錯誤，保留已核准教材版本及三處作者校訂。對應原圖：codex-clipboard-546621bd-4a96-4494-8cd0-56a69cb27415.png",
+    "childExplanation": "媽媽本次提供的十八篇施工內容，已逐字匯入，本機待驗收。",
+    "pronunciationNotes": "38 筆候選完整保留；依媽媽最終施工單本機啟用 36 筆，屬、翰兩筆停用，未正式發布。"
+  }
+}

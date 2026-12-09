@@ -1,0 +1,55 @@
+{
+  "workId": "liang-zhou-ci-wang-han",
+  "pronunciationNotes": [
+    {
+      "scope": "author",
+      "character": "翰",
+      "text": "「翰」讀 ㄏㄢˋ。",
+      "candidateNumber": 29,
+      "enabled": false,
+      "reviewStatus": "candidate-unconfirmed",
+      "sourceRecord": {
+        "code": "待",
+        "basis": "尚未完成正式核證，保留候選且不顯示星號。"
+      }
+    },
+    {
+      "text": "「琵琶」的「琶」：整詞讀 ㄆㄧˊ ㄆㄚˊ；亦可輕聲變讀為 ㄆㄧˊ ˙ㄆㄚ。",
+      "candidateNumber": 30,
+      "enabled": true,
+      "reviewStatus": "local-display-approved-publication-pending",
+      "originalText": "「琵琶」的「琶」：整詞讀 ㄆㄧˊ ㄆㄚˊ，也有輕聲變讀 ㄆㄧˊ ˙ㄆㄚ。",
+      "sourceRecord": {
+        "code": "決",
+        "basis": "媽媽確認的特殊顯示規格。"
+      }
+    }
+  ],
+  "lineGroups": [
+    2
+  ],
+  "schoolTranslation": {
+    "label": "教材版語意",
+    "paragraphs": [
+      "夜光杯裡注滿了葡萄美酒，正想要開懷暢飲的時候，馬上的琵琶已響起了催促聲。如果我醉倒在戰場，請你不要見怪，自古以來，出征作戰的又有幾人回來？"
+    ],
+    "lineGroups": [
+      2
+    ]
+  },
+  "childExplanation": {
+    "label": "姐姐版淺白解說",
+    "version": "1.0",
+    "paragraphs": [
+      "精美的夜光杯盛著葡萄美酒，正要舉杯暢飲，琵琶聲便響了起來。即使醉倒在戰場，也請不要取笑，因為自古出征的戰士，又有多少人能平安回來呢？"
+    ],
+    "lineGroups": [
+      2
+    ]
+  },
+  "contentReview": {
+    "textbook": "2026-12-07 已與媽媽本次提供的四張完整 G4 教材原圖逐字終核篇名、作者、原文、標點及教材語意；未發現轉錄錯誤，保留已核准教材版本及三處作者校訂。對應原圖：codex-clipboard-b5e140c4-7e26-454c-8a65-b0718163a5cd.png",
+    "childExplanation": "媽媽本次提供的十八篇施工內容，已逐字匯入，本機待驗收。",
+    "pronunciationNotes": "38 筆候選完整保留；依媽媽最終施工單本機啟用 36 筆，屬、翰兩筆停用，未正式發布。"
+  }
+}

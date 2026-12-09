@@ -1,0 +1,65 @@
+{
+  "workId": "za-shi-wang-wei",
+  "pronunciationNotes": [
+    {
+      "text": "「應知」的「應」讀 ㄧㄥ，表示想必。",
+      "candidateNumber": 1,
+      "enabled": true,
+      "reviewStatus": "local-display-approved-publication-pending",
+      "sourceRecord": {
+        "code": "簡",
+        "dictionaryEntryId": "42407",
+        "basis": "媽媽本次施工單提供的教育部詞條識別碼；作字詞音義及語境核對依據，不宣稱詞條直接引用本詩。"
+      }
+    },
+    {
+      "text": "「綺窗」的「綺」讀 ㄑㄧˇ，指有花紋裝飾的窗。",
+      "candidateNumber": 2,
+      "enabled": true,
+      "reviewStatus": "local-display-approved-publication-pending",
+      "sourceRecord": {
+        "code": "簡",
+        "dictionaryEntryId": "24638",
+        "basis": "媽媽本次施工單提供的教育部詞條識別碼；作字詞音義及語境核對依據，不宣稱詞條直接引用本詩。"
+      }
+    },
+    {
+      "text": "「著花」的「著」讀 ㄓㄨㄛˊ，指開花。",
+      "candidateNumber": 3,
+      "enabled": true,
+      "reviewStatus": "local-display-approved-publication-pending",
+      "sourceRecord": {
+        "code": "重",
+        "dictionaryEntryId": "118952",
+        "basis": "媽媽本次施工單提供的教育部詞條識別碼；作字詞音義及語境核對依據，不宣稱詞條直接引用本詩。"
+      }
+    }
+  ],
+  "lineGroups": [
+    2
+  ],
+  "schoolTranslation": {
+    "label": "教材版語意",
+    "paragraphs": [
+      "您是剛從我們家鄉來的，一定了解家鄉的人情世態。請問您來的時候，我家雕畫花紋的窗戶前，那一株臘梅花開了沒有？"
+    ],
+    "lineGroups": [
+      2
+    ]
+  },
+  "childExplanation": {
+    "label": "姐姐版淺白解說",
+    "version": "1.0",
+    "paragraphs": [
+      "家鄉來了一位客人，詩人急著向他打聽故鄉的消息，想知道自家窗前的梅花開了沒有。小小的一株梅花，藏著滿滿的思鄉之情。"
+    ],
+    "lineGroups": [
+      2
+    ]
+  },
+  "contentReview": {
+    "textbook": "2026-12-07 已與媽媽本次提供的四張完整 G4 教材原圖逐字終核篇名、作者、原文、標點及教材語意；未發現轉錄錯誤，保留已核准教材版本及三處作者校訂。對應原圖：codex-clipboard-981acff3-3496-417f-8a03-f86d9d6bd118.png",
+    "childExplanation": "媽媽本次提供的十八篇施工內容，已逐字匯入，本機待驗收。",
+    "pronunciationNotes": "38 筆候選完整保留；依媽媽最終施工單本機啟用 36 筆，屬、翰兩筆停用，未正式發布。"
+  }
+}

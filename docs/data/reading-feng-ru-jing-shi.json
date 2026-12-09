@@ -1,0 +1,56 @@
+{
+  "workId": "feng-ru-jing-shi",
+  "pronunciationNotes": [
+    {
+      "scope": "author",
+      "character": "參",
+      "text": "「岑參」讀 ㄘㄣˊ ㄕㄣ，整個姓名一起讀。",
+      "candidateNumber": 21,
+      "enabled": true,
+      "reviewStatus": "local-display-approved-publication-pending",
+      "sourceRecord": {
+        "code": "重",
+        "dictionaryEntryId": "141956",
+        "basis": "媽媽本次施工單提供的教育部詞條識別碼；作字詞音義及語境核對依據，不宣稱詞條直接引用本詩。"
+      }
+    },
+    {
+      "text": "「不乾」的「乾」讀 ㄍㄢ，表示眼淚還沒乾。",
+      "candidateNumber": 22,
+      "enabled": true,
+      "reviewStatus": "local-display-approved-publication-pending",
+      "sourceRecord": {
+        "code": "簡",
+        "dictionaryEntryId": "16341",
+        "basis": "媽媽本次施工單提供的教育部詞條識別碼；作字詞音義及語境核對依據，不宣稱詞條直接引用本詩。"
+      }
+    }
+  ],
+  "lineGroups": [
+    2
+  ],
+  "schoolTranslation": {
+    "label": "教材版語意",
+    "paragraphs": [
+      "東望家鄉的路又遠又長，思念家鄉的淚水溼了袖子流不完；在馬上與你相遇卻沒有紙筆，請你轉告我的家人我平安無恙。"
+    ],
+    "lineGroups": [
+      2
+    ]
+  },
+  "childExplanation": {
+    "label": "姐姐版淺白解說",
+    "version": "1.0",
+    "paragraphs": [
+      "詩人離家很遠，思念家人，眼淚沾溼了衣袖。途中遇見要回京城的人，卻沒有紙筆寫信，只好請對方替自己向家人報平安。"
+    ],
+    "lineGroups": [
+      2
+    ]
+  },
+  "contentReview": {
+    "textbook": "2026-12-07 已與媽媽本次提供的四張完整 G4 教材原圖逐字終核篇名、作者、原文、標點及教材語意；未發現轉錄錯誤，保留已核准教材版本及三處作者校訂。對應原圖：codex-clipboard-182a995a-688e-4b80-8ff8-21f03f09cc2d.png",
+    "childExplanation": "媽媽本次提供的十八篇施工內容，已逐字匯入，本機待驗收。",
+    "pronunciationNotes": "38 筆候選完整保留；依媽媽最終施工單本機啟用 36 筆，屬、翰兩筆停用，未正式發布。"
+  }
+}

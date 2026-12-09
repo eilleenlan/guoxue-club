@@ -1316,7 +1316,8 @@
         "confirmedAt": "2026-10-30",
         "source": "011-A圖片第1張，第1首",
         "notes": "本機核對候選，尚待總控室驗收。"
-      }
+      },
+      "readingSupport": true
     },
     {
       "id": "niao-ming-jian",
@@ -1335,7 +1336,8 @@
         "confirmedAt": "2026-10-30",
         "source": "011-A圖片第1張，第2首",
         "notes": "本機核對候選，尚待總控室驗收。"
-      }
+      },
+      "readingSupport": true
     },
     {
       "id": "chun-xiao",
@@ -1354,7 +1356,8 @@
         "confirmedAt": "2026-10-30",
         "source": "011-A圖片第1張，第3首",
         "notes": "本機核對候選，尚待總控室驗收。"
-      }
+      },
+      "readingSupport": true
     },
     {
       "id": "qiu-ye-ji-qiu-yuan-wai",
@@ -1373,7 +1376,8 @@
         "confirmedAt": "2026-10-30",
         "source": "011-A圖片第1張，第4首",
         "notes": "本機核對候選，尚待總控室驗收。"
-      }
+      },
+      "readingSupport": true
     },
     {
       "id": "ye-su-shan-si",
@@ -1392,7 +1396,8 @@
         "confirmedAt": "2026-10-30",
         "source": "011-A圖片第1張，第5首",
         "notes": "本機核對候選，尚待總控室驗收。"
-      }
+      },
+      "readingSupport": true
     },
     {
       "id": "xin-jia-niang",
@@ -1411,7 +1416,8 @@
         "confirmedAt": "2026-10-30",
         "source": "011-A圖片第2張，第6首",
         "notes": "本機核對候選，尚待總控室驗收。"
-      }
+      },
+      "readingSupport": true
     },
     {
       "id": "wen-liu-shi-jiu",
@@ -1430,7 +1436,8 @@
         "confirmedAt": "2026-10-30",
         "source": "011-A圖片第2張，第7首",
         "notes": "使用者確認圖片第二字為螘。"
-      }
+      },
+      "readingSupport": true
     },
     {
       "id": "jue-ju-du-fu",
@@ -1449,7 +1456,8 @@
         "confirmedAt": "2026-10-30",
         "source": "011-A圖片第2張，第8首",
         "notes": "本機核對候選，尚待總控室驗收。"
-      }
+      },
+      "readingSupport": true
     },
     {
       "id": "song-meng-hao-ran-zhi-guang-ling",
@@ -1468,7 +1476,8 @@
         "confirmedAt": "2026-10-30",
         "source": "011-A圖片第2張，第9首",
         "notes": "本機核對候選，尚待總控室驗收。"
-      }
+      },
+      "readingSupport": true
     },
     {
       "id": "hui-xiang-ou-shu",
@@ -1487,7 +1496,8 @@
         "confirmedAt": "2026-10-30",
         "source": "011-A圖片第2張，第10首",
         "notes": "本機核對候選，尚待總控室驗收。"
-      }
+      },
+      "readingSupport": true
     },
     {
       "id": "feng-qiao-ye-bo",
@@ -1506,12 +1516,13 @@
         "confirmedAt": "2026-10-30",
         "source": "011-A圖片第3張，第11首",
         "notes": "本機核對候選，尚待總控室驗收。"
-      }
+      },
+      "readingSupport": true
     },
     {
       "id": "feng-ru-jing-shi",
       "title": "逢入京使",
-      "author": "曾參",
+      "author": "岑參",
       "category": "poem",
       "status": "verified",
       "tags": [],
@@ -1527,7 +1538,9 @@
         "notes": "依使用者指示保留圖片作者，另列校訂附註。"
       },
       "correctedAuthor": "岑參",
-      "authorNote": "應為岑參"
+      "authorNote": "應為岑參",
+      "readingSupport": true,
+      "textbookAuthorOriginal": "曾參"
     },
     {
       "id": "chu-sai-wang-zhi-huan",
@@ -1546,7 +1559,8 @@
         "confirmedAt": "2026-10-30",
         "source": "011-A圖片第3張，第13首",
         "notes": "保留教材篇名出塞與作者王之渙，待篇名核對，不自行改名或合併。"
-      }
+      },
+      "readingSupport": true
     },
     {
       "id": "jiu-yue-jiu-ri-yi-shan-dong-xiong-di",
@@ -1565,12 +1579,13 @@
         "confirmedAt": "2026-10-30",
         "source": "011-A圖片第3張，第14首",
         "notes": "本機核對候選，尚待總控室驗收。"
-      }
+      },
+      "readingSupport": true
     },
     {
       "id": "wu-yi-xiang",
       "title": "烏衣巷",
-      "author": "賈島",
+      "author": "劉禹錫",
       "category": "poem",
       "status": "verified",
       "tags": [],
@@ -1586,7 +1601,9 @@
         "notes": "依使用者指示保留圖片作者，另列校訂附註。"
       },
       "correctedAuthor": "劉禹錫",
-      "authorNote": "應為劉禹錫"
+      "authorNote": "應為劉禹錫",
+      "readingSupport": true,
+      "textbookAuthorOriginal": "賈島"
     },
     {
       "id": "liang-zhou-ci-wang-han",
@@ -1605,7 +1622,8 @@
         "confirmedAt": "2026-10-30",
         "source": "011-A圖片第4張，第16首",
         "notes": "本機核對候選，尚待總控室驗收。"
-      }
+      },
+      "readingSupport": true
     },
     {
       "id": "chi-bi",
@@ -1624,7 +1642,8 @@
         "confirmedAt": "2026-10-30",
         "source": "011-A圖片第4張，第17首",
         "notes": "本機核對候選，尚待總控室驗收。"
-      }
+      },
+      "readingSupport": true
     },
     {
       "id": "cong-jun-xing",
@@ -1643,7 +1662,8 @@
         "confirmedAt": "2026-10-30",
         "source": "011-A圖片第4張，第18首",
         "notes": "本機核對候選，尚待總控室驗收。"
-      }
+      },
+      "readingSupport": true
     },
     {
       "id": "si-shi-du-shu-le-chun",

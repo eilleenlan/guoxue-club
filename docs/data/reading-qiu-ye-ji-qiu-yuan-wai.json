@@ -1,0 +1,79 @@
+{
+  "workId": "qiu-ye-ji-qiu-yuan-wai",
+  "pronunciationNotes": [
+    {
+      "scope": "author",
+      "character": "韋",
+      "text": "「韋」讀 ㄨㄟˊ，是姓氏；韋應物完整姓名讀 ㄨㄟˊ ㄧㄥˋ ㄨˋ。",
+      "candidateNumber": 7,
+      "enabled": true,
+      "reviewStatus": "local-display-approved-publication-pending",
+      "sourceRecord": {
+        "code": "重",
+        "dictionaryEntryId": "160814",
+        "basis": "媽媽本次施工單提供的教育部詞條識別碼；作字詞音義及語境核對依據，不宣稱詞條直接引用本詩。"
+      }
+    },
+    {
+      "text": "「屬秋夜」的「屬」暫列 ㄓㄨˇ，句中表示適逢秋夜。",
+      "candidateNumber": 8,
+      "enabled": false,
+      "reviewStatus": "candidate-unconfirmed",
+      "sourceRecord": {
+        "code": "待",
+        "basis": "尚未完成正式核證，保留候選且不顯示星號。"
+      }
+    },
+    {
+      "text": "「應未眠」的「應」讀 ㄧㄥ，表示推想。",
+      "candidateNumber": 9,
+      "enabled": true,
+      "reviewStatus": "local-display-approved-publication-pending",
+      "sourceRecord": {
+        "code": "簡",
+        "dictionaryEntryId": "42407",
+        "basis": "媽媽本次施工單提供的教育部詞條識別碼；作字詞音義及語境核對依據，不宣稱詞條直接引用本詩。"
+      }
+    },
+    {
+      "scope": "author",
+      "character": "應",
+      "text": "「韋應物」的「應」讀 ㄧㄥˋ；正文「幽人應未眠」的「應」讀 ㄧㄥ。",
+      "candidateNumber": 10,
+      "enabled": true,
+      "reviewStatus": "local-display-approved-publication-pending",
+      "sourceRecord": {
+        "code": "重",
+        "dictionaryEntryId": "160814",
+        "basis": "媽媽本次施工單提供的教育部詞條識別碼；作字詞音義及語境核對依據，不宣稱詞條直接引用本詩。"
+      }
+    }
+  ],
+  "lineGroups": [
+    2
+  ],
+  "schoolTranslation": {
+    "label": "教材版語意",
+    "paragraphs": [
+      "現在已是秋天的夜裡，我心裡想念著你，此刻我一面散步，一面吟詠著初涼的天氣。我想：空曠的山林已落下松子來了，你是退隱住在山林中的人，在秋夜裡一定有許多思潮起伏，這時候應該還沒有睡覺吧！"
+    ],
+    "lineGroups": [
+      2
+    ]
+  },
+  "childExplanation": {
+    "label": "姐姐版淺白解說",
+    "version": "1.0",
+    "paragraphs": [
+      "在涼爽的秋夜，詩人一邊散步，一邊想念朋友。他想像山中的松果正在落下，猜想朋友此時應該也還沒睡。"
+    ],
+    "lineGroups": [
+      2
+    ]
+  },
+  "contentReview": {
+    "textbook": "2026-12-07 已與媽媽本次提供的四張完整 G4 教材原圖逐字終核篇名、作者、原文、標點及教材語意；未發現轉錄錯誤，保留已核准教材版本及三處作者校訂。對應原圖：codex-clipboard-981acff3-3496-417f-8a03-f86d9d6bd118.png",
+    "childExplanation": "媽媽本次提供的十八篇施工內容，已逐字匯入，本機待驗收。",
+    "pronunciationNotes": "38 筆候選完整保留；依媽媽最終施工單本機啟用 36 筆，屬、翰兩筆停用，未正式發布。"
+  }
+}

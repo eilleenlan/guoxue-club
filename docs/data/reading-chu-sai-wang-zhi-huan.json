@@ -1,0 +1,67 @@
+{
+  "workId": "chu-sai-wang-zhi-huan",
+  "pronunciationNotes": [
+    {
+      "scope": "title",
+      "character": "塞",
+      "text": "「出塞」的「塞」讀 ㄙㄞˋ，指邊塞。",
+      "candidateNumber": 23,
+      "enabled": true,
+      "reviewStatus": "local-display-approved-publication-pending",
+      "sourceRecord": {
+        "code": "簡",
+        "dictionaryEntryId": "38773",
+        "basis": "媽媽本次施工單提供的教育部詞條識別碼；作字詞音義及語境核對依據，不宣稱詞條直接引用本詩。"
+      }
+    },
+    {
+      "text": "「仞」讀 ㄖㄣˋ，是古代長度單位。",
+      "candidateNumber": 24,
+      "enabled": true,
+      "reviewStatus": "local-display-approved-publication-pending",
+      "sourceRecord": {
+        "code": "簡",
+        "dictionaryEntryId": "36235",
+        "basis": "媽媽本次施工單提供的教育部詞條識別碼；作字詞音義及語境核對依據，不宣稱詞條直接引用本詩。"
+      }
+    },
+    {
+      "candidateNumber": 38,
+      "text": "「羌笛」的「笛」：整詞讀 ㄑㄧㄤ ㄉㄧˊ。",
+      "enabled": true,
+      "reviewStatus": "local-display-approved-publication-pending",
+      "sourceRecord": {
+        "code": "重",
+        "dictionaryEntryId": "101633",
+        "basis": "媽媽本次施工單提供的教育部詞條識別碼；作字詞音義及語境核對依據，不宣稱詞條直接引用本詩。"
+      }
+    }
+  ],
+  "lineGroups": [
+    2
+  ],
+  "schoolTranslation": {
+    "label": "教材版語意",
+    "paragraphs": [
+      "黃河遠遠的東流而來，仿佛從白雲間流出。只見一座塞外孤城，矗立在幾千丈的高山之間。離家的士兵何須用羌笛吹奏「折楊柳」那種哀傷的調子呢？那兒地遠天寒，春風是吹不到玉門關的啊！"
+    ],
+    "lineGroups": [
+      2
+    ]
+  },
+  "childExplanation": {
+    "label": "姐姐版淺白解說",
+    "version": "1.0",
+    "paragraphs": [
+      "遠方的黃河、高山和孤城，形成壯闊又荒涼的景象。邊境傳來羌笛吹奏的曲調，讓人想起家鄉。這裡十分偏遠，彷彿連溫暖的春風也吹不到。"
+    ],
+    "lineGroups": [
+      2
+    ]
+  },
+  "contentReview": {
+    "textbook": "2026-12-07 已與媽媽本次提供的四張完整 G4 教材原圖逐字終核篇名、作者、原文、標點及教材語意；未發現轉錄錯誤，保留已核准教材版本及三處作者校訂。對應原圖：codex-clipboard-182a995a-688e-4b80-8ff8-21f03f09cc2d.png",
+    "childExplanation": "媽媽本次提供的十八篇施工內容，已逐字匯入，本機待驗收。",
+    "pronunciationNotes": "38 筆候選完整保留；依媽媽最終施工單本機啟用 36 筆，屬、翰兩筆停用，未正式發布。"
+  }
+}

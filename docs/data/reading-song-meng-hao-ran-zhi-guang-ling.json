@@ -1,0 +1,31 @@
+{
+  "workId": "song-meng-hao-ran-zhi-guang-ling",
+  "pronunciationNotes": [],
+  "lineGroups": [
+    2
+  ],
+  "schoolTranslation": {
+    "label": "教材版語意",
+    "paragraphs": [
+      "老朋友（孟浩然）於黃鶴樓同我辭別後就向東離去。在這春光明媚的三月裡，順江而下前往揚州。遠望著孤船漸行漸遠的帆影，終於還是在青天盡頭處隱沒，這時只見到長江水依舊滔滔不停的向天際奔流。"
+    ],
+    "lineGroups": [
+      2
+    ]
+  },
+  "childExplanation": {
+    "label": "姐姐版淺白解說",
+    "version": "1.0",
+    "paragraphs": [
+      "好朋友孟浩然要搭船前往揚州。詩人一直望著他的船，直到帆影消失在天邊，只剩下長江不停地向遠方流去。"
+    ],
+    "lineGroups": [
+      2
+    ]
+  },
+  "contentReview": {
+    "textbook": "2026-12-07 已與媽媽本次提供的四張完整 G4 教材原圖逐字終核篇名、作者、原文、標點及教材語意；未發現轉錄錯誤，保留已核准教材版本及三處作者校訂。對應原圖：codex-clipboard-546621bd-4a96-4494-8cd0-56a69cb27415.png",
+    "childExplanation": "媽媽本次提供的十八篇施工內容，已逐字匯入，本機待驗收。",
+    "pronunciationNotes": "38 筆候選完整保留；依媽媽最終施工單本機啟用 36 筆，屬、翰兩筆停用，未正式發布。"
+  }
+}

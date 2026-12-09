@@ -1,0 +1,65 @@
+{
+  "workId": "chi-bi",
+  "pronunciationNotes": [
+    {
+      "text": "「戟」讀 ㄐㄧˇ，是古代兵器。",
+      "candidateNumber": 31,
+      "enabled": true,
+      "reviewStatus": "local-display-approved-publication-pending",
+      "sourceRecord": {
+        "code": "簡",
+        "dictionaryEntryId": "21534",
+        "basis": "媽媽本次施工單提供的教育部詞條識別碼；作字詞音義及語境核對依據，不宣稱詞條直接引用本詩。"
+      }
+    },
+    {
+      "text": "「自將磨洗」的「將」讀 ㄐㄧㄤ，指拿起來磨洗。",
+      "candidateNumber": 32,
+      "enabled": true,
+      "reviewStatus": "local-display-approved-publication-pending",
+      "sourceRecord": {
+        "code": "重",
+        "dictionaryEntryId": "6555",
+        "basis": "媽媽本次施工單提供的教育部詞條識別碼；作字詞音義及語境核對依據，不宣稱詞條直接引用本詩。"
+      }
+    },
+    {
+      "text": "「不與周郎便」的「便」讀 ㄅㄧㄢˋ，指有利條件。",
+      "candidateNumber": 33,
+      "enabled": true,
+      "reviewStatus": "local-display-approved-publication-pending",
+      "sourceRecord": {
+        "code": "重",
+        "dictionaryEntryId": "494",
+        "basis": "媽媽本次施工單提供的教育部詞條識別碼；作字詞音義及語境核對依據，不宣稱詞條直接引用本詩。"
+      }
+    }
+  ],
+  "lineGroups": [
+    2
+  ],
+  "schoolTranslation": {
+    "label": "教材版語意",
+    "paragraphs": [
+      "折斷的鐵戟沉在水底，還沒被銷毀掉；經過又洗又磨，發現是赤壁之戰留下的遺物。假如東風不幫助周瑜，恐怕會是曹操取勝，二喬就會被關進銅雀臺了。"
+    ],
+    "lineGroups": [
+      2
+    ]
+  },
+  "childExplanation": {
+    "label": "姐姐版淺白解說",
+    "version": "1.0",
+    "paragraphs": [
+      "詩人發現一支埋在沙中的斷戟，磨洗後認出是前朝的兵器。他想，如果當年沒有東風幫助周瑜，戰敗的可能就是東吳，連二喬也可能被曹操擄走。"
+    ],
+    "lineGroups": [
+      2
+    ]
+  },
+  "contentReview": {
+    "textbook": "2026-12-07 已與媽媽本次提供的四張完整 G4 教材原圖逐字終核篇名、作者、原文、標點及教材語意；未發現轉錄錯誤，保留已核准教材版本及三處作者校訂。對應原圖：codex-clipboard-b5e140c4-7e26-454c-8a65-b0718163a5cd.png",
+    "childExplanation": "媽媽本次提供的十八篇施工內容，已逐字匯入，本機待驗收。",
+    "pronunciationNotes": "38 筆候選完整保留；依媽媽最終施工單本機啟用 36 筆，屬、翰兩筆停用，未正式發布。"
+  }
+}

@@ -65,7 +65,7 @@ export async function renderReadingSupport(work){
    data.schoolTranslation.paragraphs=[work.explanation];
   }
   if(version!==renderVersion)return;if(data.workId!==work.id)throw Error('閱讀資料篇目不符');const aligned=data.zhuyin?alignReadingZhuyin(work.text,data):[...work.text].map(text=>({text,reading:null}));
-  const readingNotes=(data.zhuyin?.notes??data.pronunciationNotes??[]).filter(note=>typeof note?.text==='string'&&note.text.trim());
+  const readingNotes=(data.zhuyin?.notes??data.pronunciationNotes??[]).filter(note=>note?.enabled!==false&&typeof note?.text==='string'&&note.text.trim());
   label.hidden=!data.zhuyin;
   if(data.schoolTranslation){const legacy=document.getElementById('reading-explanation');if(legacy)legacy.hidden=true;}
   const anchors=new Map();for(const anchor of locateReadingNotes(work.text,readingNotes)){const notes=anchors.get(anchor.offset)??[];notes.push(anchor.noteIndex);anchors.set(anchor.offset,notes);}
