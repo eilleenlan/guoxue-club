@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "workId": "si-shi-du-shu-le-dong",
+  "lineGroups": [
+    4
+  ],
+  "schoolTranslation": {
+    "label": "教材詳實語譯",
+    "paragraphs": [
+      "樹葉飄落，河水乾涸，群山一片枯萎的景象。這時候，我也遠遠地看見了自己的天賦本性。面對書本坐著牆壁上映動著燈火的影子；在大雪覆蓋屋舍的半夜，引吭高歌，地面上的爐子冒著熊熊的火焰，鍋子裡正在烹煮著茶。我坐在四壁滿是圖書的房中讀書。讀書的樂趣到那裡尋找呢？在寒冷的冬天，只要綻出幾朵梅花來，就可看出天地化育萬物的本心。"
+    ],
+    "lineGroups": [
+      4
+    ]
+  },
+  "childExplanation": {
+    "label": "姐姐版淺白解說",
+    "paragraphs": [
+      "冬天，樹葉落光了，河水乾涸，山林也失去了原本的生氣。詩人在安靜的環境中讀書，也更加認識自己。即使屋外下著大雪，他仍然在溫暖的書房裡讀書、煮茶、放聲吟唱。寒冬中盛開的幾朵梅花，讓他感受到大自然仍然充滿生命力，也體會到讀書的樂趣。"
+    ],
+    "lineGroups": [
+      4
+    ]
+  },
+  "pronunciationNotes": [
+    {
+      "word": "迥然",
+      "character": "然",
+      "text": "「迥然」的「然」：ㄐㄩㄥˇ ㄖㄢˊ。",
+      "enabled": true,
+      "sourceRecord": {
+        "sources": [
+          {
+            "dictionary": "國語辭典簡編本",
+            "entry": "迥",
+            "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=24336&la=0&powerMode=0",
+            "note": "詞條音義與教材語境核對；不表示詞條直接引用本篇。",
+            "checkedAt": "2026-12-10"
+          },
+          {
+            "dictionary": "重編國語辭典修訂本",
+            "entry": "迥然",
+            "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=98082&la=0&powerMode=0",
+            "note": "核對全詞讀音，不以此詞條釋義取代教材語譯。",
+            "checkedAt": "2026-12-10"
+          }
+        ],
+        "verified": true,
+        "method": "教材未逐字標音；依官方詞條或構詞組件核對讀音，再對照完整教材語境。"
+      }
+    },
+    {
+      "word": "吾",
+      "character": "吾",
+      "text": "「真吾」的「吾」讀 ㄨˊ，指自己。",
+      "enabled": true,
+      "sourceRecord": {
+        "sources": [
+          {
+            "dictionary": "國語辭典簡編本",
+            "entry": "吾",
+            "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=42682&la=0&powerMode=0",
+            "note": "詞條音義與教材語境核對；不表示詞條直接引用本篇。",
+            "checkedAt": "2026-12-10"
+          }
+        ],
+        "verified": true,
+        "method": "教材未逐字標音；依官方詞條或構詞組件核對讀音，再對照完整教材語境。"
+      }
+    },
+    {
+      "word": "韋編",
+      "character": "編",
+      "text": "「韋編」的「編」：ㄨㄟˊ ㄅㄧㄢ。",
+      "enabled": true,
+      "sourceRecord": {
+        "sources": [
+          {
+            "dictionary": "重編國語辭典修訂本",
+            "entry": "韋編",
+            "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=160797&la=0&powerMode=0",
+            "note": "詞條直接引本篇「坐對韋編燈動壁」。",
+            "checkedAt": "2026-12-10"
+          }
+        ],
+        "verified": true,
+        "method": "教材未逐字標音；依官方詞條或構詞組件核對讀音，再對照完整教材語境。"
+      }
+    },
+    {
+      "word": "廬",
+      "character": "廬",
+      "text": "「廬」的「廬」：ㄌㄨˊ。",
+      "enabled": true,
+      "sourceRecord": {
+        "sources": [
+          {
+            "dictionary": "國語辭典簡編本",
+            "entry": "廬",
+            "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=15258&la=0&powerMode=0",
+            "note": "詞條音義與教材語境核對；不表示詞條直接引用本篇。",
+            "checkedAt": "2026-12-10"
+          }
+        ],
+        "verified": true,
+        "method": "教材未逐字標音；依官方詞條或構詞組件核對讀音，再對照完整教材語境。"
+      }
+    },
+    {
+      "word": "茶鼎",
+      "character": "鼎",
+      "text": "「茶鼎」的「鼎」：ㄔㄚˊ ㄉㄧㄥˇ。",
+      "enabled": true,
+      "sourceRecord": {
+        "sources": [
+          {
+            "dictionary": "國語辭典簡編本",
+            "entry": "茶",
+            "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=31581&la=0&powerMode=0",
+            "note": "詞條音義與教材語境核對；不表示詞條直接引用本篇。",
+            "checkedAt": "2026-12-10"
+          },
+          {
+            "dictionary": "國語辭典簡編本",
+            "entry": "鼎",
+            "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=9109&la=0&powerMode=0",
+            "note": "詞條音義與教材語境核對；不表示詞條直接引用本篇。",
+            "checkedAt": "2026-12-10"
+          }
+        ],
+        "verified": true,
+        "method": "教材未逐字標音；依官方詞條或構詞組件核對讀音，再對照完整教材語境。"
+      }
+    },
+    {
+      "word": "烹",
+      "character": "烹",
+      "text": "「烹」的「烹」：ㄆㄥ。",
+      "enabled": true,
+      "sourceRecord": {
+        "sources": [
+          {
+            "dictionary": "國語辭典簡編本",
+            "entry": "烹",
+            "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=2879&la=0&powerMode=0",
+            "note": "詞條音義與教材語境核對；不表示詞條直接引用本篇。",
+            "checkedAt": "2026-12-10"
+          }
+        ],
+        "verified": true,
+        "method": "教材未逐字標音；依官方詞條或構詞組件核對讀音，再對照完整教材語境。"
+      }
+    },
+    {
+      "word": "數",
+      "character": "數",
+      "text": "「數」的「數」：ㄕㄨˋ。",
+      "enabled": true,
+      "sourceRecord": {
+        "sources": [
+          {
+            "dictionary": "國語辭典簡編本",
+            "entry": "數",
+            "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=35458&la=0&powerMode=0",
+            "note": "約舉幾個的數；不是計數動詞。",
+            "checkedAt": "2026-12-10"
+          }
+        ],
+        "verified": true,
+        "method": "教材未逐字標音；依官方詞條或構詞組件核對讀音，再對照完整教材語境。"
+      }
+    }
+  ]
+}

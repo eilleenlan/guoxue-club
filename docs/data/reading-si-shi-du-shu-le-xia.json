@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "workId": "si-shi-du-shu-le-xia",
+  "lineGroups": [
+    4
+  ],
+  "schoolTranslation": {
+    "label": "教材詳實語譯",
+    "paragraphs": [
+      "高大翠綠的竹子籠罩著屋檐，桑樹環繞在屋子的四周；小書房裡清靜敞亮，照進燦爛的陽光；夏日漫長的白天裡吟完了詩，聽到的是樹上傳來陣陣的蟬聲；夜深了，燈花一節一節燒落，看見螢火蟲飛進帳子裡來。在北窗下閒躺著，就像羲皇時代的人那樣逍遙自在，只因平日就能領略讀書的樂趣。讀書的樂趣是無窮盡的，拿起嵌有玉徽記的琴彈奏一曲，陶醉在陣陣吹來的和風中。"
+    ],
+    "lineGroups": [
+      4
+    ]
+  },
+  "childExplanation": {
+    "label": "姐姐版淺白解說",
+    "paragraphs": [
+      "夏天，新竹和桑樹圍繞著書房，陽光照進屋內。白天讀詩，聽著樹上的蟬鳴；到了深夜，還能看見螢火蟲飛進帳子。詩人悠閒地躺在北窗下，享受讀書帶來的自在與快樂。有時再彈奏一曲琴，感受夏日吹來的微風，生活十分愜意。"
+    ],
+    "lineGroups": [
+      4
+    ]
+  },
+  "pronunciationNotes": [
+    {
+      "word": "檐",
+      "character": "檐",
+      "text": "「檐」的「檐」：ㄧㄢˊ。",
+      "enabled": true,
+      "sourceRecord": {
+        "sources": [
+          {
+            "dictionary": "國語辭典簡編本",
+            "entry": "檐",
+            "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=41734&la=0&powerMode=0",
+            "note": "詞條音義與教材語境核對；不表示詞條直接引用本篇。",
+            "checkedAt": "2026-12-10"
+          }
+        ],
+        "verified": true,
+        "method": "教材未逐字標音；依官方詞條或構詞組件核對讀音，再對照完整教材語境。"
+      }
+    },
+    {
+      "word": "齋",
+      "character": "齋",
+      "text": "「齋」的「齋」：ㄓㄞ。",
+      "enabled": true,
+      "sourceRecord": {
+        "sources": [
+          {
+            "dictionary": "國語辭典簡編本",
+            "entry": "齋",
+            "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=29568&la=0&powerMode=0",
+            "note": "詞條音義與教材語境核對；不表示詞條直接引用本篇。",
+            "checkedAt": "2026-12-10"
+          }
+        ],
+        "verified": true,
+        "method": "教材未逐字標音；依官方詞條或構詞組件核對讀音，再對照完整教材語境。"
+      }
+    },
+    {
+      "word": "幽敞",
+      "character": "敞",
+      "text": "「幽敞」的「敞」：ㄧㄡ ㄔㄤˇ。",
+      "enabled": true,
+      "sourceRecord": {
+        "sources": [
+          {
+            "dictionary": "重編國語辭典修訂本",
+            "entry": "幽敞",
+            "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=153577&la=0&powerMode=0",
+            "note": "詞條直接引本篇「小齋幽敞明朱曦」。",
+            "checkedAt": "2026-12-10"
+          }
+        ],
+        "verified": true,
+        "method": "教材未逐字標音；依官方詞條或構詞組件核對讀音，再對照完整教材語境。"
+      }
+    },
+    {
+      "word": "曦",
+      "character": "曦",
+      "text": "「曦」的「曦」：ㄒㄧ。",
+      "enabled": true,
+      "sourceRecord": {
+        "sources": [
+          {
+            "dictionary": "國語辭典簡編本",
+            "entry": "曦",
+            "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=26332&la=0&powerMode=0",
+            "note": "詞條音義與教材語境核對；不表示詞條直接引用本篇。",
+            "checkedAt": "2026-12-10"
+          }
+        ],
+        "verified": true,
+        "method": "教材未逐字標音；依官方詞條或構詞組件核對讀音，再對照完整教材語境。"
+      }
+    },
+    {
+      "word": "帷",
+      "character": "帷",
+      "text": "「帷」的「帷」：ㄨㄟˊ。",
+      "enabled": true,
+      "sourceRecord": {
+        "sources": [
+          {
+            "dictionary": "國語辭典簡編本",
+            "entry": "帷",
+            "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=43411&la=0&powerMode=0",
+            "note": "詞條音義與教材語境核對；不表示詞條直接引用本篇。",
+            "checkedAt": "2026-12-10"
+          }
+        ],
+        "verified": true,
+        "method": "教材未逐字標音；依官方詞條或構詞組件核對讀音，再對照完整教材語境。"
+      }
+    },
+    {
+      "word": "羲皇侶",
+      "character": "侶",
+      "text": "「羲皇侶」的「侶」：ㄒㄧ ㄏㄨㄤˊ ㄌㄩˇ。",
+      "enabled": true,
+      "sourceRecord": {
+        "sources": [
+          {
+            "dictionary": "重編國語辭典修訂本",
+            "entry": "羲皇",
+            "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=104603&la=0&powerMode=0",
+            "note": "古典詞組補充查證；不表示詞條直接引用本篇。",
+            "checkedAt": "2026-12-10"
+          },
+          {
+            "dictionary": "國語辭典簡編本",
+            "entry": "侶",
+            "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=15704&la=0&powerMode=0",
+            "note": "詞條音義與教材語境核對；不表示詞條直接引用本篇。",
+            "checkedAt": "2026-12-10"
+          }
+        ],
+        "verified": true,
+        "method": "教材未逐字標音；依官方詞條或構詞組件核對讀音，再對照完整教材語境。"
+      }
+    },
+    {
+      "word": "素稔",
+      "character": "稔",
+      "text": "「素稔」的「稔」：ㄙㄨˋ ㄖㄣˇ。",
+      "enabled": true,
+      "sourceRecord": {
+        "sources": [
+          {
+            "dictionary": "國語辭典簡編本",
+            "entry": "素",
+            "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=39023&la=0&powerMode=0",
+            "note": "詞條音義與教材語境核對；不表示詞條直接引用本篇。",
+            "checkedAt": "2026-12-10"
+          },
+          {
+            "dictionary": "國語辭典簡編本",
+            "entry": "稔",
+            "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=36233&la=0&powerMode=0",
+            "note": "詞條音義與教材語境核對；不表示詞條直接引用本篇。",
+            "checkedAt": "2026-12-10"
+          }
+        ],
+        "verified": true,
+        "method": "教材未逐字標音；依官方詞條或構詞組件核對讀音，再對照完整教材語境。"
+      }
+    },
+    {
+      "word": "瑤琴",
+      "character": "琴",
+      "text": "「瑤琴」的「琴」：ㄧㄠˊ ㄑㄧㄣˊ。",
+      "enabled": true,
+      "sourceRecord": {
+        "sources": [
+          {
+            "dictionary": "重編國語辭典修訂本",
+            "entry": "瑤琴",
+            "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=153145&la=0&powerMode=0",
+            "note": "古典詞組補充查證；不表示詞條直接引用本篇。",
+            "checkedAt": "2026-12-10"
+          }
+        ],
+        "verified": true,
+        "method": "教材未逐字標音；依官方詞條或構詞組件核對讀音，再對照完整教材語境。"
+      }
+    },
+    {
+      "word": "曲",
+      "character": "曲",
+      "text": "「曲」的「曲」：ㄑㄩˇ。",
+      "enabled": true,
+      "sourceRecord": {
+        "sources": [
+          {
+            "dictionary": "國語辭典簡編本",
+            "entry": "曲",
+            "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=25916&la=0&powerMode=0",
+            "note": "樂曲及計算樂曲單位，對應一曲琴。",
+            "checkedAt": "2026-12-10"
+          }
+        ],
+        "verified": true,
+        "method": "教材未逐字標音；依官方詞條或構詞組件核對讀音，再對照完整教材語境。"
+      }
+    },
+    {
+      "word": "薰風",
+      "character": "風",
+      "text": "「薰風」的「風」：ㄒㄩㄣ ㄈㄥ。",
+      "enabled": true,
+      "sourceRecord": {
+        "sources": [
+          {
+            "dictionary": "國語辭典簡編本",
+            "entry": "薰",
+            "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=28690&la=0&powerMode=0",
+            "note": "詞條音義與教材語境核對；不表示詞條直接引用本篇。",
+            "checkedAt": "2026-12-10"
+          },
+          {
+            "dictionary": "重編國語辭典修訂本",
+            "entry": "薰風",
+            "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=112456&la=0&powerMode=0",
+            "note": "古典詞組補充查證；不表示詞條直接引用本篇。",
+            "checkedAt": "2026-12-10"
+          }
+        ],
+        "verified": true,
+        "method": "教材未逐字標音；依官方詞條或構詞組件核對讀音，再對照完整教材語境。"
+      }
+    }
+  ]
+}

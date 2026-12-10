@@ -1684,7 +1684,8 @@
         "confirmedBy": "使用者提供並授權本次教材原文",
         "confirmedAt": "2026-10-30",
         "source": "使用者G4期中急件指令提供之原文與教材賞析"
-      }
+      },
+      "readingSupport": true
     },
     {
       "id": "shan-ju-qiu-ming",
@@ -1780,6 +1781,106 @@
       "review": {
         "confirmedBy": "媽媽 v3.0 桌機驗收通過，授權本機入口整合",
         "confirmedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "si-shi-du-shu-le-xia",
+      "title": "四時讀書樂・夏",
+      "author": "翁森",
+      "category": "prose",
+      "status": "verified",
+      "tags": [
+        "115學年度",
+        "G4",
+        "全學年度"
+      ],
+      "text": "新竹壓檐桑四圍，小齋幽敞明朱曦。\n晝長吟罷蟬鳴樹，夜深燈落螢入帷。\n北窗高臥羲皇侶，只因素稔讀書趣。\n讀書之樂樂無窮，瑤琴一曲來薰風。",
+      "layout": "poem-lines",
+      "punctuation": "classical-dialogue",
+      "practiceMode": "full",
+      "sortOrder": 219,
+      "readingSupport": true,
+      "review": {
+        "confirmedBy": "使用者已完成本機版面及操作驗收；教材內容依AI終核與官方讀音核證採用",
+        "confirmedAt": "2026-12-10",
+        "source": "使用者提供的學校教材",
+        "status": "approved-for-publication",
+        "note": "使用者未進行全文逐字人工複核。"
+      }
+    },
+    {
+      "id": "si-shi-du-shu-le-qiu",
+      "title": "四時讀書樂・秋",
+      "author": "翁森",
+      "category": "prose",
+      "status": "verified",
+      "tags": [
+        "115學年度",
+        "G4",
+        "全學年度"
+      ],
+      "text": "昨夜庭前葉有聲，籬豆花開蟋蟀鳴。\n不覺商意滿林薄，蕭然萬籟涵虛清。\n近床賴有短檠在，對此讀書功更倍。\n讀書之樂樂陶陶，起弄明月霜天高。",
+      "layout": "poem-lines",
+      "punctuation": "classical-dialogue",
+      "practiceMode": "full",
+      "sortOrder": 220,
+      "readingSupport": true,
+      "review": {
+        "confirmedBy": "使用者已完成本機版面及操作驗收；教材內容依AI終核與官方讀音核證採用",
+        "confirmedAt": "2026-12-10",
+        "source": "使用者提供的學校教材",
+        "status": "approved-for-publication",
+        "note": "使用者未進行全文逐字人工複核。"
+      }
+    },
+    {
+      "id": "si-shi-du-shu-le-dong",
+      "title": "四時讀書樂・冬",
+      "author": "翁森",
+      "category": "prose",
+      "status": "verified",
+      "tags": [
+        "115學年度",
+        "G4",
+        "全學年度"
+      ],
+      "text": "木落水盡千崖枯，迥然吾亦見真吾。\n坐對韋編燈動壁，高歌夜半雪壓廬。\n地爐茶鼎烹活火，四壁圖書中有我。\n讀書之樂何處尋？數點梅花天地心。",
+      "layout": "poem-lines",
+      "punctuation": "classical-dialogue",
+      "practiceMode": "full",
+      "sortOrder": 221,
+      "readingSupport": true,
+      "review": {
+        "confirmedBy": "使用者已完成本機版面及操作驗收；教材內容依AI終核與官方讀音核證採用",
+        "confirmedAt": "2026-12-10",
+        "source": "使用者提供的學校教材",
+        "status": "approved-for-publication",
+        "note": "使用者未進行全文逐字人工複核。"
+      }
+    },
+    {
+      "id": "man-jiang-hong",
+      "title": "滿江紅",
+      "author": "岳飛（教材署名）",
+      "category": "prose",
+      "status": "verified",
+      "tags": [
+        "115學年度",
+        "G4",
+        "全學年度"
+      ],
+      "text": "怒髮衝冠，憑欄處，瀟瀟雨歇。\n擡望眼，仰天長嘯，壯懷激烈。\n三十功名塵與土，八千里路雲和月。\n莫等閒，白了少年頭，空悲切！\n靖康恥，猶未雪；臣子恨，何時滅？\n駕長車踏破賀蘭山缺。\n壯志飢餐胡虜肉，笑談渴飲匈奴血。\n待從頭，收拾舊山河，朝天闕。",
+      "layout": "poem-lines",
+      "punctuation": "classical-dialogue",
+      "practiceMode": "full",
+      "sortOrder": 222,
+      "readingSupport": true,
+      "review": {
+        "confirmedBy": "使用者已完成本機版面及操作驗收；教材內容依AI終核與官方讀音核證採用",
+        "confirmedAt": "2026-12-10",
+        "source": "使用者提供的學校教材",
+        "status": "approved-for-publication",
+        "note": "使用者未進行全文逐字人工複核。"
       }
     }
   ]

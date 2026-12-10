@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "workId": "si-shi-du-shu-le-qiu",
+  "lineGroups": [
+    4
+  ],
+  "schoolTranslation": {
+    "label": "教材詳實語譯",
+    "paragraphs": [
+      "昨夜聽見庭院前面有落葉的聲音，籬笆上的豆子開花了，蟋蟀也在鳴叫。在不知不覺間，秋意已布滿了草野叢林，萬象空寂冷落，各種聲音都包含著秋天清爽寂寥的氣息。所幸床邊有一盞矮燈對著它讀書功效倍增。讀書的快樂和悅有味，讀書倦了，站起身來，對著窗外布滿寒霜的天空，賞玩皎潔的明月。"
+    ],
+    "lineGroups": [
+      4
+    ]
+  },
+  "childExplanation": {
+    "label": "姐姐版淺白解說",
+    "paragraphs": [
+      "秋天到了，庭院裡傳來落葉和蟋蟀的聲音，籬笆上的豆子也開花了。四周變得清冷而安靜，正是適合專心讀書的時候。詩人靠著床邊的小燈讀書，覺得學習更有效率。讀累了，就起身欣賞夜空中明亮的月亮，享受秋夜讀書的樂趣。"
+    ],
+    "lineGroups": [
+      4
+    ]
+  },
+  "pronunciationNotes": [
+    {
+      "word": "蟋蟀",
+      "character": "蟀",
+      "text": "「蟋蟀」的「蟀」：ㄒㄧ ㄕㄨㄞˋ。",
+      "enabled": true,
+      "sourceRecord": {
+        "sources": [
+          {
+            "dictionary": "國語辭典簡編本",
+            "entry": "蟋蟀",
+            "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=26302&la=0&powerMode=0",
+            "note": "詞條音義與教材語境核對；不表示詞條直接引用本篇。",
+            "checkedAt": "2026-12-10"
+          }
+        ],
+        "verified": true,
+        "method": "教材未逐字標音；依官方詞條或構詞組件核對讀音，再對照完整教材語境。"
+      }
+    },
+    {
+      "word": "覺",
+      "character": "覺",
+      "text": "「覺」的「覺」：ㄐㄩㄝˊ。",
+      "enabled": true,
+      "sourceRecord": {
+        "sources": [
+          {
+            "dictionary": "國語辭典簡編本",
+            "entry": "覺察",
+            "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=24190&la=0&powerMode=0",
+            "note": "以覺察的覺核對察知義；不採睡覺的讀音。",
+            "checkedAt": "2026-12-10"
+          }
+        ],
+        "verified": true,
+        "method": "教材未逐字標音；依官方詞條或構詞組件核對讀音，再對照完整教材語境。"
+      }
+    },
+    {
+      "word": "林薄",
+      "character": "薄",
+      "text": "「林薄」的「薄」：ㄌㄧㄣˊ ㄅㄛˊ。",
+      "enabled": true,
+      "sourceRecord": {
+        "sources": [
+          {
+            "dictionary": "重編國語辭典修訂本",
+            "entry": "林薄",
+            "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=64487&la=0&powerMode=0",
+            "note": "古典詞組補充查證；不表示詞條直接引用本篇。",
+            "checkedAt": "2026-12-10"
+          }
+        ],
+        "verified": true,
+        "method": "教材未逐字標音；依官方詞條或構詞組件核對讀音，再對照完整教材語境。"
+      }
+    },
+    {
+      "word": "萬籟",
+      "character": "籟",
+      "text": "「萬籟」的「籟」：ㄨㄢˋ ㄌㄞˋ。",
+      "enabled": true,
+      "sourceRecord": {
+        "sources": [
+          {
+            "dictionary": "國語辭典簡編本",
+            "entry": "萬籟俱寂",
+            "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=43778&la=0&powerMode=0",
+            "note": "詞條內解釋萬籟並提供整詞聲調，取前二字。",
+            "checkedAt": "2026-12-10"
+          }
+        ],
+        "verified": true,
+        "method": "教材未逐字標音；依官方詞條或構詞組件核對讀音，再對照完整教材語境。"
+      }
+    },
+    {
+      "word": "短檠",
+      "character": "檠",
+      "text": "「短檠」的「檠」：ㄉㄨㄢˇ ㄑㄧㄥˊ。",
+      "enabled": true,
+      "sourceRecord": {
+        "sources": [
+          {
+            "dictionary": "重編國語辭典修訂本",
+            "entry": "短",
+            "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=2371&la=0&powerMode=0",
+            "note": "古典詞組補充查證；不表示詞條直接引用本篇。",
+            "checkedAt": "2026-12-10"
+          },
+          {
+            "dictionary": "重編國語辭典修訂本",
+            "entry": "檠",
+            "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=6611&la=0&powerMode=0",
+            "note": "詞條直接引「近床賴有短檠在」。",
+            "checkedAt": "2026-12-10"
+          }
+        ],
+        "verified": true,
+        "method": "教材未逐字標音；依官方詞條或構詞組件核對讀音，再對照完整教材語境。"
+      }
+    },
+    {
+      "word": "樂陶陶",
+      "character": "陶",
+      "text": "「樂陶陶」的「陶」：ㄌㄜˋ ㄊㄠˊ ㄊㄠˊ。",
+      "enabled": true,
+      "sourceRecord": {
+        "sources": [
+          {
+            "dictionary": "重編國語辭典修訂本",
+            "entry": "樂陶陶",
+            "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=59386&la=0&powerMode=0",
+            "note": "古典詞組補充查證；不表示詞條直接引用本篇。",
+            "checkedAt": "2026-12-10"
+          }
+        ],
+        "verified": true,
+        "method": "教材未逐字標音；依官方詞條或構詞組件核對讀音，再對照完整教材語境。"
+      }
+    }
+  ]
+}

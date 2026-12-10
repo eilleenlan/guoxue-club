@@ -780,6 +780,78 @@
           "reviewStatus": "user-confirmed-entry"
         }
       ]
+    },
+    {
+      "id": "115-g4-classics-full-year",
+      "academicYear": 115,
+      "academicYearStatus": "confirmed",
+      "grade": 4,
+      "type": "古文",
+      "source": "使用者提供的學校教材；全學年度收錄，未設定學期及期末範圍",
+      "semester": null,
+      "examRange": null,
+      "items": [
+        {
+          "workId": "si-shi-du-shu-le-xia",
+          "order": 1,
+          "sourceTitle": "四時讀書樂・夏",
+          "sourceAuthor": "翁森",
+          "semester": null,
+          "examRange": null,
+          "sourceMeaning": {
+            "label": "教材詳實語譯",
+            "text": "高大翠綠的竹子籠罩著屋檐，桑樹環繞在屋子的四周；小書房裡清靜敞亮，照進燦爛的陽光；夏日漫長的白天裡吟完了詩，聽到的是樹上傳來陣陣的蟬聲；夜深了，燈花一節一節燒落，看見螢火蟲飛進帳子裡來。在北窗下閒躺著，就像羲皇時代的人那樣逍遙自在，只因平日就能領略讀書的樂趣。讀書的樂趣是無窮盡的，拿起嵌有玉徽記的琴彈奏一曲，陶醉在陣陣吹來的和風中。",
+            "status": "approved-for-publication",
+            "provenance": "使用者提供的學校教材；AI逐字終核"
+          },
+          "reviewStatus": "approved-for-publication"
+        },
+        {
+          "workId": "si-shi-du-shu-le-qiu",
+          "order": 2,
+          "sourceTitle": "四時讀書樂・秋",
+          "sourceAuthor": "翁森",
+          "semester": null,
+          "examRange": null,
+          "sourceMeaning": {
+            "label": "教材詳實語譯",
+            "text": "昨夜聽見庭院前面有落葉的聲音，籬笆上的豆子開花了，蟋蟀也在鳴叫。在不知不覺間，秋意已布滿了草野叢林，萬象空寂冷落，各種聲音都包含著秋天清爽寂寥的氣息。所幸床邊有一盞矮燈對著它讀書功效倍增。讀書的快樂和悅有味，讀書倦了，站起身來，對著窗外布滿寒霜的天空，賞玩皎潔的明月。",
+            "status": "approved-for-publication",
+            "provenance": "使用者提供的學校教材；AI逐字終核"
+          },
+          "reviewStatus": "approved-for-publication"
+        },
+        {
+          "workId": "si-shi-du-shu-le-dong",
+          "order": 3,
+          "sourceTitle": "四時讀書樂・冬",
+          "sourceAuthor": "翁森",
+          "semester": null,
+          "examRange": null,
+          "sourceMeaning": {
+            "label": "教材詳實語譯",
+            "text": "樹葉飄落，河水乾涸，群山一片枯萎的景象。這時候，我也遠遠地看見了自己的天賦本性。面對書本坐著牆壁上映動著燈火的影子；在大雪覆蓋屋舍的半夜，引吭高歌，地面上的爐子冒著熊熊的火焰，鍋子裡正在烹煮著茶。我坐在四壁滿是圖書的房中讀書。讀書的樂趣到那裡尋找呢？在寒冷的冬天，只要綻出幾朵梅花來，就可看出天地化育萬物的本心。",
+            "status": "approved-for-publication",
+            "provenance": "使用者提供的學校教材；AI逐字終核"
+          },
+          "reviewStatus": "approved-for-publication"
+        },
+        {
+          "workId": "man-jiang-hong",
+          "order": 4,
+          "sourceTitle": "滿江紅",
+          "sourceAuthor": "岳飛（教材署名）",
+          "semester": null,
+          "examRange": null,
+          "sourceMeaning": {
+            "label": "教材詳實語譯",
+            "text": "我依靠著欄杆，遠望山河，憤怒得頭髮都直豎起來，似乎把帽子衝掉了，一場疾風暴雨剛停歇。擡頭遠望，仰天高聲長叫，悲壯的心志激昂而猛烈，我已三十歲了，雖立了功名，卻看它像塵土一般的輕微；多年的南征北討，奔馳了八千里路，經常見到的只是雲和月而已。不要輕易地虛擲少年時光，等到年老髮白才空自悔恨悲傷！國仇家恨，幾時才能夠消除？我要駕領長列的兵車，攻破敵人的賀蘭山關口。我懷著壯志，要在飢餓時吞食敵人的肉，笑談之間口渴了，就喝敵人的血。等我從頭收復了失去的舊山河，到時候再勝利回京朝見天子，獻捷報功。",
+            "status": "approved-for-publication",
+            "provenance": "使用者提供的學校教材；AI逐字終核"
+          },
+          "reviewStatus": "approved-for-publication"
+        }
+      ]
     }
   ]
 }

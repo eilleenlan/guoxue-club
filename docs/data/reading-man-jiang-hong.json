@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "workId": "man-jiang-hong",
+  "lineGroups": [
+    8
+  ],
+  "schoolTranslation": {
+    "label": "教材詳實語譯",
+    "paragraphs": [
+      "我依靠著欄杆，遠望山河，憤怒得頭髮都直豎起來，似乎把帽子衝掉了，一場疾風暴雨剛停歇。擡頭遠望，仰天高聲長叫，悲壯的心志激昂而猛烈，我已三十歲了，雖立了功名，卻看它像塵土一般的輕微；多年的南征北討，奔馳了八千里路，經常見到的只是雲和月而已。不要輕易地虛擲少年時光，等到年老髮白才空自悔恨悲傷！國仇家恨，幾時才能夠消除？我要駕領長列的兵車，攻破敵人的賀蘭山關口。我懷著壯志，要在飢餓時吞食敵人的肉，笑談之間口渴了，就喝敵人的血。等我從頭收復了失去的舊山河，到時候再勝利回京朝見天子，獻捷報功。"
+    ],
+    "lineGroups": [
+      8
+    ]
+  },
+  "childExplanation": {
+    "label": "姐姐版淺白解說",
+    "paragraphs": [
+      "作者想到國家失去的土地，心中充滿悲憤，忍不住仰天長嘯。他多年來四處征戰，卻不把自己建立的功勞看得重要，而是希望能為國家完成更大的使命。\n\n他提醒人們要珍惜年少時光，不要等到年老才後悔。靖康之變帶來的國家恥辱還沒有洗刷，因此他立志打敗敵軍、收復失去的國土。\n\n詞中以飢餓時吃敵人的肉、口渴時喝敵人的血等強烈而誇張的語句，表達對敵人的憤怒和收復國土的決心。最後，他期盼重新收復山河，凱旋回朝。"
+    ],
+    "lineGroups": [
+      8
+    ]
+  },
+  "pronunciationNotes": [
+    {
+      "word": "怒髮衝冠",
+      "character": "冠",
+      "text": "「怒髮衝冠」的「冠」：ㄋㄨˋ ㄈㄚˇ ㄔㄨㄥ ㄍㄨㄢ。",
+      "enabled": true,
+      "sourceRecord": {
+        "sources": [
+          {
+            "dictionary": "國語辭典簡編本",
+            "entry": "怒髮衝冠",
+            "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=12947&la=0&powerMode=0",
+            "note": "整詞詞條直接引滿江紅。",
+            "checkedAt": "2026-12-10"
+          }
+        ],
+        "verified": true,
+        "method": "教材未逐字標音；依官方詞條或構詞組件核對讀音，再對照完整教材語境。"
+      }
+    },
+    {
+      "word": "瀟瀟",
+      "character": "瀟",
+      "text": "「瀟瀟」的「瀟」：ㄒㄧㄠ ㄒㄧㄠ。",
+      "enabled": true,
+      "sourceRecord": {
+        "sources": [
+          {
+            "dictionary": "國語辭典簡編本",
+            "entry": "瀟",
+            "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=26949&la=0&powerMode=0",
+            "note": "重疊作瀟瀟，兩字同音。",
+            "checkedAt": "2026-12-10"
+          }
+        ],
+        "verified": true,
+        "method": "教材未逐字標音；依官方詞條或構詞組件核對讀音，再對照完整教材語境。"
+      }
+    },
+    {
+      "word": "長嘯",
+      "character": "嘯",
+      "text": "「長嘯」的「嘯」：ㄔㄤˊ ㄒㄧㄠˋ。",
+      "enabled": true,
+      "sourceRecord": {
+        "sources": [
+          {
+            "dictionary": "重編國語辭典修訂本",
+            "entry": "長嘯",
+            "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=123688&la=0&powerMode=0",
+            "note": "古典詞組補充查證；不表示詞條直接引用本篇。",
+            "checkedAt": "2026-12-10"
+          }
+        ],
+        "verified": true,
+        "method": "教材未逐字標音；依官方詞條或構詞組件核對讀音，再對照完整教材語境。"
+      }
+    },
+    {
+      "word": "等閒",
+      "character": "閒",
+      "text": "「等閒」的「閒」：ㄉㄥˇ ㄒㄧㄢˊ。",
+      "enabled": true,
+      "sourceRecord": {
+        "sources": [
+          {
+            "dictionary": "國語辭典簡編本",
+            "entry": "等閒",
+            "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=8209&la=0&powerMode=0",
+            "note": "隨便、不留意義；詞條直接引滿江紅。",
+            "checkedAt": "2026-12-10"
+          }
+        ],
+        "verified": true,
+        "method": "教材未逐字標音；依官方詞條或構詞組件核對讀音，再對照完整教材語境。"
+      }
+    },
+    {
+      "word": "靖康恥",
+      "character": "恥",
+      "text": "「靖康恥」的「恥」：ㄐㄧㄥˋ ㄎㄤ ㄔˇ。",
+      "enabled": true,
+      "sourceRecord": {
+        "sources": [
+          {
+            "dictionary": "重編國語辭典修訂本",
+            "entry": "靖康",
+            "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=96248&la=0&powerMode=0",
+            "note": "古典詞組補充查證；不表示詞條直接引用本篇。",
+            "checkedAt": "2026-12-10"
+          },
+          {
+            "dictionary": "國語辭典簡編本",
+            "entry": "恥",
+            "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=31459&la=0&powerMode=0",
+            "note": "詞條音義與教材語境核對；不表示詞條直接引用本篇。",
+            "checkedAt": "2026-12-10"
+          }
+        ],
+        "verified": true,
+        "method": "教材未逐字標音；依官方詞條或構詞組件核對讀音，再對照完整教材語境。"
+      }
+    },
+    {
+      "word": "賀蘭山",
+      "character": "山",
+      "text": "「賀蘭山」的「山」：ㄏㄜˋ ㄌㄢˊ ㄕㄢ。",
+      "enabled": true,
+      "sourceRecord": {
+        "sources": [
+          {
+            "dictionary": "重編國語辭典修訂本",
+            "entry": "賀蘭山",
+            "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=79977&la=0&powerMode=0",
+            "note": "古典詞組補充查證；不表示詞條直接引用本篇。",
+            "checkedAt": "2026-12-10"
+          }
+        ],
+        "verified": true,
+        "method": "教材未逐字標音；依官方詞條或構詞組件核對讀音，再對照完整教材語境。"
+      }
+    },
+    {
+      "word": "胡虜",
+      "character": "虜",
+      "text": "「胡虜」的「虜」：ㄏㄨˊ ㄌㄨˇ。",
+      "enabled": true,
+      "sourceRecord": {
+        "sources": [
+          {
+            "dictionary": "重編國語辭典修訂本",
+            "entry": "胡虜",
+            "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=82727&la=0&powerMode=0",
+            "note": "詞條直接引本詞。",
+            "checkedAt": "2026-12-10"
+          }
+        ],
+        "verified": true,
+        "method": "教材未逐字標音；依官方詞條或構詞組件核對讀音，再對照完整教材語境。"
+      }
+    },
+    {
+      "word": "匈奴",
+      "character": "奴",
+      "text": "「匈奴」的「奴」：ㄒㄩㄥ ㄋㄨˊ。",
+      "enabled": true,
+      "sourceRecord": {
+        "sources": [
+          {
+            "dictionary": "國語辭典簡編本",
+            "entry": "匈奴",
+            "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=28823&la=0&powerMode=0",
+            "note": "詞條音義與教材語境核對；不表示詞條直接引用本篇。",
+            "checkedAt": "2026-12-10"
+          }
+        ],
+        "verified": true,
+        "method": "教材未逐字標音；依官方詞條或構詞組件核對讀音，再對照完整教材語境。"
+      }
+    },
+    {
+      "word": "血",
+      "character": "血",
+      "text": "「血」的「血」：ㄒㄧㄝˇ。",
+      "enabled": true,
+      "sourceRecord": {
+        "sources": [
+          {
+            "dictionary": "國語辭典簡編本",
+            "entry": "血",
+            "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=26761&la=0&powerMode=0",
+            "note": "依簡編本主讀 ㄒㄧㄝˇ 建置；未將其他異讀標為學校指定音。",
+            "checkedAt": "2026-12-10"
+          }
+        ],
+        "verified": true,
+        "method": "教材未逐字標音；依官方詞條或構詞組件核對讀音，再對照完整教材語境。"
+      }
+    },
+    {
+      "word": "朝天闕",
+      "character": "闕",
+      "text": "「朝天闕」的「闕」：ㄔㄠˊ ㄊㄧㄢ ㄑㄩㄝˋ。",
+      "enabled": true,
+      "sourceRecord": {
+        "sources": [
+          {
+            "dictionary": "國語辭典簡編本",
+            "entry": "朝",
+            "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=31773&la=0&powerMode=0",
+            "note": "詞條音義與教材語境核對；不表示詞條直接引用本篇。",
+            "checkedAt": "2026-12-10"
+          },
+          {
+            "dictionary": "國語辭典簡編本",
+            "entry": "闕",
+            "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=26021&la=0&powerMode=0",
+            "note": "宮闕義；詞條引文寫待重頭，僅作音義依據，不覆蓋教材待從頭。",
+            "checkedAt": "2026-12-10"
+          }
+        ],
+        "verified": true,
+        "method": "教材未逐字標音；依官方詞條或構詞組件核對讀音，再對照完整教材語境。"
+      }
+    }
+  ]
+}
