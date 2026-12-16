@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "workId": "deng-guan-que-lou",
+  "lineGroups": [
+    2
+  ],
+  "schoolTranslation": {
+    "label": "教材語意",
+    "paragraphs": [
+      "夕陽依傍著西山慢慢沉沒，滔滔黃河朝著東海洶湧奔流。若想把千里的風光景物看夠，那就要登上更高的一層城樓。"
+    ],
+    "lineGroups": [
+      2
+    ]
+  },
+  "childExplanation": {
+    "label": "姐姐版淺白解說",
+    "paragraphs": [
+      "太陽慢慢落到山的另一邊，黃河的水不斷向大海流去。",
+      "如果想看見更遠的風景，就要再登上一層樓。站得越高，就能看得越遠。"
+    ],
+    "lineGroups": [
+      1,
+      1
+    ]
+  },
+  "pronunciationNotes": [
+    {
+      "candidateId": "g3-1-1",
+      "word": "鸛",
+      "scope": "title",
+      "character": "鸛",
+      "text": "「鸛」的「鸛」：ㄍㄨㄢˋ。",
+      "enabled": true,
+      "sourceRecord": {
+        "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=17475",
+        "additionalSources": [],
+        "reading": "ㄍㄨㄢˋ",
+        "verificationType": "verified_dictionary",
+        "verificationDate": "2026-12-14",
+        "note": "詞條讀音與候選一致。"
+      }
+    }
+  ]
+}

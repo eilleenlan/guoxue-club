@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "workId": "deng-le-you-yuan",
+  "lineGroups": [
+    2
+  ],
+  "schoolTranslation": {
+    "label": "教材語意",
+    "paragraphs": [
+      "到了傍晚的時候，心情忽然感到很不舒暢，於是駕車登上古時的樂遊原。此刻正值夕陽西沉，景色美得難以形容，只可惜黃昏已近，夜幕即將低垂。"
+    ],
+    "lineGroups": [
+      2
+    ]
+  },
+  "childExplanation": {
+    "label": "姐姐版淺白解說",
+    "paragraphs": [
+      "傍晚時，詩人的心情不太好，於是乘車來到樂遊原散心。",
+      "夕陽的景色非常美麗，只可惜天快黑了，這樣的美景無法停留太久。"
+    ],
+    "lineGroups": [
+      1,
+      1
+    ]
+  },
+  "pronunciationNotes": [
+    {
+      "candidateId": "g3-3-1",
+      "word": "樂遊原",
+      "scope": "title",
+      "character": "樂",
+      "text": "「樂遊原」的「樂」：ㄌㄜˋ ㄧㄡˊ ㄩㄢˊ。",
+      "enabled": true,
+      "sourceRecord": {
+        "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=59446",
+        "additionalSources": [],
+        "reading": "ㄌㄜˋ ㄧㄡˊ ㄩㄢˊ",
+        "verificationType": "verified_dictionary",
+        "verificationDate": "2026-12-14",
+        "note": "詞條讀音與候選一致。"
+      }
+    }
+  ]
+}

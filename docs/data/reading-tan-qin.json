@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "workId": "tan-qin",
+  "lineGroups": [
+    2
+  ],
+  "schoolTranslation": {
+    "label": "教材語意",
+    "paragraphs": [
+      "琴聲清亮洋溢在七絃上，我靜靜地聽著「松風寒」的曲子。雖然我一直很喜歡這古老的曲調，但是現在的人們已經不喜歡彈奏這種古調了。"
+    ],
+    "lineGroups": [
+      2
+    ]
+  },
+  "childExplanation": {
+    "label": "姐姐版淺白解說",
+    "paragraphs": [
+      "七根琴絃發出清亮的聲音，詩人安靜地聆聽，彷彿感受到風吹過松林時的清涼。",
+      "詩人很喜歡這種古老的曲調，可惜當時已經很少有人願意彈奏了。"
+    ],
+    "lineGroups": [
+      1,
+      1
+    ]
+  },
+  "pronunciationNotes": [
+    {
+      "candidateId": "g3-9-1",
+      "word": "劉長卿",
+      "scope": "author",
+      "character": "長",
+      "text": "「劉長卿」的「長」：ㄌㄧㄡˊ ㄓㄤˇ ㄑㄧㄥ。",
+      "enabled": true,
+      "sourceRecord": {
+        "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=63653",
+        "additionalSources": [],
+        "reading": "ㄌㄧㄡˊ ㄓㄤˇ ㄑㄧㄥ",
+        "verificationType": "verified_dictionary",
+        "verificationDate": "2026-12-14",
+        "note": "詞條讀音與候選一致。"
+      }
+    },
+    {
+      "candidateId": "g3-9-2",
+      "word": "泠泠",
+      "scope": "body",
+      "character": "泠",
+      "text": "「泠泠」的「泠」：ㄌㄧㄥˊ ㄌㄧㄥˊ。",
+      "enabled": true,
+      "sourceRecord": {
+        "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=15069",
+        "additionalSources": [
+          "https://dict.revised.moe.edu.tw/dictView.jsp?ID=65372"
+        ],
+        "reading": "ㄌㄧㄥˊ ㄌㄧㄥˊ",
+        "verificationType": "verified_dictionary",
+        "verificationDate": "2026-12-14",
+        "note": "簡編本泠含疊詞例，修訂本有完整詞條。"
+      }
+    },
+    {
+      "candidateId": "g3-9-3",
+      "word": "絃",
+      "scope": "body",
+      "character": "絃",
+      "text": "「絃」的「絃」：ㄒㄧㄢˊ。",
+      "enabled": true,
+      "sourceRecord": {
+        "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=27352",
+        "additionalSources": [],
+        "reading": "ㄒㄧㄢˊ",
+        "verificationType": "verified_dictionary",
+        "verificationDate": "2026-12-14",
+        "note": "詞條讀音與候選一致。"
+      }
+    },
+    {
+      "candidateId": "g3-9-4",
+      "word": "古調",
+      "scope": "body",
+      "character": "調",
+      "text": "「古調」的「調」：ㄍㄨˇ ㄉㄧㄠˋ。",
+      "enabled": true,
+      "sourceRecord": {
+        "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=25919",
+        "additionalSources": [],
+        "reading": "ㄍㄨˇ ㄉㄧㄠˋ",
+        "verificationType": "verified_context",
+        "verificationDate": "2026-12-14",
+        "note": "曲調詞條支持調讀ㄉㄧㄠˋ；古為古老之意，依整句語境判讀，非完整詞條。"
+      }
+    }
+  ]
+}

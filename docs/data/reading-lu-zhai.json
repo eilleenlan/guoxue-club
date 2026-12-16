@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "workId": "lu-zhai",
+  "lineGroups": [
+    2
+  ],
+  "schoolTranslation": {
+    "label": "教材語意",
+    "paragraphs": [
+      "幽靜的山谷裡看不見人，只能聽到那說話的聲音。落日的影暈映入了深林，又照在青苔上景色宜人。"
+    ],
+    "lineGroups": [
+      2
+    ]
+  },
+  "childExplanation": {
+    "label": "姐姐版淺白解說",
+    "paragraphs": [
+      "安靜的山林裡看不見人，卻能聽見有人說話的聲音。",
+      "傍晚的陽光照進幽深的樹林，又落在地上的青苔上，形成一幅安靜而美麗的景色。"
+    ],
+    "lineGroups": [
+      1,
+      1
+    ]
+  },
+  "pronunciationNotes": [
+    {
+      "candidateId": "g3-6-1",
+      "word": "鹿柴",
+      "scope": "title",
+      "character": "柴",
+      "text": "「鹿柴」的「柴」：ㄌㄨˋ ㄓㄞˋ。",
+      "enabled": true,
+      "sourceRecord": {
+        "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=66107",
+        "additionalSources": [],
+        "reading": "ㄌㄨˋ ㄓㄞˋ",
+        "verificationType": "verified_dictionary",
+        "verificationDate": "2026-12-14",
+        "note": "詞條讀音與候選一致。"
+      }
+    },
+    {
+      "candidateId": "g3-6-2",
+      "word": "返景",
+      "scope": "body",
+      "character": "景",
+      "text": "「返景」的「景」：ㄈㄢˇ ㄧㄥˇ。",
+      "enabled": true,
+      "sourceRecord": {
+        "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=35251",
+        "additionalSources": [],
+        "reading": "ㄈㄢˇ ㄧㄥˇ",
+        "verificationType": "verified_dictionary",
+        "verificationDate": "2026-12-14",
+        "note": "詞條讀音與候選一致。"
+      }
+    },
+    {
+      "candidateId": "g3-6-3",
+      "word": "青苔",
+      "scope": "body",
+      "character": "苔",
+      "text": "「青苔」的「苔」：ㄑㄧㄥ ㄊㄞˊ。",
+      "enabled": true,
+      "sourceRecord": {
+        "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=25551",
+        "additionalSources": [],
+        "reading": "ㄑㄧㄥ ㄊㄞˊ",
+        "verificationType": "verified_dictionary",
+        "verificationDate": "2026-12-14",
+        "note": "詞條讀音與候選一致。"
+      }
+    }
+  ]
+}

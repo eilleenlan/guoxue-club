@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "workId": "du-zuo-jing-ting-shan",
+  "lineGroups": [
+    2
+  ],
+  "schoolTranslation": {
+    "label": "教材語意",
+    "paragraphs": [
+      "那一群群飛鳥都已振翅高飛，不知去向了。天際僅剩的一片浮雲也十分悠哉的往遠方飄去。在這種時候，能和我靜靜對望而都不互覺厭煩的，只有這座敬亭山罷了。"
+    ],
+    "lineGroups": [
+      2
+    ]
+  },
+  "childExplanation": {
+    "label": "姐姐版淺白解說",
+    "paragraphs": [
+      "鳥兒們都飛遠了，天空中孤單的一朵白雲，也慢慢飄走了。",
+      "詩人靜靜地望著敬亭山，就好像山也在望著他。彼此怎麼看都不覺得厭煩。"
+    ],
+    "lineGroups": [
+      1,
+      1
+    ]
+  },
+  "pronunciationNotes": [
+    {
+      "candidateId": "g3-2-1",
+      "word": "厭",
+      "scope": "body",
+      "character": "厭",
+      "text": "「厭」的「厭」：ㄧㄢˋ。",
+      "enabled": true,
+      "sourceRecord": {
+        "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=41889",
+        "additionalSources": [],
+        "reading": "ㄧㄢˋ",
+        "verificationType": "verified_dictionary",
+        "verificationDate": "2026-12-14",
+        "note": "相看不厭，依滿足／厭煩語境，讀ㄧㄢˋ。"
+      }
+    }
+  ]
+}

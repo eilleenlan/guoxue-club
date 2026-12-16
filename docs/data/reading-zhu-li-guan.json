@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "workId": "zhu-li-guan",
+  "lineGroups": [
+    2
+  ],
+  "schoolTranslation": {
+    "label": "教材語意",
+    "paragraphs": [
+      "我獨自坐在幽靜的竹林裡，一面撥琴絃，一面自己唱和，在寂靜的深林中，沒有人來打擾，只有天上明月光照進深林中，仿佛在默默陪伴著我。"
+    ],
+    "lineGroups": [
+      2
+    ]
+  },
+  "childExplanation": {
+    "label": "姐姐版淺白解說",
+    "paragraphs": [
+      "詩人獨自坐在安靜的竹林裡，一邊彈琴，一邊放聲吟唱。",
+      "沒有人知道他在這片幽深的竹林裡，只有明亮的月光照著他，就像月亮在陪伴他一樣。"
+    ],
+    "lineGroups": [
+      1,
+      1
+    ]
+  },
+  "pronunciationNotes": [
+    {
+      "candidateId": "g3-11-1",
+      "word": "幽篁",
+      "scope": "body",
+      "character": "篁",
+      "text": "「幽篁」的「篁」：ㄧㄡ ㄏㄨㄤˊ。",
+      "enabled": true,
+      "sourceRecord": {
+        "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=153555",
+        "additionalSources": [],
+        "reading": "ㄧㄡ ㄏㄨㄤˊ",
+        "verificationType": "verified_dictionary",
+        "verificationDate": "2026-12-14",
+        "note": "詞條讀音與候選一致。"
+      }
+    },
+    {
+      "candidateId": "g3-11-2",
+      "word": "長嘯",
+      "scope": "body",
+      "character": "嘯",
+      "text": "「長嘯」的「嘯」：ㄔㄤˊ ㄒㄧㄠˋ。",
+      "enabled": true,
+      "sourceRecord": {
+        "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=123688",
+        "additionalSources": [],
+        "reading": "ㄔㄤˊ ㄒㄧㄠˋ",
+        "verificationType": "verified_dictionary",
+        "verificationDate": "2026-12-14",
+        "note": "詞條讀音與候選一致。"
+      }
+    }
+  ]
+}

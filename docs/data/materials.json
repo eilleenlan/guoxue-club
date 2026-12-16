@@ -1116,7 +1116,8 @@
       "layout": "poem-lines",
       "punctuation": "classical-dialogue",
       "practiceMode": "full",
-      "sortOrder": 100
+      "sortOrder": 100,
+      "readingSupport": true
     },
     {
       "id": "du-zuo-jing-ting-shan",
@@ -1134,7 +1135,8 @@
       "layout": "poem-lines",
       "punctuation": "classical-dialogue",
       "practiceMode": "full",
-      "sortOrder": 101
+      "sortOrder": 101,
+      "readingSupport": true
     },
     {
       "id": "deng-le-you-yuan",
@@ -1152,7 +1154,8 @@
       "layout": "poem-lines",
       "punctuation": "classical-dialogue",
       "practiceMode": "full",
-      "sortOrder": 102
+      "sortOrder": 102,
+      "readingSupport": true
     },
     {
       "id": "jiang-xue",
@@ -1170,7 +1173,8 @@
       "layout": "poem-lines",
       "punctuation": "classical-dialogue",
       "practiceMode": "full",
-      "sortOrder": 103
+      "sortOrder": 103,
+      "readingSupport": true
     },
     {
       "id": "ba-zhen-tu",
@@ -1188,7 +1192,8 @@
       "layout": "poem-lines",
       "punctuation": "classical-dialogue",
       "practiceMode": "full",
-      "sortOrder": 104
+      "sortOrder": 104,
+      "readingSupport": true
     },
     {
       "id": "lu-zhai",
@@ -1206,7 +1211,8 @@
       "layout": "poem-lines",
       "punctuation": "classical-dialogue",
       "practiceMode": "full",
-      "sortOrder": 105
+      "sortOrder": 105,
+      "readingSupport": true
     },
     {
       "id": "xun-yin-zhe-bu-yu",
@@ -1224,7 +1230,8 @@
       "layout": "poem-lines",
       "punctuation": "classical-dialogue",
       "practiceMode": "full",
-      "sortOrder": 106
+      "sortOrder": 106,
+      "readingSupport": true
     },
     {
       "id": "min-nong-shi",
@@ -1242,7 +1249,8 @@
       "layout": "poem-lines",
       "punctuation": "classical-dialogue",
       "practiceMode": "full",
-      "sortOrder": 107
+      "sortOrder": 107,
+      "readingSupport": true
     },
     {
       "id": "tan-qin",
@@ -1261,7 +1269,8 @@
       "layout": "poem-lines",
       "punctuation": "classical-dialogue",
       "practiceMode": "full",
-      "sortOrder": 108
+      "sortOrder": 108,
+      "readingSupport": true
     },
     {
       "id": "zhu-li-guan",
@@ -1279,7 +1288,8 @@
       "layout": "poem-lines",
       "punctuation": "classical-dialogue",
       "practiceMode": "full",
-      "sortOrder": 110
+      "sortOrder": 110,
+      "readingSupport": true
     },
     {
       "id": "xiang-si",
@@ -1297,7 +1307,8 @@
       "layout": "poem-lines",
       "punctuation": "classical-dialogue",
       "practiceMode": "full",
-      "sortOrder": 111
+      "sortOrder": 111,
+      "readingSupport": true
     },
     {
       "id": "za-shi-wang-wei",

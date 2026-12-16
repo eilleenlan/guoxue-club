@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "workId": "min-nong-shi",
+  "lineGroups": [
+    2
+  ],
+  "schoolTranslation": {
+    "label": "教材語意",
+    "paragraphs": [
+      "盛夏中午，烈日炎炎，農民還在勞作，汗珠滴入泥土。有誰想到，我們碗中的米飯，粒粒飽含著農民的血汗？"
+    ],
+    "lineGroups": [
+      2
+    ]
+  },
+  "childExplanation": {
+    "label": "姐姐版淺白解說",
+    "paragraphs": [
+      "中午的太陽非常炎熱，農夫仍然辛苦地在田裡工作，汗水一滴滴落在泥土上。",
+      "我們每天吃的米飯，每一粒都是農夫辛苦種出來的，所以要珍惜食物，不隨意浪費。"
+    ],
+    "lineGroups": [
+      1,
+      1
+    ]
+  },
+  "pronunciationNotes": [
+    {
+      "candidateId": "g3-8-1",
+      "word": "憫",
+      "scope": "title",
+      "character": "憫",
+      "text": "「憫」的「憫」：ㄇㄧㄣˇ。",
+      "enabled": true,
+      "sourceRecord": {
+        "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=4784",
+        "additionalSources": [],
+        "reading": "ㄇㄧㄣˇ",
+        "verificationType": "verified_dictionary",
+        "verificationDate": "2026-12-14",
+        "note": "詞條讀音與候選一致。"
+      }
+    },
+    {
+      "candidateId": "g3-8-2",
+      "word": "禾",
+      "scope": "body",
+      "character": "禾",
+      "text": "「鋤禾」的「禾」：ㄏㄜˊ。",
+      "enabled": true,
+      "sourceRecord": {
+        "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=19014",
+        "additionalSources": [],
+        "reading": "ㄏㄜˊ",
+        "verificationType": "verified_dictionary",
+        "verificationDate": "2026-12-14",
+        "note": "詞條讀音與候選一致。"
+      }
+    },
+    {
+      "candidateId": "g3-8-3",
+      "word": "飧",
+      "scope": "body",
+      "character": "飧",
+      "text": "「飧」的「飧」：ㄙㄨㄣ。",
+      "enabled": true,
+      "sourceRecord": {
+        "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=39258",
+        "additionalSources": [],
+        "reading": "ㄙㄨㄣ",
+        "verificationType": "verified_dictionary",
+        "verificationDate": "2026-12-14",
+        "note": "詞條讀音與候選一致。"
+      }
+    }
+  ]
+}

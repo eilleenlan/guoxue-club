@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "workId": "ba-zhen-tu",
+  "lineGroups": [
+    2
+  ],
+  "schoolTranslation": {
+    "label": "教材語意",
+    "paragraphs": [
+      "諸葛亮最有名的功績在於確立魏、蜀、吳三國並存的局面。他的卓著名聲成就於創制八陣圖。江水衝擊，八陣圖的石堆巍然不動，他所遺憾的是沒能吞併東吳。"
+    ],
+    "lineGroups": [
+      2
+    ]
+  },
+  "childExplanation": {
+    "label": "姐姐版淺白解說",
+    "paragraphs": [
+      "諸葛亮幫助蜀國建立了與魏國、吳國並立的局面，也因為設計出有名的八陣圖而受到人們敬佩。",
+      "即使江水不斷沖刷，八陣圖的石堆仍然沒有移動。詩人看著這些石頭，想起三國時代未能完成的統一大業，感到十分遺憾。"
+    ],
+    "lineGroups": [
+      1,
+      1
+    ]
+  },
+  "pronunciationNotes": [
+    {
+      "candidateId": "g3-5-1",
+      "word": "遺恨",
+      "scope": "body",
+      "character": "恨",
+      "text": "「遺恨」的「恨」：ㄧˊ ㄏㄣˋ。",
+      "enabled": true,
+      "sourceRecord": {
+        "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=150611",
+        "additionalSources": [],
+        "reading": "ㄧˊ ㄏㄣˋ",
+        "verificationType": "verified_dictionary",
+        "verificationDate": "2026-12-14",
+        "note": "詞條讀音與候選一致。"
+      }
+    }
+  ]
+}

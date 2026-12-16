@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "workId": "jiang-xue",
+  "lineGroups": [
+    2
+  ],
+  "schoolTranslation": {
+    "label": "教材語意",
+    "paragraphs": [
+      "天氣嚴寒，大雪紛飛，連綿的山峰，看不見一隻飛鳥；無數的鄉間小路，也沒有人的蹤跡。在這空蕩蕩的世界，只有一個身穿蓑衣，頭戴斗笠的老翁，撐著一葉小舟，獨自在白雪紛飛的寒江垂釣。"
+    ],
+    "lineGroups": [
+      2
+    ]
+  },
+  "childExplanation": {
+    "label": "姐姐版淺白解說",
+    "paragraphs": [
+      "大雪覆蓋了山林，山中看不見飛鳥，小路上也看不到人的蹤影。",
+      "江面上只有一艘小船，一位穿著蓑衣、戴著斗笠的老爺爺，獨自在寒冷的江上冒雪釣魚。"
+    ],
+    "lineGroups": [
+      1,
+      1
+    ]
+  },
+  "pronunciationNotes": [
+    {
+      "candidateId": "g3-4-1",
+      "word": "徑",
+      "scope": "body",
+      "character": "徑",
+      "text": "「徑」的「徑」：ㄐㄧㄥˋ。",
+      "enabled": true,
+      "sourceRecord": {
+        "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=23757",
+        "additionalSources": [],
+        "reading": "ㄐㄧㄥˋ",
+        "verificationType": "verified_dictionary",
+        "verificationDate": "2026-12-14",
+        "note": "詞條讀音與候選一致。"
+      }
+    },
+    {
+      "candidateId": "g3-4-2",
+      "word": "蓑笠",
+      "scope": "body",
+      "character": "笠",
+      "text": "「蓑笠」的「笠」：ㄙㄨㄛ ㄌㄧˋ。",
+      "enabled": true,
+      "sourceRecord": {
+        "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=145573",
+        "additionalSources": [],
+        "reading": "ㄙㄨㄛ ㄌㄧˋ",
+        "verificationType": "verified_dictionary",
+        "verificationDate": "2026-12-14",
+        "note": "詞條讀音與候選一致。"
+      }
+    },
+    {
+      "candidateId": "g3-4-3",
+      "word": "翁",
+      "scope": "body",
+      "character": "翁",
+      "text": "「翁」的「翁」：ㄨㄥ。",
+      "enabled": true,
+      "sourceRecord": {
+        "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=44119",
+        "additionalSources": [],
+        "reading": "ㄨㄥ",
+        "verificationType": "verified_dictionary",
+        "verificationDate": "2026-12-14",
+        "note": "詞條讀音與候選一致。"
+      }
+    }
+  ]
+}

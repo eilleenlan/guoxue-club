@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "workId": "xiang-si",
+  "lineGroups": [
+    2
+  ],
+  "schoolTranslation": {
+    "label": "教材語意",
+    "paragraphs": [
+      "鮮紅圓圓的紅豆，生長在陽光明媚的南方，春暖花開的季節，不知又生出多少？希望思念的人兒多多採集，小小紅豆引人相思。"
+    ],
+    "lineGroups": [
+      2
+    ]
+  },
+  "childExplanation": {
+    "label": "姐姐版淺白解說",
+    "paragraphs": [
+      "紅豆生長在南方，春天到了，不知道又長出了多少新的枝條。",
+      "詩人希望對方多採一些紅豆，因為紅豆最能代表對親友的思念。"
+    ],
+    "lineGroups": [
+      1,
+      1
+    ]
+  },
+  "pronunciationNotes": [
+    {
+      "candidateId": "g3-12-1",
+      "word": "采擷",
+      "scope": "body",
+      "character": "擷",
+      "text": "「采擷」的「擷」：ㄘㄞˇ ㄐㄧㄝˊ。",
+      "enabled": true,
+      "sourceRecord": {
+        "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=37997",
+        "additionalSources": [
+          "https://dict.revised.moe.edu.tw/dictView.jsp?ID=6950",
+          "https://dict.concised.moe.edu.tw/dictView.jsp?ID=22109",
+          "https://dict.revised.moe.edu.tw/dictView.jsp?ID=141239"
+        ],
+        "reading": "ㄘㄞˇ ㄐㄧㄝˊ",
+        "verificationType": "verified_context",
+        "verificationDate": "2026-12-14",
+        "note": "簡編本採擷為同義詞形；保留教材采字。修訂本擷引用原詩，另音ㄒㄧㄝˊ不作主標。"
+      }
+    }
+  ]
+}

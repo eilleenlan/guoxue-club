@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "workId": "xun-yin-zhe-bu-yu",
+  "lineGroups": [
+    2
+  ],
+  "schoolTranslation": {
+    "label": "教材語意",
+    "paragraphs": [
+      "我在松樹下問一個小孩子說：「你的師父呢？」他說：「師父採藥去了，就在這座山裡面。可是白雲重重，不知道在哪裡才找得到他？」"
+    ],
+    "lineGroups": [
+      2
+    ]
+  },
+  "childExplanation": {
+    "label": "姐姐版淺白解說",
+    "paragraphs": [
+      "詩人在松樹下遇見一個小孩，便問他師父在哪裡。小孩回答，師父到山裡採藥去了。",
+      "雖然知道師父就在這座山裡，但是山中雲霧太多，不知道他究竟在哪個地方。"
+    ],
+    "lineGroups": [
+      1,
+      1
+    ]
+  },
+  "pronunciationNotes": [
+    {
+      "candidateId": "g3-7-1",
+      "word": "隱者",
+      "scope": "title",
+      "character": "隱",
+      "text": "「隱者」的「隱」：ㄧㄣˇ ㄓㄜˇ。",
+      "enabled": true,
+      "sourceRecord": {
+        "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=157026",
+        "additionalSources": [],
+        "reading": "ㄧㄣˇ ㄓㄜˇ",
+        "verificationType": "verified_dictionary",
+        "verificationDate": "2026-12-14",
+        "note": "詞條讀音與候選一致。"
+      }
+    }
+  ]
+}
