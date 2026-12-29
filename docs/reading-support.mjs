@@ -25,7 +25,17 @@ export function createZhuyinAnnotation(reading){
 }
 export function locateReadingNotes(text,notes,scope='body'){
  const anchors=[];
- notes.forEach((note,noteIndex)=>{if((note.scope??'body')!==scope)return;const scoped=note.text.match(/^「([^」]+)」的「([^」]+)」/u),character=scoped?.[2]??note.character??note.text.match(/^「([\p{Script=Han}])」/u)?.[1];if(!character||[...character].length!==1)return;
+ notes.forEach((note,noteIndex)=>{if((note.scope??'body')!==scope)return;
+  if(note.anchor&&note.focus){
+   for(const target of note.targets??[note]){
+    const parts=text.split('\n\n'),part=target.paragraph?parts[target.paragraph-1]:text;if(part===undefined)continue;
+    const prefix=target.paragraph?parts.slice(0,target.paragraph-1).reduce((n,p)=>n+p.length+2,0):0;
+    const at=part.indexOf(target.anchor),inside=target.anchor.indexOf(target.focus);if(at<0||inside<0)continue;
+    const end=prefix+at+inside+target.focus.length,offset=[...text.slice(0,end)].length-1;
+    anchors.push({offset,character:[...target.focus].at(-1),noteIndex});
+   }
+   return;
+  }const scoped=note.text.match(/^「([^」]+)」的「([^」]+)」/u),character=scoped?.[2]??note.character??note.text.match(/^「([\p{Script=Han}])」/u)?.[1];if(!character||[...character].length!==1)return;
   if(scoped){const phrase=scoped[1],within=phrase.lastIndexOf(character);if(within<0)return;let start=0,index;while((index=text.indexOf(phrase,start))!==-1){anchors.push({offset:[...text.slice(0,index+within)].length,character,noteIndex});start=index+phrase.length;}}
   else [...text].forEach((c,offset)=>{if(c===character)anchors.push({offset,character,noteIndex});});
  });return anchors.sort((a,b)=>a.offset-b.offset||a.noteIndex-b.noteIndex);
@@ -167,12 +177,35 @@ export async function renderReadingSupport(work){
     if(marker)focusReadingTarget(marker);
    };
    returnLinks.push(back);
+   for(const source of note.sources??[]){const link=node('a',source.title);link.href=source.url;link.target='_blank';link.rel='noopener noreferrer';item.append(document.createTextNode(' '),link);}
    item.append(document.createTextNode(' '),back);
    list.append(item);
   });
+  function appendCollapse(details, heading, label){
+   if(!data.bottomCollapseControls)return;
+   heading.id=details.id+'-title';
+   const button=node('button','收合'+label);button.type='button';button.className='text-button';button.setAttribute('aria-controls',details.id);
+   button.onclick=()=>{details.open=false;focusReadingTarget(heading);};
+   details.append(button);
+  }
   notes.append(summary,list);
+  if(readingNotes.length)appendCollapse(notes,summary,'讀音備註');
   if(readingNotes.length)content.append(notes);
-  content.hidden=!readingNotes.length;
+  const supplement=data.supplement;
+  if(supplement?.stories?.length){
+   const extra=node('details'),heading=node('summary',supplement.title);extra.id='reading-supplement';extra.className='reading-explanation';extra.open=supplement.default_collapsed===false;extra.append(heading,node('p',supplement.label));
+   for(const story of supplement.stories){
+    const article=node('section');article.append(node('h3',story.person),node('p',story.quote),node('p',story.story),node('p','記憶線索：'+story.memory));
+    if(story.keyword)article.append(node('p','關鍵詞：'+story.keyword));
+    if(story.source_note)article.append(node('p',story.source_note));
+    const sources=node('p');for(const source of story.sources??[]){const link=node('a',source.title);link.href=source.url;link.target='_blank';link.rel='noopener noreferrer';sources.append(link,document.createTextNode(' '));}article.append(sources);extra.append(article);
+   }
+   if(supplement.mnemonic)extra.append(node('p','記憶口訣：'+supplement.mnemonic));
+   if(supplement.keyword_sequence)extra.append(node('p','關鍵詞順序：'+supplement.keyword_sequence.join(' → ')));
+   appendCollapse(extra,heading,supplement.title);
+   content.append(extra);
+  }
+  content.hidden=!readingNotes.length&&!supplement?.stories?.length;
   paintHeading(document.getElementById('reading-title'), 'title');
   paintHeading(document.getElementById('reading-author'), 'author');
   paintText();

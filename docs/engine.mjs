@@ -74,7 +74,7 @@ export function shuffle(items, random=Math.random) {
   if(result.length>1 && result.every((v,i)=>v.id===items[i].id)) result.push(result.shift());
   return result;
 }
-export function createQuestion(work, count, previousStart=null, random=Math.random) {
+export function createQuestion(work, count, previousStart=null, random=Math.random, paragraphIndex=null) {
   const check=validateWork(work);
   if(!check.playable) throw new Error('教材尚未核對');
   if(work.practiceMode==='full'||(work.allowFullChallenge===true&&count==='full')){
@@ -83,7 +83,8 @@ export function createQuestion(work, count, previousStart=null, random=Math.rand
   }
   if(work.practiceMode==='random-contiguous'){
     if(!Number.isInteger(count)||count<2||count>questionLimit(work))throw new Error('片段數超出範圍');
-    const paragraphs=[...new Set(check.segments.map(s=>s.paragraph))].filter(p=>check.segments.filter(s=>s.paragraph===p).length>=2);
+    const paragraphs=[...new Set(check.segments.map(s=>s.paragraph))].filter(p=>check.segments.filter(s=>s.paragraph===p).length>=2&&(paragraphIndex===null||p===paragraphIndex));
+    if(!paragraphs.length)throw Error('所選段落無法出題');
     const paragraph=paragraphs[Math.floor(random()*paragraphs.length)];
     const pool=check.segments.filter(s=>s.paragraph===paragraph),actual=Math.min(count,pool.length);
     const candidates=pool.slice(0,pool.length-actual+1).map(s=>s.index);

@@ -1,0 +1,472 @@
+{
+  "schemaVersion": 1,
+  "workId": "sheng-yu-you-huan-si-yu-an-le",
+  "source": "使用者提供的學校教材",
+  "sourceTextSha256": "d59ce346bbd5c1071e516fd630b6c7d7663569faf5713e07d124226d42c48a1b",
+  "schoolTranslation": {
+    "label": "教材白話｜詳實語譯",
+    "paragraphs": [
+      "孟子說：「虞舜本在歷山耕田，被堯起用，成為天子。傅說本在傅巖替人築牆，被殷高宗舉用為相。膠鬲本在販賣魚鹽，受到周文王的薦舉，作了紂王的大臣。管夷吾囚禁在監獄裡，得到鮑叔牙的推薦，被齊桓公舉用為相。孫叔敖避禍住在海濱，被楚莊王舉用為相。百里奚身為奴隸，被秦穆公贖回來作了大夫。因此，上天將要把重大的責任降給這個人的時候，必定先困苦他的心志，勞累他的筋骨，使他身體肌膚因飢餓而瘦弱，使他身家窮困貧乏，又使他所作所為受到阻撓，以上那些遭遇，都是用來激勵他的心志，堅忍他的性情，增加他本來所欠缺的能力。",
+      "人往往犯了過錯，然後才曉得改過。因內心常感受到重大的困難，思慮受到阻塞，不能順暢，然後才能奮發振作。因人家的不滿表現在臉色上，發出聲音或說出話來勸誡他，然後才能明白通曉。在國內如果沒有守法度的大臣和輔政的賢士，在國外又沒有敵國的威脅和外來的憂患，這樣的國家常常會滅亡。由此可知道，人在憂患中常能發憤圖強，求得生存；沉溺於安樂，反而會招致毀滅。」"
+    ]
+  },
+  "childExplanation": {
+    "label": "姐姐版淺白解說",
+    "paragraphs": [
+      "孟子列舉了六位古代人物。他們原本有的在耕田，有的在築牆，有的甚至曾經被關在監獄裡，後來卻受到重用，成為能夠承擔重大責任的人。孟子認為，一個人要承擔重大的責任，往往需要經過各種磨練。生活中的困難與挫折，可以讓人鍛鍊意志、培養耐力，並學會原本不具備的能力。",
+      "人犯了錯，才有機會發現自己的問題並加以改正。遇到困難時，也可能因此努力思考、振作起來。別人的批評和勸告，則能幫助自己看清不足。國家也是如此。如果國內沒有敢於勸諫的賢臣，國外又沒有任何威脅，就容易失去警覺，最後走向衰敗。孟子藉此提醒我們：面對困難時保持警覺、努力改善，才能不斷成長；如果只貪圖安逸而失去進取心，就可能逐漸衰敗。"
+    ]
+  },
+  "pronunciationNotes": [
+    {
+      "paragraph": 1,
+      "anchor": "舜發於畎畝之中",
+      "focus": "舜",
+      "zhuyin": "ㄕㄨㄣˋ",
+      "meaning": "傳說中的上古帝王。",
+      "evidence_type": "簡編本字詞",
+      "sources": [
+        {
+          "title": "教育部國語辭典簡編本",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=35753"
+        }
+      ],
+      "enabled": true,
+      "character": "舜",
+      "text": "「舜」讀 ㄕㄨㄣˋ。傳說中的上古帝王。"
+    },
+    {
+      "paragraph": 1,
+      "anchor": "畎畝",
+      "focus": "畎畝",
+      "zhuyin": "ㄑㄩㄢˇ ㄇㄨˇ",
+      "meaning": "田地。",
+      "evidence_type": "重編本完整詞條",
+      "sources": [
+        {
+          "title": "教育部重編國語辭典修訂本",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=103746"
+        }
+      ],
+      "enabled": true,
+      "character": "畝",
+      "text": "「畎畝」讀 ㄑㄩㄢˇ ㄇㄨˇ。田地。"
+    },
+    {
+      "paragraph": 1,
+      "anchor": "傅說",
+      "focus": "傅說",
+      "zhuyin": "ㄈㄨˋ ㄩㄝˋ",
+      "meaning": "商朝武丁的賢相。說在姓名中讀ㄩㄝˋ。",
+      "evidence_type": "重編本完整人名",
+      "sources": [
+        {
+          "title": "教育部重編國語辭典修訂本",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=39474"
+        }
+      ],
+      "enabled": true,
+      "character": "說",
+      "text": "「傅說」讀 ㄈㄨˋ ㄩㄝˋ。商朝武丁的賢相。說在姓名中讀ㄩㄝˋ。"
+    },
+    {
+      "paragraph": 1,
+      "anchor": "版築",
+      "focus": "版築",
+      "zhuyin": "ㄅㄢˇ ㄓㄨˊ",
+      "meaning": "用木板夾住泥土，夯實成牆。",
+      "evidence_type": "重編本完整詞條、本文例句",
+      "sources": [
+        {
+          "title": "教育部重編國語辭典修訂本",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=16655"
+        }
+      ],
+      "enabled": true,
+      "character": "築",
+      "text": "「版築」讀 ㄅㄢˇ ㄓㄨˊ。用木板夾住泥土，夯實成牆。"
+    },
+    {
+      "paragraph": 1,
+      "anchor": "膠鬲",
+      "focus": "膠鬲",
+      "zhuyin": "ㄐㄧㄠ ㄍㄜˊ",
+      "meaning": "商末賢人；鬲在人名讀ㄍㄜˊ。",
+      "evidence_type": "重編本完整人名",
+      "sources": [
+        {
+          "title": "教育部重編國語辭典修訂本",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=91367"
+        }
+      ],
+      "enabled": true,
+      "character": "鬲",
+      "text": "「膠鬲」讀 ㄐㄧㄠ ㄍㄜˊ。商末賢人；鬲在人名讀ㄍㄜˊ。"
+    },
+    {
+      "paragraph": 1,
+      "anchor": "管夷吾",
+      "focus": "管夷吾",
+      "zhuyin": "ㄍㄨㄢˇ ㄧˊ ㄨˊ",
+      "meaning": "又稱管仲，齊國名相。",
+      "evidence_type": "重編本完整人名",
+      "sources": [
+        {
+          "title": "教育部重編國語辭典修訂本",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=74117"
+        }
+      ],
+      "enabled": true,
+      "character": "吾",
+      "text": "「管夷吾」讀 ㄍㄨㄢˇ ㄧˊ ㄨˊ。又稱管仲，齊國名相。"
+    },
+    {
+      "paragraph": 1,
+      "anchor": "孫叔敖",
+      "focus": "孫叔敖",
+      "zhuyin": "ㄙㄨㄣ ㄕㄨˊ ㄠˊ",
+      "meaning": "楚國名相；叔讀二聲。",
+      "evidence_type": "重編本完整人名",
+      "sources": [
+        {
+          "title": "教育部重編國語辭典修訂本",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=146112"
+        }
+      ],
+      "enabled": true,
+      "character": "敖",
+      "text": "「孫叔敖」讀 ㄙㄨㄣ ㄕㄨˊ ㄠˊ。楚國名相；叔讀二聲。"
+    },
+    {
+      "paragraph": 1,
+      "anchor": "百里奚",
+      "focus": "百里奚",
+      "zhuyin": "ㄅㄞˇ ㄌㄧˇ ㄒㄧ",
+      "meaning": "秦國大夫。百里傒為同一人異寫，教材保留奚。",
+      "evidence_type": "重編本人名異寫",
+      "sources": [
+        {
+          "title": "教育部重編國語辭典修訂本",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=14224"
+        }
+      ],
+      "enabled": true,
+      "character": "奚",
+      "text": "「百里奚」讀 ㄅㄞˇ ㄌㄧˇ ㄒㄧ。秦國大夫。百里傒為同一人異寫，教材保留奚。"
+    },
+    {
+      "paragraph": 1,
+      "anchor": "大任",
+      "focus": "大任",
+      "zhuyin": "ㄉㄚˋ ㄖㄣˋ",
+      "meaning": "重大的責任。",
+      "evidence_type": "重編本完整詞條",
+      "sources": [
+        {
+          "title": "教育部重編國語辭典修訂本",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=41720"
+        }
+      ],
+      "enabled": true,
+      "character": "任",
+      "text": "「大任」讀 ㄉㄚˋ ㄖㄣˋ。重大的責任。"
+    },
+    {
+      "paragraph": 1,
+      "anchor": "空乏",
+      "focus": "空乏",
+      "zhuyin": "ㄎㄨㄥˋ ㄈㄚˊ",
+      "meaning": "使人陷入窮困。空讀四聲。",
+      "evidence_type": "簡編本空字例詞、重編完整詞條與本文例句",
+      "sources": [
+        {
+          "title": "教育部國語辭典簡編本",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=18975"
+        },
+        {
+          "title": "教育部重編國語辭典修訂本",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=79070"
+        }
+      ],
+      "enabled": true,
+      "character": "乏",
+      "text": "「空乏」讀 ㄎㄨㄥˋ ㄈㄚˊ。使人陷入窮困。空讀四聲。"
+    },
+    {
+      "paragraph": 1,
+      "anchor": "行拂亂其所為",
+      "focus": "拂",
+      "zhuyin": "ㄈㄨˊ",
+      "meaning": "違逆、阻撓；此處不是輔助。",
+      "evidence_type": "簡編本拂字本文例句",
+      "sources": [
+        {
+          "title": "教育部國語辭典簡編本",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=6329"
+        }
+      ],
+      "enabled": true,
+      "character": "拂",
+      "text": "「拂」讀 ㄈㄨˊ。違逆、阻撓；此處不是輔助。"
+    },
+    {
+      "paragraph": 1,
+      "anchor": "曾益其所不能",
+      "focus": "曾",
+      "zhuyin": "ㄗㄥ",
+      "meaning": "同增，增加；不讀ㄘㄥˊ。",
+      "evidence_type": "重編本曾字本文例句",
+      "sources": [
+        {
+          "title": "教育部重編國語辭典修訂本",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=9594"
+        }
+      ],
+      "enabled": true,
+      "character": "曾",
+      "text": "「曾」讀 ㄗㄥ。同增，增加；不讀ㄘㄥˊ。"
+    },
+    {
+      "paragraph": 2,
+      "anchor": "衡於慮",
+      "focus": "衡",
+      "zhuyin": "ㄏㄥˊ",
+      "meaning": "同橫，指思慮受到阻塞。",
+      "evidence_type": "簡編本字音、重編本困心衡慮語境",
+      "sources": [
+        {
+          "title": "教育部國語辭典簡編本",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=19843"
+        },
+        {
+          "title": "教育部重編國語辭典修訂本",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=78523"
+        }
+      ],
+      "enabled": true,
+      "character": "衡",
+      "text": "「衡」讀 ㄏㄥˊ。同橫，指思慮受到阻塞。"
+    },
+    {
+      "paragraph": 2,
+      "anchor": "徵於色",
+      "focus": "徵",
+      "zhuyin": "ㄓㄥ",
+      "meaning": "表現在臉色上，有顯現的意思；非音律的徵。",
+      "evidence_type": "簡編本語境核證、集注",
+      "sources": [
+        {
+          "title": "教育部國語辭典簡編本",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=30287"
+        },
+        {
+          "title": "朱熹孟子集注",
+          "url": "https://www.chineseclassic.com/content/77"
+        }
+      ],
+      "enabled": true,
+      "character": "徵",
+      "text": "「徵」讀 ㄓㄥ。表現在臉色上，有顯現的意思；非音律的徵。"
+    },
+    {
+      "paragraph": 2,
+      "anchor": "而後喻",
+      "focus": "喻",
+      "zhuyin": "ㄩˋ",
+      "meaning": "明白、了解。",
+      "evidence_type": "簡編本字義語境",
+      "sources": [
+        {
+          "title": "教育部國語辭典簡編本",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=44490"
+        }
+      ],
+      "enabled": true,
+      "character": "喻",
+      "text": "「喻」讀 ㄩˋ。明白、了解。"
+    },
+    {
+      "paragraph": 2,
+      "anchor": "法家拂士",
+      "focus": "拂士",
+      "zhuyin": "ㄅㄧˋ ㄕˋ",
+      "meaning": "輔佐君主的賢士；此拂通弼。",
+      "evidence_type": "簡編本拂字例詞、重編本完整詞條",
+      "sources": [
+        {
+          "title": "教育部國語辭典簡編本",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=1314"
+        },
+        {
+          "title": "教育部重編國語辭典修訂本",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=17838"
+        }
+      ],
+      "enabled": true,
+      "character": "士",
+      "text": "「拂士」讀 ㄅㄧˋ ㄕˋ。輔佐君主的賢士；此拂通弼。"
+    },
+    {
+      "paragraph": 2,
+      "anchor": "國恆亡",
+      "focus": "恆",
+      "zhuyin": "ㄏㄥˊ",
+      "meaning": "常常；人恆過的恆也同音同義。",
+      "evidence_type": "簡編本字音、語境核證",
+      "sources": [
+        {
+          "title": "教育部國語辭典簡編本",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=19807"
+        }
+      ],
+      "enabled": true,
+      "character": "恆",
+      "text": "「恆」讀 ㄏㄥˊ。常常；人恆過的恆也同音同義。",
+      "targets": [
+        {
+          "paragraph": 2,
+          "anchor": "人恆過",
+          "focus": "恆"
+        },
+        {
+          "paragraph": 2,
+          "anchor": "國恆亡",
+          "focus": "恆"
+        }
+      ]
+    }
+  ],
+  "supplement": {
+    "title": "六位人物的典故",
+    "default_collapsed": true,
+    "label": "延伸理解・非教材原文或新增背誦範圍",
+    "stories": [
+      {
+        "person": "舜",
+        "quote": "舜發於畎畝之中",
+        "keyword": "畎畝",
+        "memory": "耕田 → 天子",
+        "story": "傳說舜原本在歷山耕田，家境和家庭處境都不容易。他仍努力生活，得到眾人的信任。堯聽到有人推薦舜，考察他的品行和才能，最後讓他承擔治理天下的責任。",
+        "sources": [
+          {
+            "title": "史記・五帝本紀",
+            "url": "https://ctext.org/text.pl?if=gb&node=4496&show=parallel"
+          },
+          {
+            "title": "教育部國語辭典簡編本",
+            "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=35753"
+          }
+        ],
+        "source_note": "上古傳說見古籍記載，不當成已證實的史實。"
+      },
+      {
+        "person": "傅說",
+        "quote": "傅說舉於版築之間",
+        "keyword": "版築",
+        "memory": "築牆 → 商相",
+        "story": "商王武丁想找有才能的大臣。據《史記》記載，他夢見一名叫說的賢人，派人尋找，發現這個人正在傅巖一帶從事築牆勞役。武丁與他交談後發現他很有才能，便任用他為相。",
+        "sources": [
+          {
+            "title": "史記・殷本紀",
+            "url": "https://www.wenlinshe.com/tw/chapter/zhongguolishi/shi-ji/yin-ben-ji/yin-ben-ji-yuan-wen-ji-zhu-shi.html"
+          },
+          {
+            "title": "教育部重編國語辭典修訂本",
+            "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=39474"
+          }
+        ],
+        "source_note": "夢中尋賢是古籍傳說；版築是夯土築牆的方法。"
+      },
+      {
+        "person": "膠鬲",
+        "quote": "膠鬲舉於魚鹽之中",
+        "keyword": "魚鹽",
+        "memory": "賣魚鹽 → 受薦為臣",
+        "story": "按照朱熹《孟子集注》的解釋，膠鬲遇上亂世，曾靠販賣魚和鹽生活。周文王發現他的才德而薦用他。孟子藉他的經歷說明，普通的謀生工作並不妨礙一個人日後承擔重任。",
+        "sources": [
+          {
+            "title": "孟子集注・告子章句下",
+            "url": "https://www.chineseclassic.com/content/77"
+          },
+          {
+            "title": "教育部重編國語辭典修訂本",
+            "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=91367"
+          }
+        ],
+        "source_note": "主要依傳統注解；早期生平資料有限，不另編情節。教材譯為紂王的大臣，照原文保留。"
+      },
+      {
+        "person": "管夷吾",
+        "quote": "管夷吾舉於士",
+        "keyword": "士",
+        "memory": "監獄 → 齊相",
+        "story": "管夷吾就是管仲。他原先支持公子糾，齊桓公即位後，他成了囚犯。但他的好友鮑叔牙知道他有治國的才能，向齊桓公推薦他。齊桓公不計前嫌，任用管仲治理齊國。",
+        "sources": [
+          {
+            "title": "史記・管晏列傳",
+            "url": "https://zh.wikisource.org/zh-hant/%E5%8F%B2%E8%A8%98%E4%B8%89%E5%AE%B6%E8%A8%BB/%E5%8D%B7062"
+          },
+          {
+            "title": "孟子集注・告子章句下",
+            "url": "https://www.chineseclassic.com/content/77"
+          }
+        ],
+        "source_note": "這裡的士按注解指掌刑獄的官吏，借指囚禁之處，不是讀書人。"
+      },
+      {
+        "person": "孫叔敖",
+        "quote": "孫叔敖舉於海",
+        "keyword": "海",
+        "memory": "隱居海濱 → 楚相",
+        "story": "按照《孟子集注》，孫叔敖曾隱居海濱。據《史記》記載，楚國的虞丘相發現他的才能，推薦他給楚莊王，讓他接任相位。他上任後重視百姓的生活，努力把國家治理好。",
+        "sources": [
+          {
+            "title": "孟子集注・告子章句下",
+            "url": "https://www.chineseclassic.com/content/77"
+          },
+          {
+            "title": "史記・循吏列傳",
+            "url": "https://zh.wikisource.org/zh-hant/%E5%8F%B2%E8%A8%98_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B7119"
+          }
+        ],
+        "source_note": "海濱出自傳統注解，史記只稱楚之處士，不推定具體地點或避禍細節。"
+      },
+      {
+        "person": "百里奚",
+        "quote": "百里奚舉於市",
+        "keyword": "市",
+        "memory": "五張羊皮 → 秦大夫",
+        "story": "據《史記》記載，百里奚原本是虞國大夫，國家滅亡後輾轉被楚人拘捕。秦穆公聽說他有才能，用五張公羊皮把他贖回來，任他處理國政，因此有了五羖大夫的稱號。",
+        "sources": [
+          {
+            "title": "史記・秦本紀",
+            "url": "https://ctext.org/text.pl?if=gb&node=4678&show=parallel"
+          },
+          {
+            "title": "孟子・萬章上",
+            "url": "https://ctext.org/mengzi/wan-zhang-i/zh"
+          },
+          {
+            "title": "教育部重編國語辭典修訂本",
+            "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=14224"
+          }
+        ],
+        "source_note": "不同古籍敘事有差異；孟子另篇否認百里奚自賣求官的說法，不混為一談。"
+      }
+    ],
+    "mnemonic": "舜耕田、傅築牆；膠賣魚鹽、管坐牢；孫居海、百贖回。",
+    "keyword_sequence": [
+      "畎畝",
+      "版築",
+      "魚鹽",
+      "士",
+      "海",
+      "市"
+    ]
+  },
+  "paragraphIds": [
+    "sheng-yu-you-huan-si-yu-an-le-p1",
+    "sheng-yu-you-huan-si-yu-an-le-p2"
+  ],
+  "bottomCollapseControls": true
+}

@@ -1893,6 +1893,38 @@
         "status": "approved-for-publication",
         "note": "使用者未進行全文逐字人工複核。"
       }
+    },
+    {
+      "id": "sheng-yu-you-huan-si-yu-an-le",
+      "title": "生於憂患死於安樂",
+      "author": "孟子",
+      "category": "prose",
+      "status": "verified",
+      "tags": [
+        "115學年度",
+        "G6上",
+        "期末考"
+      ],
+      "text": "孟子曰：「舜發於畎畝之中，傅說舉於版築之間，膠鬲舉於魚鹽之中，管夷吾舉於士，孫叔敖舉於海，百里奚舉於市。故天將降大任於是人也，必先苦其心志，勞其筋骨，餓其體膚，空乏其身，行拂亂其所為；所以動心忍性，曾益其所不能。\n\n人恆過，然後能改；困於心，衡於慮，而後作；徵於色，發於聲，而後喻。入則無法家拂士，出則無敵國外患者，國恆亡。然後知生於憂患，而死於安樂也。」",
+      "layout": "prose-paragraphs",
+      "punctuation": "classical-dialogue",
+      "practiceMode": "random-contiguous",
+      "practiceParagraphSelection": true,
+      "readingSupport": true,
+      "sortOrder": 82,
+      "originalCurriculumLabel": "六下①",
+      "workSource": "孟子・告子下",
+      "review": {
+        "confirmedBy": "使用者提供交接包並授權本機建置；內容依交接包AI原圖核對紀錄",
+        "confirmedAt": "2026-12-29",
+        "source": "使用者提供的學校教材",
+        "status": "approved-for-publication",
+        "note": "非媽媽全文逐字人工複核；總控已授權依自動及瀏覽器驗收正式發布，免追加人工驗收"
+      },
+      "paragraphIds": [
+        "sheng-yu-you-huan-si-yu-an-le-p1",
+        "sheng-yu-you-huan-si-yu-an-le-p2"
+      ]
     }
   ]
 }

@@ -728,6 +728,22 @@
           "chapterSelection": null,
           "examChapterRange": null,
           "reviewStatus": "learning-association-confirmed"
+        },
+        {
+          "workId": "sheng-yu-you-huan-si-yu-an-le",
+          "order": null,
+          "semester": "上學期",
+          "examRange": "期末考",
+          "chapterSelection": null,
+          "examChapterRange": null,
+          "reviewStatus": "user-confirmed-exam-addition",
+          "originalCurriculumLabel": "六下①",
+          "source": "媽媽確認老師調整，僅增列本篇；保留教材六下①標示",
+          "sourceMeaning": {
+            "label": "教材詳實語譯",
+            "text": "孟子說：「虞舜本在歷山耕田，被堯起用，成為天子。傅說本在傅巖替人築牆，被殷高宗舉用為相。膠鬲本在販賣魚鹽，受到周文王的薦舉，作了紂王的大臣。管夷吾囚禁在監獄裡，得到鮑叔牙的推薦，被齊桓公舉用為相。孫叔敖避禍住在海濱，被楚莊王舉用為相。百里奚身為奴隸，被秦穆公贖回來作了大夫。因此，上天將要把重大的責任降給這個人的時候，必定先困苦他的心志，勞累他的筋骨，使他身體肌膚因飢餓而瘦弱，使他身家窮困貧乏，又使他所作所為受到阻撓，以上那些遭遇，都是用來激勵他的心志，堅忍他的性情，增加他本來所欠缺的能力。\n\n人往往犯了過錯，然後才曉得改過。因內心常感受到重大的困難，思慮受到阻塞，不能順暢，然後才能奮發振作。因人家的不滿表現在臉色上，發出聲音或說出話來勸誡他，然後才能明白通曉。在國內如果沒有守法度的大臣和輔政的賢士，在國外又沒有敵國的威脅和外來的憂患，這樣的國家常常會滅亡。由此可知道，人在憂患中常能發憤圖強，求得生存；沉溺於安樂，反而會招致毀滅。」",
+            "status": "user-provided-handoff"
+          }
         }
       ]
     },
