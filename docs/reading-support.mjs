@@ -1,3 +1,4 @@
+import {installFloatingCollapse} from './reading-collapse.mjs';
 const han=c=>/\p{Script=Han}/u.test(c);
 export function alignReadingZhuyin(text,data){
  const paragraphs=text.split('\n\n');if(paragraphs.length!==data.zhuyin.paragraphs.length)throw Error('原文與注音段數不符');
@@ -12,6 +13,7 @@ export function alignReadingZhuyin(text,data){
 }
 const readingFiles={'er-shi-ji-qu':'reading-er-shi-ji-qu.json','lou-shi-ming':'reading-lou-shi-ming.json'};
 let renderVersion=0;
+let disposeFloatingCollapse=null;
 const node=(tag,text)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;return n;};
 export function splitZhuyinDisplay(reading){
  const tones=[...reading.matchAll(/[ˊˇˋ˙]/gu)].map(m=>m[0]),symbols=[...reading.replace(/[ˊˇˋ˙]/gu,'')];
@@ -63,6 +65,7 @@ function noteHint(character, noteIndex, offset, returnLinks) {
  return sup;
 }
 export async function renderReadingSupport(work){
+ disposeFloatingCollapse?.();disposeFloatingCollapse=null;
  const version=++renderVersion,full=document.getElementById('full-text');let controls=document.getElementById('reading-support-controls'),content=document.getElementById('reading-support');
  if(!controls){controls=node('div');controls.id='reading-support-controls';controls.className='reading-support-controls';full.before(controls);content=node('section');content.id='reading-support';full.after(content);}
  controls.replaceChildren();content.replaceChildren();controls.hidden=true;content.hidden=true;full.classList.remove('with-zhuyin','reading-poem-lines');
@@ -181,11 +184,13 @@ export async function renderReadingSupport(work){
    item.append(document.createTextNode(' '),back);
    list.append(item);
   });
+  const collapseSections=[];
   function appendCollapse(details, heading, label){
    if(!data.bottomCollapseControls)return;
    heading.id=details.id+'-title';
-   const button=node('button','收合'+label);button.type='button';button.className='text-button';button.setAttribute('aria-controls',details.id);
-   button.onclick=()=>{details.open=false;focusReadingTarget(heading);};
+   const button=node('button','收合'+label);button.type='button';button.className='reading-collapse-bottom';button.setAttribute('aria-controls',details.id);
+   const collapse=()=>{details.open=false;focusReadingTarget(heading);};button.onclick=collapse;
+   details.classList.add('reading-collapse-section');collapseSections.push({details,heading,label,collapse,button});
    details.append(button);
   }
   notes.append(summary,list);
@@ -209,5 +214,6 @@ export async function renderReadingSupport(work){
   paintHeading(document.getElementById('reading-title'), 'title');
   paintHeading(document.getElementById('reading-author'), 'author');
   paintText();
+  if(collapseSections.length)disposeFloatingCollapse=installFloatingCollapse(document.getElementById('reading'),collapseSections);
  }catch(error){if(version!==renderVersion)return;status.hidden=false;status.textContent='閱讀輔助資料暫時無法顯示；原文與練習仍可使用。';toggle.disabled=true;}
 }

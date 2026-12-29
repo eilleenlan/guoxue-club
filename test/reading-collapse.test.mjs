@@ -1,0 +1,6 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {selectCollapseTarget} from '../docs/reading-collapse.mjs';
+const section=(id,top,bottom,open=true)=>({id,top,bottom,open});
+test('no floating target for closed, departed or barely visible sections',()=>{for(const sections of [[],[section('notes',0,900,false)],[section('notes',-900,-1)],[section('notes',901,1500)],[section('notes',850,1000)]])assert.equal(selectCollapseTarget(sections,900),null);});
+test('current reading band picks notes or stories when both are open',()=>{assert.equal(selectCollapseTarget([section('notes',-200,650),section('stories',700,1800)],900).id,'notes');assert.equal(selectCollapseTarget([section('notes',-1000,100),section('stories',150,1500)],900).id,'stories');});
+test('single open section stays available at beginning, middle and end',()=>{for(const [top,bottom]of [[700,1800],[-100,1600],[-1000,200]])assert.equal(selectCollapseTarget([section('notes',top,bottom)],900).id,'notes');});
+test('visual viewport offset and boundary ties resolve consistently',()=>{assert.equal(selectCollapseTarget([section('notes',50,500),section('stories',500,1000)],800,100).id,'stories');assert.equal(selectCollapseTarget([section('notes',-200,100),section('stories',250,900,false)],600).id,'notes');});

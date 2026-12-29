@@ -56,3 +56,10 @@ header{border-color:#F2D6BC}.brand{color:#674A3E}.phase,.badge{color:#674A3E;bac
 .lunyu-selection-choices input{width:20px;height:20px;accent-color:#79523e}
 
 .linked-practice-title{color:inherit;text-decoration:none}.linked-practice-title:hover{text-decoration:underline}
+
+/* Keep a clear right-hand gutter for the section-aware floating control. */
+#reading #reading-support details.reading-collapse-section[open]{padding-inline-end:80px}
+#reading #reading-support .reading-collapse-bottom{display:block;width:100%;max-width:100%;margin-top:18px;border:2px solid #8c503c;background:#f6e0cf;color:#56392d;font-weight:700;padding:12px 14px;border-radius:10px;white-space:normal}
+#reading #reading-support .reading-collapse-bottom:hover{background:#efd0b6}
+#reading .reading-collapse-float{position:fixed;z-index:30;width:56px;min-height:64px;padding:8px 3px;border:2px solid #8c503c;border-radius:12px;background:#f6e0cf;color:#56392d;font-size:14px;line-height:1.4;font-weight:700;white-space:pre-line;box-shadow:0 3px 10px #674a3e33;overflow-wrap:anywhere}
+#reading .reading-collapse-float:hover{background:#efd0b6}
