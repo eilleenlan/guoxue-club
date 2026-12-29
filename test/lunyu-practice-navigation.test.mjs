@@ -1,3 +1,4 @@
+import {readingNavigationGroup} from '../docs/reading-navigation.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
@@ -33,7 +34,7 @@ function harness(source,grade,ids=['lunyu-1','lunyu-14','lunyu-27']){
  for(const id of ['reading','home','work-title','author','mode','count-label','next','count','range-note','show-solution','solution','solution-list','feedback','answer','options','progress','clear','reading-start']){
   const n=new Element('div');n.id=id;practice.append(n);
  }
- const context={document:{createElement:t=>new Element(t)},$:get,works:[group],library,gradeSelection:String(grade),collection:group,listReturn:{id:ids[0]},work:null,question:null,selected:[],chapterNeighbors,createQuestion,questionLimit,authorDisplay,
+ const context={document:{createElement:t=>new Element(t)},$:get,works:[group],library,gradeSelection:String(grade),collection:group,listReturn:{id:ids[0]},work:null,question:null,selected:[],readingNavigationGroup,chapterNeighbors,createQuestion,questionLimit,authorDisplay,
   selectedLunyuChildren:g=>({...g,children:g.children.filter(w=>ids.includes(w.id))}).children,
   readWork:w=>{context.readTarget=w;}};
  function extract(start,end){const a=source.indexOf(start),b=source.indexOf(end,a);assert.ok(a>=0&&b>a);return source.slice(a,b);}

@@ -1,3 +1,4 @@
+import {readingNavigationGroup} from './reading-navigation.mjs';
 import {selectedLunyuChildren,renderLunyuSelection} from './lunyu-selection.mjs';
 import {updateCatalogDisclosure} from './catalog-collapse.mjs';
 import {renderReadingSupport} from './reading-support.mjs';
@@ -13,12 +14,9 @@ function restoreList(saved){requestAnimationFrame(()=>requestAnimationFrame(()=>
 function chapterNavigation(w,view){
  const id=view+'-chapter-nav';
  $(id)?.remove();$(id+'-bottom')?.remove();
- const g4List=view==='reading'&&['4','all'].includes(gradeSelection)?library?.publishedCurricula.find(c=>c.id==='g4-poetry-year-pending'):null;
- const g4Reading=Boolean(g4List?.items.some(item=>item.workId===w.id));
- const g3List=view==='reading'&&['3','all'].includes(gradeSelection)?library?.publishedCurricula.find(c=>c.id==='115-g3-tang-poetry'):null;
- const g3Reading=Boolean(g3List?.items.some(item=>item.workId===w.id));
- const poemReading=g3Reading||g4Reading,poemList=g3Reading?g3List:g4List;
- const baseGroup=poemReading?{id:g3Reading?'g3-poetry-reading':'g4-poetry-reading',children:[...poemList.items].sort((a,b)=>a.order-b.order).map(item=>({...works.find(work=>work.id===item.workId),sortOrder:item.order}))}:works.find(g=>g.children?.some(c=>c.id===w.id));
+ const readingGroup=view==='reading'?readingNavigationGroup(library,gradeSelection,w):null;
+ const poemReading=Boolean(readingGroup);
+ const baseGroup=readingGroup??works.find(g=>g.children?.some(c=>c.id===w.id));
  if(!baseGroup)return;
  const group={...baseGroup,children:selectedLunyuChildren(baseGroup,library?.academicYear,gradeSelection)};
  const n=chapterNeighbors(group,w.id),boxes=[];
@@ -46,7 +44,7 @@ function chapterNavigation(w,view){
  for(const position of positions){
   const box=el('nav',undefined,'chapter-navigation');
   box.id=id+(position==='bottom'?'-bottom':'');
-  box.setAttribute('aria-label',poemReading?'古詩篇目導覽':position==='bottom'?'底部章句導覽':'章句導覽');
+  box.setAttribute('aria-label',poemReading?(w.category==='poem'?'古詩篇目導覽':'古文篇目導覽'):position==='bottom'?'底部章句導覽':'章句導覽');
   box.append(el('span',poemReading?`第 ${n.index+1} 篇／共 ${n.total} 篇`:group.id==='lunyu'?`${w.title}／已選 ${n.total} 則`:`第 ${n.index+1} 則／共 ${n.total} 則`));
   for(const [label,target] of [[poemReading?'上一篇':'上一則',n.previous],[poemReading?'下一篇':'下一則',n.next]]){
    const button=el('button',label);button.disabled=!target;
