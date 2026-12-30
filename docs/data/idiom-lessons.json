@@ -171,6 +171,60 @@
       "status": "published",
       "href": "./idioms-g4-l6.html",
       "bank": "./data/idioms-g4-l6.json"
+    },
+    {
+      "academicYear": 115,
+      "grade": 6,
+      "code": "L7",
+      "number": 7,
+      "status": "published",
+      "href": "./idioms-g6-l7.html",
+      "bank": "./data/idioms-g6-l7.json"
+    },
+    {
+      "academicYear": 115,
+      "grade": 6,
+      "code": "L8",
+      "number": 8,
+      "status": "published",
+      "href": "./idioms-g6-l8.html",
+      "bank": "./data/idioms-g6-l8.json"
+    },
+    {
+      "academicYear": 115,
+      "grade": 6,
+      "code": "L9",
+      "number": 9,
+      "status": "published",
+      "href": "./idioms-g6-l9.html",
+      "bank": "./data/idioms-g6-l9.json"
+    },
+    {
+      "academicYear": 115,
+      "grade": 6,
+      "code": "L10",
+      "number": 10,
+      "status": "published",
+      "href": "./idioms-g6-l10.html",
+      "bank": "./data/idioms-g6-l10.json"
+    },
+    {
+      "academicYear": 115,
+      "grade": 6,
+      "code": "L11",
+      "number": 11,
+      "status": "published",
+      "href": "./idioms-g6-l11.html",
+      "bank": "./data/idioms-g6-l11.json"
+    },
+    {
+      "academicYear": 115,
+      "grade": 6,
+      "code": "L12",
+      "number": 12,
+      "status": "published",
+      "href": "./idioms-g6-l12.html",
+      "bank": "./data/idioms-g6-l12.json"
     }
   ],
   "lessonTitles": [
@@ -317,6 +371,42 @@
       "grade": 4,
       "code": "L6",
       "title": "又遠又近的月亮"
+    },
+    {
+      "academicYear": 115,
+      "grade": 6,
+      "code": "L7",
+      "title": "跟著公共藝術去旅行"
+    },
+    {
+      "academicYear": 115,
+      "grade": 6,
+      "code": "L8",
+      "title": "街頭藝術家"
+    },
+    {
+      "academicYear": 115,
+      "grade": 6,
+      "code": "L9",
+      "title": "戲臺上的她與他"
+    },
+    {
+      "academicYear": 115,
+      "grade": 6,
+      "code": "L10",
+      "title": "過故人莊"
+    },
+    {
+      "academicYear": 115,
+      "grade": 6,
+      "code": "L11",
+      "title": "來一碗溫暖的羹湯"
+    },
+    {
+      "academicYear": 115,
+      "grade": 6,
+      "code": "L12",
+      "title": "存根"
     }
   ],
   "practiceScopes": [
@@ -376,6 +466,28 @@
       "confirmed": true,
       "defaultSelected": true,
       "source": "媽媽本次跨課收合、考試快捷選擇與古詩文介面優化v2施工單明確確認"
+    },
+    {
+      "id": "115-g6-final",
+      "academicYear": 115,
+      "grade": 6,
+      "semester": "上學期",
+      "exam": "期末考",
+      "label": "115上期末複習",
+      "lessonCodes": [
+        "L7",
+        "L8",
+        "L9",
+        "L10",
+        "L11",
+        "L12"
+      ],
+      "confirmed": true,
+      "defaultSelected": true,
+      "activationStatus": "published",
+      "source": "媽媽本次施工單確認L7～L12；只新增此範圍，不刪除既有範圍",
+      "currentDefault": true,
+      "includeSkimReading": true
     }
   ],
   "unassignedPractices": [
@@ -385,6 +497,25 @@
       "materialId": "115-g3-upper-batch1",
       "status": "published",
       "href": "./idioms-g3.html"
+    }
+  ],
+  "pendingMaterials": [
+    {
+      "materialId": "115-g6-upper-final",
+      "academicYear": 115,
+      "grade": 6,
+      "lessonCodes": [
+        "L7",
+        "L8",
+        "L9",
+        "L10",
+        "L11",
+        "L12"
+      ],
+      "mainCount": 59,
+      "relatedCount": 36,
+      "status": "published",
+      "reason": "59個主成語正式啟用；36個近反義詞保留後續擴充"
     }
   ]
 }

@@ -1632,6 +1632,655 @@
           "questionId": "question-000146"
         }
       ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l7.json",
+      "legacyEntryId": "g6-l7-supplement-01",
+      "idiomId": "idiom-000198",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l7-supplement-01-context-v12",
+          "questionId": "question-000171"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l7.json",
+      "legacyEntryId": "g6-l7-supplement-02",
+      "idiomId": "idiom-000199",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l7-supplement-02-context-v12",
+          "questionId": "question-000172"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l7.json",
+      "legacyEntryId": "g6-l7-supplement-03",
+      "idiomId": "idiom-000200",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l7-supplement-03-context-v12",
+          "questionId": "question-000173"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l7.json",
+      "legacyEntryId": "g6-l7-supplement-04",
+      "idiomId": "idiom-000201",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l7-supplement-04-context-v12",
+          "questionId": "question-000174"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l7.json",
+      "legacyEntryId": "g6-l7-supplement-05",
+      "idiomId": "idiom-000202",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l7-supplement-05-context-v12",
+          "questionId": "question-000175"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l7.json",
+      "legacyEntryId": "g6-l7-supplement-06",
+      "idiomId": "idiom-000203",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l7-supplement-06-context-v12",
+          "questionId": "question-000176"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l7.json",
+      "legacyEntryId": "g6-l7-station-01",
+      "idiomId": "idiom-000204",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l7-station-01-context-v12",
+          "questionId": "question-000177"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l7.json",
+      "legacyEntryId": "g6-l7-station-02",
+      "idiomId": "idiom-000207",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l7-station-02-context-v12",
+          "questionId": "question-000178"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l7.json",
+      "legacyEntryId": "g6-l7-station-03",
+      "idiomId": "idiom-000209",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l7-station-03-context-v12",
+          "questionId": "question-000179"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l7.json",
+      "legacyEntryId": "g6-l7-station-04",
+      "idiomId": "idiom-000211",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l7-station-04-context-v12",
+          "questionId": "question-000180"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l7.json",
+      "legacyEntryId": "g6-l7-station-05",
+      "idiomId": "idiom-000214",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l7-station-05-context-v12",
+          "questionId": "question-000181"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l8.json",
+      "legacyEntryId": "g6-l8-supplement-01",
+      "idiomId": "idiom-000216",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l8-supplement-01-context-v12",
+          "questionId": "question-000182"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l8.json",
+      "legacyEntryId": "g6-l8-supplement-02",
+      "idiomId": "idiom-000217",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l8-supplement-02-context-v12",
+          "questionId": "question-000183"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l8.json",
+      "legacyEntryId": "g6-l8-supplement-03",
+      "idiomId": "idiom-000218",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l8-supplement-03-context-v12",
+          "questionId": "question-000184"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l8.json",
+      "legacyEntryId": "g6-l8-supplement-04",
+      "idiomId": "idiom-000219",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l8-supplement-04-context-v12",
+          "questionId": "question-000185"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l8.json",
+      "legacyEntryId": "g6-l8-supplement-05",
+      "idiomId": "idiom-000220",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l8-supplement-05-context-v12",
+          "questionId": "question-000186"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l8.json",
+      "legacyEntryId": "g6-l8-supplement-06",
+      "idiomId": "idiom-000221",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l8-supplement-06-context-v12",
+          "questionId": "question-000187"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l8.json",
+      "legacyEntryId": "g6-l8-station-01",
+      "idiomId": "idiom-000222",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l8-station-01-context-v12",
+          "questionId": "question-000188"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l8.json",
+      "legacyEntryId": "g6-l8-station-02",
+      "idiomId": "idiom-000225",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l8-station-02-context-v12",
+          "questionId": "question-000189"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l8.json",
+      "legacyEntryId": "g6-l8-station-03",
+      "idiomId": "idiom-000228",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l8-station-03-context-v12",
+          "questionId": "question-000190"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l8.json",
+      "legacyEntryId": "g6-l8-station-04",
+      "idiomId": "idiom-000231",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l8-station-04-context-v12",
+          "questionId": "question-000191"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l8.json",
+      "legacyEntryId": "g6-l8-station-05",
+      "idiomId": "idiom-000136",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l8-station-05-context-v12",
+          "questionId": "question-000192"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l8.json",
+      "legacyEntryId": "g6-l8-workbook-02",
+      "idiomId": "idiom-000234",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l8-workbook-02-context-v12",
+          "questionId": "question-000193"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l9.json",
+      "legacyEntryId": "g6-l9-workbook-01",
+      "idiomId": "idiom-000235",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l9-workbook-01-context-v12",
+          "questionId": "question-000194"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l9.json",
+      "legacyEntryId": "g6-l9-workbook-02",
+      "idiomId": "idiom-000236",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l9-workbook-02-context-v12",
+          "questionId": "question-000195"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l9.json",
+      "legacyEntryId": "g6-l9-workbook-03",
+      "idiomId": "idiom-000237",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l9-workbook-03-context-v12",
+          "questionId": "question-000196"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l9.json",
+      "legacyEntryId": "g6-l9-workbook-04",
+      "idiomId": "idiom-000238",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l9-workbook-04-context-v12",
+          "questionId": "question-000197"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l9.json",
+      "legacyEntryId": "g6-l9-workbook-05",
+      "idiomId": "idiom-000239",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l9-workbook-05-context-v12",
+          "questionId": "question-000198"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l9.json",
+      "legacyEntryId": "g6-l9-workbook-06",
+      "idiomId": "idiom-000103",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l9-workbook-06-context-v12",
+          "questionId": "question-000199"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l10.json",
+      "legacyEntryId": "g6-l10-supplement-01",
+      "idiomId": "idiom-000240",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l10-supplement-01-context-v12",
+          "questionId": "question-000200"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l10.json",
+      "legacyEntryId": "g6-l10-supplement-02",
+      "idiomId": "idiom-000241",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l10-supplement-02-context-v12",
+          "questionId": "question-000201"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l10.json",
+      "legacyEntryId": "g6-l10-supplement-03",
+      "idiomId": "idiom-000242",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l10-supplement-03-context-v12",
+          "questionId": "question-000202"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l10.json",
+      "legacyEntryId": "g6-l10-supplement-04",
+      "idiomId": "idiom-000243",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l10-supplement-04-context-v12",
+          "questionId": "question-000203"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l10.json",
+      "legacyEntryId": "g6-l10-supplement-05",
+      "idiomId": "idiom-000244",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l10-supplement-05-context-v12",
+          "questionId": "question-000204"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l10.json",
+      "legacyEntryId": "g6-l10-supplement-06",
+      "idiomId": "idiom-000245",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l10-supplement-06-context-v12",
+          "questionId": "question-000205"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l10.json",
+      "legacyEntryId": "g6-l10-station-01",
+      "idiomId": "idiom-000246",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l10-station-01-context-v12",
+          "questionId": "question-000206"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l10.json",
+      "legacyEntryId": "g6-l10-station-02",
+      "idiomId": "idiom-000249",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l10-station-02-context-v12",
+          "questionId": "question-000207"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l10.json",
+      "legacyEntryId": "g6-l10-station-03",
+      "idiomId": "idiom-000252",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l10-station-03-context-v12",
+          "questionId": "question-000208"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l10.json",
+      "legacyEntryId": "g6-l10-station-04",
+      "idiomId": "idiom-000254",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l10-station-04-context-v12",
+          "questionId": "question-000209"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l10.json",
+      "legacyEntryId": "g6-l10-station-05",
+      "idiomId": "idiom-000257",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l10-station-05-context-v12",
+          "questionId": "question-000210"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l10.json",
+      "legacyEntryId": "g6-l10-workbook-05",
+      "idiomId": "idiom-000260",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l10-workbook-05-context-v12",
+          "questionId": "question-000211"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l11.json",
+      "legacyEntryId": "g6-l11-workbook-01",
+      "idiomId": "idiom-000261",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l11-workbook-01-context-v12",
+          "questionId": "question-000212"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l11.json",
+      "legacyEntryId": "g6-l11-workbook-02",
+      "idiomId": "idiom-000118",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l11-workbook-02-context-v12",
+          "questionId": "question-000213"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l11.json",
+      "legacyEntryId": "g6-l11-workbook-03",
+      "idiomId": "idiom-000262",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l11-workbook-03-context-v12",
+          "questionId": "question-000214"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l11.json",
+      "legacyEntryId": "g6-l11-workbook-04",
+      "idiomId": "idiom-000263",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l11-workbook-04-context-v12",
+          "questionId": "question-000215"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l11.json",
+      "legacyEntryId": "g6-l11-workbook-05",
+      "idiomId": "idiom-000264",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l11-workbook-05-context-v12",
+          "questionId": "question-000216"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l11.json",
+      "legacyEntryId": "g6-l11-workbook-06",
+      "idiomId": "idiom-000265",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l11-workbook-06-context-v12",
+          "questionId": "question-000217"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l12.json",
+      "legacyEntryId": "g6-l12-supplement-01",
+      "idiomId": "idiom-000266",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l12-supplement-01-context-v12",
+          "questionId": "question-000218"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l12.json",
+      "legacyEntryId": "g6-l12-supplement-02",
+      "idiomId": "idiom-000267",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l12-supplement-02-context-v12",
+          "questionId": "question-000219"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l12.json",
+      "legacyEntryId": "g6-l12-supplement-03",
+      "idiomId": "idiom-000071",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l12-supplement-03-context-v12",
+          "questionId": "question-000220"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l12.json",
+      "legacyEntryId": "g6-l12-supplement-04",
+      "idiomId": "idiom-000268",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l12-supplement-04-context-v12",
+          "questionId": "question-000221"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l12.json",
+      "legacyEntryId": "g6-l12-supplement-05",
+      "idiomId": "idiom-000269",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l12-supplement-05-context-v12",
+          "questionId": "question-000222"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l12.json",
+      "legacyEntryId": "g6-l12-supplement-06",
+      "idiomId": "idiom-000270",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l12-supplement-06-context-v12",
+          "questionId": "question-000223"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l12.json",
+      "legacyEntryId": "g6-l12-station-01",
+      "idiomId": "idiom-000271",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l12-station-01-context-v12",
+          "questionId": "question-000224"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l12.json",
+      "legacyEntryId": "g6-l12-station-02",
+      "idiomId": "idiom-000274",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l12-station-02-context-v12",
+          "questionId": "question-000225"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l12.json",
+      "legacyEntryId": "g6-l12-station-03",
+      "idiomId": "idiom-000277",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l12-station-03-context-v12",
+          "questionId": "question-000226"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l12.json",
+      "legacyEntryId": "g6-l12-station-04",
+      "idiomId": "idiom-000280",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l12-station-04-context-v12",
+          "questionId": "question-000227"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l12.json",
+      "legacyEntryId": "g6-l12-station-05",
+      "idiomId": "idiom-000283",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l12-station-05-context-v12",
+          "questionId": "question-000228"
+        }
+      ]
+    },
+    {
+      "legacyBankPath": "./data/idioms-g6-l12.json",
+      "legacyEntryId": "g6-l12-workbook-06",
+      "idiomId": "idiom-000286",
+      "questions": [
+        {
+          "legacyQuestionId": "g6-l12-workbook-06-context-v12",
+          "questionId": "question-000229"
+        }
+      ]
     }
   ]
 }

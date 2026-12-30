@@ -1,0 +1,1071 @@
+{
+  "schemaVersion": 1,
+  "kind": "idiom-gap-fill",
+  "status": "approved",
+  "materialStatus": "published",
+  "lesson": {
+    "academicYear": 115,
+    "grade": 6,
+    "code": "L10",
+    "questionCount": 10,
+    "optionCount": 12,
+    "textbook": {
+      "seriesId": "g6-chinese-idioms",
+      "label": "媽媽提供的115六上期末整合成語教材",
+      "volume": "乙本"
+    },
+    "sourceSectionAbsences": [],
+    "practiceAvailability": "published",
+    "questionCountBasis": "沿用既有每課選項數減二規格",
+    "title": "過故人莊"
+  },
+  "entries": [
+    {
+      "id": "g6-l10-supplement-01",
+      "term": "范張雞黍",
+      "definition": "（東漢范式與張劭相約過訪、殺雞炊黍款待，\n後用來比喻朋友之間真摯深厚的情誼與信守約定。）",
+      "academicYear": 115,
+      "grade": 6,
+      "lesson": "L10",
+      "textbookSource": "成語大補帖",
+      "sourceSection": "大補帖",
+      "textbookVolume": null,
+      "workbookReference": null,
+      "sourceRowNumber": 1,
+      "sourceTermColor": "藍",
+      "sourceRecordId": "G6-115-1-L10-supplement-01",
+      "sourceDocumentId": "115-g6-upper-final-L10",
+      "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+      "pronunciation": {
+        "reading": "ㄈㄢˋ ㄓㄤ ㄐㄧ ㄕㄨˇ",
+        "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+        "reviewStatus": "ai-source-image-checked",
+        "sourceDocumentId": "115-g6-upper-final-L10",
+        "official": null
+      },
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "similar": [],
+      "opposite": [],
+      "canonicalId": "idiom-000240",
+      "examples": [
+        {
+          "id": "g6-l10-supplement-01-context-v12",
+          "text": "兩位好友仍信守約定、準時相聚，讓人想起以范式與張劭為典故的＿＿＿＿。",
+          "answerId": "g6-l10-supplement-01",
+          "answer": "范張雞黍",
+          "source": "姐姐自編情境句（非教材原句）",
+          "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+          "sourceHandoffKey": "G6-115-1-L10-supplement-01",
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 6,
+              "semester": "上學期",
+              "lessonCode": "L10"
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionIds": [],
+            "excludedOptionTerms": []
+          },
+          "sentenceRevision": {
+            "kind": "context-clarification",
+            "originalText": "即使相隔多年，兩位好友仍遵守當初的約定，準時相聚，讓人想起＿＿的深厚情誼。",
+            "reason": "加上可辨識的語境線索，降低同課多解；僅修改自編題句，不動教材"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g6-l10-supplement-02",
+      "term": "不分軒輊",
+      "definition": "（比喻兩者不分高下，難分勝負。）",
+      "academicYear": 115,
+      "grade": 6,
+      "lesson": "L10",
+      "textbookSource": "成語大補帖",
+      "sourceSection": "大補帖",
+      "textbookVolume": null,
+      "workbookReference": null,
+      "sourceRowNumber": 2,
+      "sourceTermColor": "藍",
+      "sourceRecordId": "G6-115-1-L10-supplement-02",
+      "sourceDocumentId": "115-g6-upper-final-L10",
+      "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+      "pronunciation": {
+        "reading": "ㄅㄨˋ ㄈㄣ ㄒㄩㄢ ㄓˋ",
+        "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+        "reviewStatus": "ai-source-image-checked",
+        "sourceDocumentId": "115-g6-upper-final-L10",
+        "official": null
+      },
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "similar": [],
+      "opposite": [],
+      "canonicalId": "idiom-000241",
+      "examples": [
+        {
+          "id": "g6-l10-supplement-02-context-v12",
+          "text": "兩位選手的表現都非常出色，實力＿＿＿＿，一時難以分出勝負。",
+          "answerId": "g6-l10-supplement-02",
+          "answer": "不分軒輊",
+          "source": "姐姐自編情境句（非教材原句）",
+          "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+          "sourceHandoffKey": "G6-115-1-L10-supplement-02",
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 6,
+              "semester": "上學期",
+              "lessonCode": "L10"
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionIds": [],
+            "excludedOptionTerms": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "g6-l10-supplement-03",
+      "term": "滄海桑田",
+      "definition": "比喻世事無常，變化很快。",
+      "academicYear": 115,
+      "grade": 6,
+      "lesson": "L10",
+      "textbookSource": "成語大補帖",
+      "sourceSection": "大補帖",
+      "textbookVolume": "乙本",
+      "workbookReference": "乙本4",
+      "sourceRowNumber": 3,
+      "sourceTermColor": "綠",
+      "sourceRecordId": "G6-115-1-L10-supplement-03",
+      "sourceDocumentId": "115-g6-upper-final-L10",
+      "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+      "pronunciation": {
+        "reading": "ㄘㄤ ㄏㄞˇ ㄙㄤ ㄊㄧㄢˊ",
+        "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+        "reviewStatus": "ai-source-image-checked",
+        "sourceDocumentId": "115-g6-upper-final-L10",
+        "official": null
+      },
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "similar": [],
+      "opposite": [],
+      "canonicalId": "idiom-000242",
+      "examples": [
+        {
+          "id": "g6-l10-supplement-03-context-v12",
+          "text": "多年後重返故鄉，昔日的農田竟成了繁華的街區，令人感嘆＿＿＿＿。",
+          "answerId": "g6-l10-supplement-03",
+          "answer": "滄海桑田",
+          "source": "姐姐自編情境句（非教材原句）",
+          "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+          "sourceHandoffKey": "G6-115-1-L10-supplement-03",
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 6,
+              "semester": "上學期",
+              "lessonCode": "L10"
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionIds": [],
+            "excludedOptionTerms": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "g6-l10-supplement-04",
+      "term": "菊老荷枯",
+      "definition": "（菊花凋殘、荷花枯萎，形容深秋衰敗蕭索的景象。）",
+      "academicYear": 115,
+      "grade": 6,
+      "lesson": "L10",
+      "textbookSource": "成語大補帖",
+      "sourceSection": "大補帖",
+      "textbookVolume": null,
+      "workbookReference": null,
+      "sourceRowNumber": 4,
+      "sourceTermColor": "藍",
+      "sourceRecordId": "G6-115-1-L10-supplement-04",
+      "sourceDocumentId": "115-g6-upper-final-L10",
+      "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+      "pronunciation": {
+        "reading": "ㄐㄩˊ ㄌㄠˇ ㄏㄜˊ ㄎㄨ",
+        "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+        "reviewStatus": "ai-source-image-checked",
+        "sourceDocumentId": "115-g6-upper-final-L10",
+        "official": null
+      },
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "similar": [],
+      "opposite": [],
+      "canonicalId": "idiom-000243",
+      "examples": [
+        {
+          "id": "g6-l10-supplement-04-context-v12",
+          "text": "深秋的花園裡，菊花凋殘、荷葉枯萎，一片＿＿＿＿的蕭索景象。",
+          "answerId": "g6-l10-supplement-04",
+          "answer": "菊老荷枯",
+          "source": "姐姐自編情境句（非教材原句）",
+          "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+          "sourceHandoffKey": "G6-115-1-L10-supplement-04",
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 6,
+              "semester": "上學期",
+              "lessonCode": "L10"
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionIds": [],
+            "excludedOptionTerms": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "g6-l10-supplement-05",
+      "term": "抱素懷樸",
+      "definition": "（保持純真質樸的本性，不慕虛華。）",
+      "academicYear": 115,
+      "grade": 6,
+      "lesson": "L10",
+      "textbookSource": "成語大補帖",
+      "sourceSection": "大補帖",
+      "textbookVolume": null,
+      "workbookReference": null,
+      "sourceRowNumber": 5,
+      "sourceTermColor": "藍",
+      "sourceRecordId": "G6-115-1-L10-supplement-05",
+      "sourceDocumentId": "115-g6-upper-final-L10",
+      "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+      "pronunciation": {
+        "reading": "ㄅㄠˋ ㄙㄨˋ ㄏㄨㄞˊ ㄆㄨˊ",
+        "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+        "reviewStatus": "ai-source-image-checked",
+        "sourceDocumentId": "115-g6-upper-final-L10",
+        "official": {
+          "term": "抱素懷樸",
+          "reading": "ㄅㄠˋ ㄙㄨˋ ㄏㄨㄞˊ ㄆㄨˊ",
+          "variant": null,
+          "dictionary": "教育部重編國語辭典修訂本",
+          "entryId": 16082,
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=16082"
+        }
+      },
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "similar": [],
+      "opposite": [],
+      "canonicalId": "idiom-000244",
+      "examples": [
+        {
+          "id": "g6-l10-supplement-05-context-v12",
+          "text": "即使成名之後，他仍保持純真質樸的本性，不慕虛華，可說是＿＿＿＿。",
+          "answerId": "g6-l10-supplement-05",
+          "answer": "抱素懷樸",
+          "source": "姐姐自編情境句（非教材原句）",
+          "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+          "sourceHandoffKey": "G6-115-1-L10-supplement-05",
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 6,
+              "semester": "上學期",
+              "lessonCode": "L10"
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionIds": [],
+            "excludedOptionTerms": []
+          },
+          "sentenceRevision": {
+            "kind": "context-clarification",
+            "originalText": "即使成名之後，他仍維持簡單的生活方式，不追求華麗排場，可說是＿＿。",
+            "reason": "加上可辨識的語境線索，降低同課多解；僅修改自編題句，不動教材"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g6-l10-supplement-06",
+      "term": "恬不知恥",
+      "definition": "有過錯卻安然不以為恥辱。",
+      "academicYear": 115,
+      "grade": 6,
+      "lesson": "L10",
+      "textbookSource": "成語大補帖",
+      "sourceSection": "大補帖",
+      "textbookVolume": "乙本",
+      "workbookReference": "乙本6",
+      "sourceRowNumber": 6,
+      "sourceTermColor": "綠",
+      "sourceRecordId": "G6-115-1-L10-supplement-06",
+      "sourceDocumentId": "115-g6-upper-final-L10",
+      "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+      "pronunciation": {
+        "reading": "ㄊㄧㄢˊ ㄅㄨˋ ㄓ ㄔˇ",
+        "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+        "reviewStatus": "ai-source-image-checked",
+        "sourceDocumentId": "115-g6-upper-final-L10",
+        "official": null
+      },
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "similar": [],
+      "opposite": [],
+      "canonicalId": "idiom-000245",
+      "examples": [
+        {
+          "id": "g6-l10-supplement-06-context-v12",
+          "text": "他明知自己說了謊，卻絲毫不覺得羞愧，還得意地向朋友炫耀，實在＿＿＿＿。",
+          "answerId": "g6-l10-supplement-06",
+          "answer": "恬不知恥",
+          "source": "姐姐自編情境句（非教材原句）",
+          "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+          "sourceHandoffKey": "G6-115-1-L10-supplement-06",
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 6,
+              "semester": "上學期",
+              "lessonCode": "L10"
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionIds": [],
+            "excludedOptionTerms": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "g6-l10-station-01",
+      "term": "康莊大道",
+      "definition": "比喻光明的前途。",
+      "academicYear": 115,
+      "grade": 6,
+      "lesson": "L10",
+      "textbookSource": "成語加油站",
+      "sourceSection": "加油站",
+      "textbookVolume": "乙本",
+      "workbookReference": "乙本1",
+      "sourceRowNumber": 1,
+      "sourceTermColor": "綠",
+      "sourceRecordId": "G6-115-1-L10-station-01",
+      "sourceDocumentId": "115-g6-upper-final-L10",
+      "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+      "pronunciation": {
+        "reading": "ㄎㄤ ㄓㄨㄤ ㄉㄚˋ ㄉㄠˋ",
+        "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+        "reviewStatus": "ai-source-image-checked",
+        "sourceDocumentId": "115-g6-upper-final-L10",
+        "official": null
+      },
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "similar": [
+        {
+          "idiomId": "idiom-000247",
+          "term": "陽關大道",
+          "sourceNumber": 20,
+          "pronunciation": {
+            "reading": "ㄧㄤˊ ㄍㄨㄢ ㄉㄚˋ ㄉㄠˋ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L10",
+            "official": null
+          },
+          "independentDefinition": null,
+          "definitionStatus": "not-provided"
+        }
+      ],
+      "opposite": [
+        {
+          "idiomId": "idiom-000248",
+          "term": "羊腸小徑",
+          "sourceNumber": 21,
+          "pronunciation": {
+            "reading": "ㄧㄤˊ ㄔㄤˊ ㄒㄧㄠˇ ㄐㄧㄥˋ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L10",
+            "official": null
+          },
+          "independentDefinition": null,
+          "definitionStatus": "not-provided"
+        }
+      ],
+      "canonicalId": "idiom-000246",
+      "examples": [
+        {
+          "id": "g6-l10-station-01-context-v12",
+          "text": "努力培養專業能力，便是在為自己的未來鋪出一條＿＿＿＿。",
+          "answerId": "g6-l10-station-01",
+          "answer": "康莊大道",
+          "source": "姐姐自編情境句（非教材原句）",
+          "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+          "sourceHandoffKey": "G6-115-1-L10-station-01",
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 6,
+              "semester": "上學期",
+              "lessonCode": "L10"
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionIds": [
+              "idiom-000247"
+            ],
+            "excludedOptionTerms": [
+              "陽關大道"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "g6-l10-station-02",
+      "term": "暢所欲言",
+      "definition": "痛痛快快、毫無顧忌地把想說的話全部講出來。",
+      "academicYear": 115,
+      "grade": 6,
+      "lesson": "L10",
+      "textbookSource": "成語加油站",
+      "sourceSection": "加油站",
+      "textbookVolume": "乙本",
+      "workbookReference": "乙本2",
+      "sourceRowNumber": 2,
+      "sourceTermColor": "綠",
+      "sourceRecordId": "G6-115-1-L10-station-02",
+      "sourceDocumentId": "115-g6-upper-final-L10",
+      "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+      "pronunciation": {
+        "reading": "ㄔㄤˋ ㄙㄨㄛˇ ㄩˋ ㄧㄢˊ",
+        "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+        "reviewStatus": "ai-source-image-checked",
+        "sourceDocumentId": "115-g6-upper-final-L10",
+        "official": null
+      },
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "similar": [
+        {
+          "idiomId": "idiom-000250",
+          "term": "言無不盡",
+          "sourceNumber": 22,
+          "pronunciation": {
+            "reading": "ㄧㄢˊ ㄨˊ ㄅㄨˋ ㄐㄧㄣˋ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L10",
+            "official": null
+          },
+          "independentDefinition": null,
+          "definitionStatus": "not-provided"
+        }
+      ],
+      "opposite": [
+        {
+          "idiomId": "idiom-000251",
+          "term": "欲言又止",
+          "sourceNumber": 23,
+          "pronunciation": {
+            "reading": "ㄩˋ ㄧㄢˊ ㄧㄡˋ ㄓˇ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L10",
+            "official": null
+          },
+          "independentDefinition": null,
+          "definitionStatus": "not-provided"
+        }
+      ],
+      "canonicalId": "idiom-000249",
+      "examples": [
+        {
+          "id": "g6-l10-station-02-context-v12",
+          "text": "老師鼓勵全班自由表達看法，讓同學在討論時＿＿＿＿，不必擔心受到責備。",
+          "answerId": "g6-l10-station-02",
+          "answer": "暢所欲言",
+          "source": "姐姐自編情境句（非教材原句）",
+          "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+          "sourceHandoffKey": "G6-115-1-L10-station-02",
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 6,
+              "semester": "上學期",
+              "lessonCode": "L10"
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionIds": [
+              "idiom-000250",
+              "idiom-000066",
+              "idiom-000118"
+            ],
+            "excludedOptionTerms": [
+              "言無不盡",
+              "侃侃而談",
+              "街談巷議"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "g6-l10-station-03",
+      "term": "軒然大波",
+      "definition": "高高湧起的巨大波浪。比喻重大的糾紛或風波。",
+      "academicYear": 115,
+      "grade": 6,
+      "lesson": "L10",
+      "textbookSource": "成語加油站",
+      "sourceSection": "加油站",
+      "textbookVolume": "乙本",
+      "workbookReference": "乙本3",
+      "sourceRowNumber": 3,
+      "sourceTermColor": "綠",
+      "sourceRecordId": "G6-115-1-L10-station-03",
+      "sourceDocumentId": "115-g6-upper-final-L10",
+      "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+      "pronunciation": {
+        "reading": "ㄒㄩㄢ ㄖㄢˊ ㄉㄚˋ ㄅㄛ",
+        "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+        "reviewStatus": "ai-source-image-checked",
+        "sourceDocumentId": "115-g6-upper-final-L10",
+        "official": null
+      },
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "similar": [],
+      "opposite": [
+        {
+          "idiomId": "idiom-000253",
+          "term": "風平浪靜",
+          "sourceNumber": 24,
+          "pronunciation": {
+            "reading": "ㄈㄥ ㄆㄧㄥˊ ㄌㄤˋ ㄐㄧㄥˋ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L10",
+            "official": null
+          },
+          "independentDefinition": null,
+          "definitionStatus": "not-provided"
+        }
+      ],
+      "canonicalId": "idiom-000252",
+      "examples": [
+        {
+          "id": "g6-l10-station-03-context-v12",
+          "text": "那項突如其來的新規定引起激烈爭論，在校內掀起＿＿＿＿。",
+          "answerId": "g6-l10-station-03",
+          "answer": "軒然大波",
+          "source": "姐姐自編情境句（非教材原句）",
+          "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+          "sourceHandoffKey": "G6-115-1-L10-station-03",
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 6,
+              "semester": "上學期",
+              "lessonCode": "L10"
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionIds": [],
+            "excludedOptionTerms": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "g6-l10-station-04",
+      "term": "指桑罵槐",
+      "definition": "比喻拐彎抹角罵人。",
+      "academicYear": 115,
+      "grade": 6,
+      "lesson": "L10",
+      "textbookSource": "成語加油站",
+      "sourceSection": "加油站",
+      "textbookVolume": null,
+      "workbookReference": null,
+      "sourceRowNumber": 4,
+      "sourceTermColor": "藍",
+      "sourceRecordId": "G6-115-1-L10-station-04",
+      "sourceDocumentId": "115-g6-upper-final-L10",
+      "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+      "pronunciation": {
+        "reading": "ㄓˇ ㄙㄤ ㄇㄚˋ ㄏㄨㄞˊ",
+        "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+        "reviewStatus": "ai-source-image-checked",
+        "sourceDocumentId": "115-g6-upper-final-L10",
+        "official": null
+      },
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "similar": [],
+      "opposite": [
+        {
+          "idiomId": "idiom-000255",
+          "term": "直言不諱",
+          "sourceNumber": 25,
+          "pronunciation": {
+            "reading": "ㄓˊ ㄧㄢˊ ㄅㄨˋ ㄏㄨㄟˋ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L10",
+            "official": null
+          },
+          "independentDefinition": null,
+          "definitionStatus": "not-provided"
+        },
+        {
+          "idiomId": "idiom-000256",
+          "term": "開門見山",
+          "sourceNumber": 26,
+          "pronunciation": {
+            "reading": "ㄎㄞ ㄇㄣˊ ㄐㄧㄢˋ ㄕㄢ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L10",
+            "official": null
+          },
+          "independentDefinition": null,
+          "definitionStatus": "not-provided"
+        }
+      ],
+      "canonicalId": "idiom-000254",
+      "examples": [
+        {
+          "id": "g6-l10-station-04-context-v12",
+          "text": "他表面上在批評遲到的陌生人，其實是在暗罵旁邊的朋友，這就是＿＿＿＿。",
+          "answerId": "g6-l10-station-04",
+          "answer": "指桑罵槐",
+          "source": "姐姐自編情境句（非教材原句）",
+          "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+          "sourceHandoffKey": "G6-115-1-L10-station-04",
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 6,
+              "semester": "上學期",
+              "lessonCode": "L10"
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionIds": [
+              "idiom-000065"
+            ],
+            "excludedOptionTerms": [
+              "冷嘲熱諷"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "g6-l10-station-05",
+      "term": "克勤克儉",
+      "definition": "既能勤勞又能節儉。",
+      "academicYear": 115,
+      "grade": 6,
+      "lesson": "L10",
+      "textbookSource": "成語加油站",
+      "sourceSection": "加油站",
+      "textbookVolume": null,
+      "workbookReference": null,
+      "sourceRowNumber": 5,
+      "sourceTermColor": "藍",
+      "sourceRecordId": "G6-115-1-L10-station-05",
+      "sourceDocumentId": "115-g6-upper-final-L10",
+      "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+      "pronunciation": {
+        "reading": "ㄎㄜˋ ㄑㄧㄣˊ ㄎㄜˋ ㄐㄧㄢˇ",
+        "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+        "reviewStatus": "ai-source-image-checked",
+        "sourceDocumentId": "115-g6-upper-final-L10",
+        "official": null
+      },
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "similar": [
+        {
+          "idiomId": "idiom-000258",
+          "term": "惟儉惟勤",
+          "sourceNumber": 27,
+          "pronunciation": {
+            "reading": "ㄨㄟˊ ㄐㄧㄢˇ ㄨㄟˊ ㄑㄧㄣˊ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L10",
+            "official": null
+          },
+          "independentDefinition": null,
+          "definitionStatus": "not-provided"
+        }
+      ],
+      "opposite": [
+        {
+          "idiomId": "idiom-000259",
+          "term": "揮金如土",
+          "sourceNumber": 28,
+          "pronunciation": {
+            "reading": "ㄏㄨㄟ ㄐㄧㄣ ㄖㄨˊ ㄊㄨˇ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L10",
+            "official": null
+          },
+          "independentDefinition": null,
+          "definitionStatus": "not-provided"
+        }
+      ],
+      "canonicalId": "idiom-000257",
+      "examples": [
+        {
+          "id": "g6-l10-station-05-context-v12",
+          "text": "祖父一生＿＿＿＿，努力工作又節省開支，從不浪費資源。",
+          "answerId": "g6-l10-station-05",
+          "answer": "克勤克儉",
+          "source": "姐姐自編情境句（非教材原句）",
+          "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+          "sourceHandoffKey": "G6-115-1-L10-station-05",
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 6,
+              "semester": "上學期",
+              "lessonCode": "L10"
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionIds": [
+              "idiom-000258"
+            ],
+            "excludedOptionTerms": [
+              "惟儉惟勤"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "g6-l10-workbook-05",
+      "term": "殷鑑不遠",
+      "definition": "比喻前人的教訓近在眼前，不可不慎。",
+      "academicYear": 115,
+      "grade": 6,
+      "lesson": "L10",
+      "textbookSource": "成語小站",
+      "sourceSection": "成語小站",
+      "textbookVolume": "乙本",
+      "workbookReference": "乙本5",
+      "sourceRowNumber": 5,
+      "sourceTermColor": "黑",
+      "sourceRecordId": "G6-115-1-L10-workbook-05",
+      "sourceDocumentId": "115-g6-upper-final-L10",
+      "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+      "pronunciation": {
+        "reading": "ㄧㄣ ㄐㄧㄢˋ ㄅㄨˋ ㄩㄢˇ",
+        "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+        "reviewStatus": "ai-source-image-checked",
+        "sourceDocumentId": "115-g6-upper-final-L10",
+        "official": null
+      },
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "similar": [],
+      "opposite": [],
+      "canonicalId": "idiom-000260",
+      "examples": [
+        {
+          "id": "g6-l10-workbook-05-context-v12",
+          "text": "上一屆因為準備不足而失敗，＿＿＿＿，我們這次一定要更加謹慎。",
+          "answerId": "g6-l10-workbook-05",
+          "answer": "殷鑑不遠",
+          "source": "姐姐自編情境句（非教材原句）",
+          "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+          "sourceHandoffKey": "G6-115-1-L10-workbook-05",
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 6,
+              "semester": "上學期",
+              "lessonCode": "L10"
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionIds": [],
+            "excludedOptionTerms": []
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1458,6 +1458,816 @@
         "status": "pending",
         "note": "115 G3家長整理教材；尚未核對甲乙本原文，不推定為共用基本釋義。"
       }
+    },
+    {
+      "idiomId": "idiom-000198",
+      "term": "雕蟲小技",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000199",
+      "term": "青梅竹馬",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000200",
+      "term": "衣錦還鄉",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000201",
+      "term": "銅牆鐵壁",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000202",
+      "term": "茹古涵今",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000203",
+      "term": "倚門佇望",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000204",
+      "term": "不寒而慄",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000205",
+      "term": "毛骨悚然",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000206",
+      "term": "無所畏懼",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000207",
+      "term": "竭澤而漁",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000208",
+      "term": "殺雞取卵",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000209",
+      "term": "指鹿為馬",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000210",
+      "term": "循名責實",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000211",
+      "term": "錦上添花",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000212",
+      "term": "如虎添翼",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000213",
+      "term": "落井下石",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000214",
+      "term": "望梅止渴",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000215",
+      "term": "畫餅充飢",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000216",
+      "term": "齜牙咧嘴",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000217",
+      "term": "臨淵羨魚",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000218",
+      "term": "幣重言甘",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000219",
+      "term": "頭昏腦脹",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000220",
+      "term": "筋疲力盡",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000221",
+      "term": "一廂情願",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000222",
+      "term": "名副其實",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000223",
+      "term": "名不虛傳",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000224",
+      "term": "有名無實",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000225",
+      "term": "吉人天相",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000226",
+      "term": "逢凶化吉",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000227",
+      "term": "禍從天降",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000228",
+      "term": "按圖索驥",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000229",
+      "term": "刻舟求劍",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000230",
+      "term": "大海撈針",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000231",
+      "term": "改弦易轍",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000232",
+      "term": "改弦更張",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000233",
+      "term": "安分守己",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000153",
+      "term": "胡作非為",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000234",
+      "term": "名不副實",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000235",
+      "term": "咫尺天涯",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000236",
+      "term": "河東獅吼",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000237",
+      "term": "跳梁小丑",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000238",
+      "term": "甘拜下風",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000239",
+      "term": "坐井觀天",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000240",
+      "term": "范張雞黍",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000241",
+      "term": "不分軒輊",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000242",
+      "term": "滄海桑田",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000243",
+      "term": "菊老荷枯",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000244",
+      "term": "抱素懷樸",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000245",
+      "term": "恬不知恥",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000246",
+      "term": "康莊大道",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000247",
+      "term": "陽關大道",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000248",
+      "term": "羊腸小徑",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000249",
+      "term": "暢所欲言",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000250",
+      "term": "言無不盡",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000251",
+      "term": "欲言又止",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000252",
+      "term": "軒然大波",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000253",
+      "term": "風平浪靜",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000254",
+      "term": "指桑罵槐",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000255",
+      "term": "直言不諱",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000256",
+      "term": "開門見山",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000257",
+      "term": "克勤克儉",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000258",
+      "term": "惟儉惟勤",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000259",
+      "term": "揮金如土",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000260",
+      "term": "殷鑑不遠",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000261",
+      "term": "為民喉舌",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000262",
+      "term": "狹路相逢",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000263",
+      "term": "欲擒故縱",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000264",
+      "term": "裹足不前",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000265",
+      "term": "嬌生慣養",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000266",
+      "term": "無可比擬",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000267",
+      "term": "結草銜環",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000268",
+      "term": "口說無憑",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000269",
+      "term": "竊竊私語",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000270",
+      "term": "巧取豪奪",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000271",
+      "term": "功虧一簣",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000272",
+      "term": "功敗垂成",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000273",
+      "term": "堅持不懈",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000274",
+      "term": "心如刀割",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000275",
+      "term": "肝腸寸斷",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000276",
+      "term": "心花怒放",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000277",
+      "term": "明察秋毫",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000278",
+      "term": "洞若觀火",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000279",
+      "term": "霧裡看花",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000280",
+      "term": "穿鑿附會",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000281",
+      "term": "生搬硬套",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000282",
+      "term": "言之有理",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000283",
+      "term": "為人作嫁",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000284",
+      "term": "徒勞無功",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000285",
+      "term": "坐享其成",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000286",
+      "term": "瓜熟蒂落",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
+      }
     }
   ]
 }

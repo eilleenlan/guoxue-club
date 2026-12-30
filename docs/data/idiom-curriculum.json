@@ -4422,6 +4422,3298 @@
           ]
         }
       ]
+    },
+    {
+      "academicYear": 115,
+      "grade": 6,
+      "lessonCode": "L7",
+      "legacyBankPath": "./data/idioms-g6-l7.json",
+      "bankMetadata": {
+        "schemaVersion": 1,
+        "kind": "idiom-gap-fill",
+        "status": "approved",
+        "materialStatus": "published"
+      },
+      "lessonMetadata": {
+        "questionCount": 9,
+        "optionCount": 11,
+        "textbook": {
+          "seriesId": "g6-chinese-idioms",
+          "label": "媽媽提供的115六上期末整合成語教材",
+          "volume": "甲本"
+        },
+        "sourceSectionAbsences": [
+          {
+            "section": "成語小站",
+            "marker": "X",
+            "meaning": "教材無列示，不建立題目"
+          }
+        ],
+        "practiceAvailability": "published",
+        "questionCountBasis": "沿用既有每課選項數減二規格",
+        "title": "跟著公共藝術去旅行"
+      },
+      "entries": [
+        {
+          "idiomId": "idiom-000198",
+          "legacyEntryId": "g6-l7-supplement-01",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L7",
+          "textbookDefinition": "比喻微不足道的技能。",
+          "textbookSource": "成語大補帖",
+          "sourceSection": "大補帖",
+          "textbookVolume": "甲本",
+          "workbookReference": "甲本1",
+          "sourceRowNumber": 1,
+          "sourceTermColor": "綠",
+          "sourceRecordId": "G6-115-1-L7-supplement-01",
+          "sourceDocumentId": "115-g6-upper-final-L7",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄉㄧㄠ ㄔㄨㄥˊ ㄒㄧㄠˇ ㄐㄧˋ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L7",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000171"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000198"
+        },
+        {
+          "idiomId": "idiom-000199",
+          "legacyEntryId": "g6-l7-supplement-02",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L7",
+          "textbookDefinition": "指從小就相識的同伴。",
+          "textbookSource": "成語大補帖",
+          "sourceSection": "大補帖",
+          "textbookVolume": "甲本",
+          "workbookReference": "甲本2",
+          "sourceRowNumber": 2,
+          "sourceTermColor": "綠",
+          "sourceRecordId": "G6-115-1-L7-supplement-02",
+          "sourceDocumentId": "115-g6-upper-final-L7",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄑㄧㄥ ㄇㄟˊ ㄓㄨˊ ㄇㄚˇ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L7",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000172"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000199"
+        },
+        {
+          "idiomId": "idiom-000200",
+          "legacyEntryId": "g6-l7-supplement-03",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L7",
+          "textbookDefinition": "形容人功成名就後榮歸故鄉。",
+          "textbookSource": "成語大補帖",
+          "sourceSection": "大補帖",
+          "textbookVolume": "甲本",
+          "workbookReference": "甲本5",
+          "sourceRowNumber": 3,
+          "sourceTermColor": "綠",
+          "sourceRecordId": "G6-115-1-L7-supplement-03",
+          "sourceDocumentId": "115-g6-upper-final-L7",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄧˋ ㄐㄧㄣˇ ㄏㄨㄢˊ ㄒㄧㄤ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L7",
+            "official": {
+              "term": "衣錦還鄉",
+              "reading": "ㄧˋ ㄐㄧㄣˇ ㄏㄨㄢˊ ㄒㄧㄤ",
+              "variant": null,
+              "dictionary": "教育部國語辭典簡編本",
+              "entryId": 40509,
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=40509"
+            }
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000173"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000200"
+        },
+        {
+          "idiomId": "idiom-000201",
+          "legacyEntryId": "g6-l7-supplement-04",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L7",
+          "textbookDefinition": "用銅、鐵造成的牆壁。\n比喻防禦工程非常堅固嚴密，難以摧毀。",
+          "textbookSource": "成語大補帖",
+          "sourceSection": "大補帖",
+          "textbookVolume": "甲本",
+          "workbookReference": "甲本6",
+          "sourceRowNumber": 4,
+          "sourceTermColor": "綠",
+          "sourceRecordId": "G6-115-1-L7-supplement-04",
+          "sourceDocumentId": "115-g6-upper-final-L7",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄊㄨㄥˊ ㄑㄧㄤˊ ㄊㄧㄝˇ ㄅㄧˋ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L7",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000174"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000201"
+        },
+        {
+          "idiomId": "idiom-000202",
+          "legacyEntryId": "g6-l7-supplement-05",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L7",
+          "textbookDefinition": "（形容學識淵博，通貫古今。）",
+          "textbookSource": "成語大補帖",
+          "sourceSection": "大補帖",
+          "textbookVolume": null,
+          "workbookReference": null,
+          "sourceRowNumber": 5,
+          "sourceTermColor": "藍",
+          "sourceRecordId": "G6-115-1-L7-supplement-05",
+          "sourceDocumentId": "115-g6-upper-final-L7",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄖㄨˊ ㄍㄨˇ ㄏㄢˊ ㄐㄧㄣ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L7",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000175"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000202"
+        },
+        {
+          "idiomId": "idiom-000203",
+          "legacyEntryId": "g6-l7-supplement-06",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L7",
+          "textbookDefinition": "（靠在門旁佇立遠望。）",
+          "textbookSource": "成語大補帖",
+          "sourceSection": "大補帖",
+          "textbookVolume": null,
+          "workbookReference": null,
+          "sourceRowNumber": 6,
+          "sourceTermColor": "藍",
+          "sourceRecordId": "G6-115-1-L7-supplement-06",
+          "sourceDocumentId": "115-g6-upper-final-L7",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄧˇ ㄇㄣˊ ㄓㄨˋ ㄨㄤˋ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L7",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000176"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000203"
+        },
+        {
+          "idiomId": "idiom-000204",
+          "legacyEntryId": "g6-l7-station-01",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L7",
+          "textbookDefinition": "形容非常恐懼害怕。",
+          "textbookSource": "成語加油站",
+          "sourceSection": "加油站",
+          "textbookVolume": null,
+          "workbookReference": null,
+          "sourceRowNumber": 1,
+          "sourceTermColor": "藍",
+          "sourceRecordId": "G6-115-1-L7-station-01",
+          "sourceDocumentId": "115-g6-upper-final-L7",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄅㄨˋ ㄏㄢˊ ㄦˊ ㄌㄧˋ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L7",
+            "official": {
+              "term": "不寒而慄",
+              "reading": "ㄅㄨˋ ㄏㄢˊ ㄦˊ ㄌㄧˋ",
+              "variant": null,
+              "dictionary": "教育部國語辭典簡編本",
+              "entryId": 2080,
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=2080"
+            }
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000177"
+          ],
+          "similar": [
+            {
+              "idiomId": "idiom-000205",
+              "term": "毛骨悚然",
+              "sourceNumber": 16,
+              "pronunciation": {
+                "reading": "ㄇㄠˊ ㄍㄨˇ ㄙㄨㄥˇ ㄖㄢˊ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L7",
+                "official": null
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            }
+          ],
+          "opposite": [
+            {
+              "idiomId": "idiom-000206",
+              "term": "無所畏懼",
+              "sourceNumber": 17,
+              "pronunciation": {
+                "reading": "ㄨˊ ㄙㄨㄛˇ ㄨㄟˋ ㄐㄩˋ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L7",
+                "official": null
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            }
+          ],
+          "canonicalId": "idiom-000204"
+        },
+        {
+          "idiomId": "idiom-000207",
+          "legacyEntryId": "g6-l7-station-02",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L7",
+          "textbookDefinition": "比喻取盡所有，不留餘地。",
+          "textbookSource": "成語加油站",
+          "sourceSection": "加油站",
+          "textbookVolume": "甲本",
+          "workbookReference": "甲本4",
+          "sourceRowNumber": 2,
+          "sourceTermColor": "綠",
+          "sourceRecordId": "G6-115-1-L7-station-02",
+          "sourceDocumentId": "115-g6-upper-final-L7",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄐㄧㄝˊ ㄗㄜˊ ㄦˊ ㄩˊ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L7",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000178"
+          ],
+          "similar": [
+            {
+              "idiomId": "idiom-000208",
+              "term": "殺雞取卵",
+              "sourceNumber": 18,
+              "pronunciation": {
+                "reading": "ㄕㄚ ㄐㄧ ㄑㄩˇ ㄌㄨㄢˇ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L7",
+                "official": null
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            }
+          ],
+          "opposite": [],
+          "canonicalId": "idiom-000207"
+        },
+        {
+          "idiomId": "idiom-000209",
+          "legacyEntryId": "g6-l7-station-03",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L7",
+          "textbookDefinition": "比喻人刻意混淆是非，顛倒黑白。",
+          "textbookSource": "成語加油站",
+          "sourceSection": "加油站",
+          "textbookVolume": "甲本",
+          "workbookReference": "甲本3",
+          "sourceRowNumber": 3,
+          "sourceTermColor": "綠",
+          "sourceRecordId": "G6-115-1-L7-station-03",
+          "sourceDocumentId": "115-g6-upper-final-L7",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄓˇ ㄌㄨˋ ㄨㄟˊ ㄇㄚˇ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L7",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000179"
+          ],
+          "similar": [],
+          "opposite": [
+            {
+              "idiomId": "idiom-000210",
+              "term": "循名責實",
+              "sourceNumber": 19,
+              "pronunciation": {
+                "reading": "ㄒㄩㄣˊ ㄇㄧㄥˊ ㄗㄜˊ ㄕˊ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L7",
+                "official": null
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            }
+          ],
+          "canonicalId": "idiom-000209"
+        },
+        {
+          "idiomId": "idiom-000211",
+          "legacyEntryId": "g6-l7-station-04",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L7",
+          "textbookDefinition": "比喻美上加美，喜上加喜。",
+          "textbookSource": "成語加油站",
+          "sourceSection": "加油站",
+          "textbookVolume": null,
+          "workbookReference": null,
+          "sourceRowNumber": 4,
+          "sourceTermColor": "藍",
+          "sourceRecordId": "G6-115-1-L7-station-04",
+          "sourceDocumentId": "115-g6-upper-final-L7",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄐㄧㄣˇ ㄕㄤˋ ㄊㄧㄢ ㄏㄨㄚ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L7",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000180"
+          ],
+          "similar": [
+            {
+              "idiomId": "idiom-000212",
+              "term": "如虎添翼",
+              "sourceNumber": 20,
+              "pronunciation": {
+                "reading": "ㄖㄨˊ ㄏㄨˇ ㄊㄧㄢ ㄧˋ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L7",
+                "official": null
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            }
+          ],
+          "opposite": [
+            {
+              "idiomId": "idiom-000213",
+              "term": "落井下石",
+              "sourceNumber": 21,
+              "pronunciation": {
+                "reading": "ㄌㄨㄛˋ ㄐㄧㄥˇ ㄒㄧㄚˋ ㄕˊ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L7",
+                "official": null
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            }
+          ],
+          "canonicalId": "idiom-000211"
+        },
+        {
+          "idiomId": "idiom-000214",
+          "legacyEntryId": "g6-l7-station-05",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L7",
+          "textbookDefinition": "比喻以空想來安慰自己。",
+          "textbookSource": "成語加油站",
+          "sourceSection": "加油站",
+          "textbookVolume": null,
+          "workbookReference": null,
+          "sourceRowNumber": 5,
+          "sourceTermColor": "藍",
+          "sourceRecordId": "G6-115-1-L7-station-05",
+          "sourceDocumentId": "115-g6-upper-final-L7",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄨㄤˋ ㄇㄟˊ ㄓˇ ㄎㄜˇ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L7",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000181"
+          ],
+          "similar": [
+            {
+              "idiomId": "idiom-000215",
+              "term": "畫餅充飢",
+              "sourceNumber": 22,
+              "pronunciation": {
+                "reading": "ㄏㄨㄚˋ ㄅㄧㄥˇ ㄔㄨㄥ ㄐㄧ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L7",
+                "official": null
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            }
+          ],
+          "opposite": [],
+          "canonicalId": "idiom-000214"
+        }
+      ],
+      "publicationApproval": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      }
+    },
+    {
+      "academicYear": 115,
+      "grade": 6,
+      "lessonCode": "L8",
+      "legacyBankPath": "./data/idioms-g6-l8.json",
+      "bankMetadata": {
+        "schemaVersion": 1,
+        "kind": "idiom-gap-fill",
+        "status": "approved",
+        "materialStatus": "published"
+      },
+      "lessonMetadata": {
+        "questionCount": 10,
+        "optionCount": 12,
+        "textbook": {
+          "seriesId": "g6-chinese-idioms",
+          "label": "媽媽提供的115六上期末整合成語教材",
+          "volume": "乙本"
+        },
+        "sourceSectionAbsences": [],
+        "practiceAvailability": "published",
+        "questionCountBasis": "沿用既有每課選項數減二規格",
+        "title": "街頭藝術家"
+      },
+      "entries": [
+        {
+          "idiomId": "idiom-000216",
+          "legacyEntryId": "g6-l8-supplement-01",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L8",
+          "textbookDefinition": "形容因痛苦或驚恐而面部扭曲變形。",
+          "textbookSource": "成語大補帖",
+          "sourceSection": "大補帖",
+          "textbookVolume": "乙本",
+          "workbookReference": "乙本1",
+          "sourceRowNumber": 1,
+          "sourceTermColor": "綠",
+          "sourceRecordId": "G6-115-1-L8-supplement-01",
+          "sourceDocumentId": "115-g6-upper-final-L8",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄗ ㄧㄚˊ ㄌㄧㄝˇ ㄗㄨㄟˇ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L8",
+            "official": {
+              "term": "齜牙咧嘴",
+              "reading": "ㄗ ㄧㄚˊ ㄌㄧㄝˇ ㄗㄨㄟˇ",
+              "variant": null,
+              "dictionary": "教育部國語辭典簡編本",
+              "entryId": 36689,
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=36689"
+            }
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000182"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000216"
+        },
+        {
+          "idiomId": "idiom-000217",
+          "legacyEntryId": "g6-l8-supplement-02",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L8",
+          "textbookDefinition": "比喻雖有欲望，卻沒有實際行動。",
+          "textbookSource": "成語大補帖",
+          "sourceSection": "大補帖",
+          "textbookVolume": "乙本",
+          "workbookReference": "乙本6",
+          "sourceRowNumber": 2,
+          "sourceTermColor": "綠",
+          "sourceRecordId": "G6-115-1-L8-supplement-02",
+          "sourceDocumentId": "115-g6-upper-final-L8",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄌㄧㄣˊ ㄩㄢ ㄒㄧㄢˋ ㄩˊ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L8",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000183"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000217"
+        },
+        {
+          "idiomId": "idiom-000218",
+          "legacyEntryId": "g6-l8-supplement-03",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L8",
+          "textbookDefinition": "（禮物豐厚，言辭動聽。指用厚禮和好話來籠絡、欺騙別人。）",
+          "textbookSource": "成語大補帖",
+          "sourceSection": "大補帖",
+          "textbookVolume": null,
+          "workbookReference": null,
+          "sourceRowNumber": 3,
+          "sourceTermColor": "藍",
+          "sourceRecordId": "G6-115-1-L8-supplement-03",
+          "sourceDocumentId": "115-g6-upper-final-L8",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄅㄧˋ ㄓㄨㄥˋ ㄧㄢˊ ㄍㄢ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L8",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000184"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000218"
+        },
+        {
+          "idiomId": "idiom-000219",
+          "legacyEntryId": "g6-l8-supplement-04",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L8",
+          "textbookDefinition": "頭部昏暈，心思不清。",
+          "textbookSource": "成語大補帖",
+          "sourceSection": "大補帖",
+          "textbookVolume": "乙本",
+          "workbookReference": "乙本3",
+          "sourceRowNumber": 4,
+          "sourceTermColor": "綠",
+          "sourceRecordId": "G6-115-1-L8-supplement-04",
+          "sourceDocumentId": "115-g6-upper-final-L8",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄊㄡˊ ㄏㄨㄣ ㄋㄠˇ ㄓㄤˋ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L8",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000185"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000219"
+        },
+        {
+          "idiomId": "idiom-000220",
+          "legacyEntryId": "g6-l8-supplement-05",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L8",
+          "textbookDefinition": "形容非常的疲累。",
+          "textbookSource": "成語大補帖",
+          "sourceSection": "大補帖",
+          "textbookVolume": "乙本",
+          "workbookReference": "乙本4",
+          "sourceRowNumber": 5,
+          "sourceTermColor": "綠",
+          "sourceRecordId": "G6-115-1-L8-supplement-05",
+          "sourceDocumentId": "115-g6-upper-final-L8",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄐㄧㄣ ㄆㄧˊ ㄌㄧˋ ㄐㄧㄣˋ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L8",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000186"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000220"
+        },
+        {
+          "idiomId": "idiom-000221",
+          "legacyEntryId": "g6-l8-supplement-06",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L8",
+          "textbookDefinition": "（指單方面的願望，或不考慮客觀情況的主觀意願。）",
+          "textbookSource": "成語大補帖",
+          "sourceSection": "大補帖",
+          "textbookVolume": null,
+          "workbookReference": null,
+          "sourceRowNumber": 6,
+          "sourceTermColor": "藍",
+          "sourceRecordId": "G6-115-1-L8-supplement-06",
+          "sourceDocumentId": "115-g6-upper-final-L8",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄧ ㄒㄧㄤ ㄑㄧㄥˊ ㄩㄢˋ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L8",
+            "official": {
+              "term": "一廂情願",
+              "reading": "ㄧ ㄒㄧㄤ ㄑㄧㄥˊ ㄩㄢˋ",
+              "variant": "ㄧˋ ㄒㄧㄤ ㄑㄧㄥˊ ㄩㄢˋ",
+              "dictionary": "教育部國語辭典簡編本",
+              "entryId": 40147,
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=40147"
+            }
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000187"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000221"
+        },
+        {
+          "idiomId": "idiom-000222",
+          "legacyEntryId": "g6-l8-station-01",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L8",
+          "textbookDefinition": "名聲或名稱與實際相符合。",
+          "textbookSource": "成語加油站",
+          "sourceSection": "加油站",
+          "textbookVolume": null,
+          "workbookReference": null,
+          "sourceRowNumber": 1,
+          "sourceTermColor": "綠",
+          "sourceRecordId": "G6-115-1-L8-station-01",
+          "sourceDocumentId": "115-g6-upper-final-L8",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄇㄧㄥˊ ㄈㄨˋ ㄑㄧˊ ㄕˊ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L8",
+            "official": {
+              "term": "名副其實",
+              "reading": "ㄇㄧㄥˊ ㄈㄨˋ ㄑㄧˊ ㄕˊ",
+              "variant": null,
+              "dictionary": "教育部國語辭典簡編本",
+              "entryId": 4802,
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=4802"
+            }
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000188"
+          ],
+          "similar": [
+            {
+              "idiomId": "idiom-000223",
+              "term": "名不虛傳",
+              "sourceNumber": 16,
+              "pronunciation": {
+                "reading": "ㄇㄧㄥˊ ㄅㄨˋ ㄒㄩ ㄔㄨㄢˊ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L8",
+                "official": null
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            }
+          ],
+          "opposite": [
+            {
+              "idiomId": "idiom-000224",
+              "term": "有名無實",
+              "sourceNumber": 17,
+              "pronunciation": {
+                "reading": "ㄧㄡˇ ㄇㄧㄥˊ ㄨˊ ㄕˊ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L8",
+                "official": null
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            }
+          ],
+          "canonicalId": "idiom-000222"
+        },
+        {
+          "idiomId": "idiom-000225",
+          "legacyEntryId": "g6-l8-station-02",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L8",
+          "textbookDefinition": "形容吉善的人自有上天的幫助。",
+          "textbookSource": "成語加油站",
+          "sourceSection": "加油站",
+          "textbookVolume": "乙本",
+          "workbookReference": "乙本5",
+          "sourceRowNumber": 2,
+          "sourceTermColor": "綠",
+          "sourceRecordId": "G6-115-1-L8-station-02",
+          "sourceDocumentId": "115-g6-upper-final-L8",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄐㄧˊ ㄖㄣˊ ㄊㄧㄢ ㄒㄧㄤˋ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L8",
+            "official": {
+              "term": "吉人天相",
+              "reading": "ㄐㄧˊ ㄖㄣˊ ㄊㄧㄢ ㄒㄧㄤˋ",
+              "variant": null,
+              "dictionary": "教育部國語辭典簡編本",
+              "entryId": 21382,
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=21382"
+            }
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000189"
+          ],
+          "similar": [
+            {
+              "idiomId": "idiom-000226",
+              "term": "逢凶化吉",
+              "sourceNumber": 18,
+              "pronunciation": {
+                "reading": "ㄈㄥˊ ㄒㄩㄥ ㄏㄨㄚˋ ㄐㄧˊ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L8",
+                "official": null
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            }
+          ],
+          "opposite": [
+            {
+              "idiomId": "idiom-000227",
+              "term": "禍從天降",
+              "sourceNumber": 19,
+              "pronunciation": {
+                "reading": "ㄏㄨㄛˋ ㄘㄨㄥˊ ㄊㄧㄢ ㄐㄧㄤˋ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L8",
+                "official": null
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            }
+          ],
+          "canonicalId": "idiom-000225"
+        },
+        {
+          "idiomId": "idiom-000228",
+          "legacyEntryId": "g6-l8-station-03",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L8",
+          "textbookDefinition": "比喻做事拘泥成規，呆板不知變通。\n或指按照所掌握的線索辦事。",
+          "textbookSource": "成語加油站",
+          "sourceSection": "加油站",
+          "textbookVolume": null,
+          "workbookReference": null,
+          "sourceRowNumber": 3,
+          "sourceTermColor": "藍",
+          "sourceRecordId": "G6-115-1-L8-station-03",
+          "sourceDocumentId": "115-g6-upper-final-L8",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄢˋ ㄊㄨˊ ㄙㄨㄛˇ ㄐㄧˋ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L8",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000190"
+          ],
+          "similar": [
+            {
+              "idiomId": "idiom-000229",
+              "term": "刻舟求劍",
+              "sourceNumber": 20,
+              "pronunciation": {
+                "reading": "ㄎㄜˋ ㄓㄡ ㄑㄧㄡˊ ㄐㄧㄢˋ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L8",
+                "official": null
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            }
+          ],
+          "opposite": [
+            {
+              "idiomId": "idiom-000230",
+              "term": "大海撈針",
+              "sourceNumber": 21,
+              "pronunciation": {
+                "reading": "ㄉㄚˋ ㄏㄞˇ ㄌㄠ ㄓㄣ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L8",
+                "official": null
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            }
+          ],
+          "canonicalId": "idiom-000228"
+        },
+        {
+          "idiomId": "idiom-000231",
+          "legacyEntryId": "g6-l8-station-04",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L8",
+          "textbookDefinition": "比喻改變制度、做法或態度。",
+          "textbookSource": "成語加油站",
+          "sourceSection": "加油站",
+          "textbookVolume": null,
+          "workbookReference": null,
+          "sourceRowNumber": 4,
+          "sourceTermColor": "藍",
+          "sourceRecordId": "G6-115-1-L8-station-04",
+          "sourceDocumentId": "115-g6-upper-final-L8",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄍㄞˇ ㄒㄧㄢˊ ㄧˋ ㄓㄜˊ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L8",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000191"
+          ],
+          "similar": [
+            {
+              "idiomId": "idiom-000232",
+              "term": "改弦更張",
+              "sourceNumber": 22,
+              "pronunciation": {
+                "reading": "ㄍㄞˇ ㄒㄧㄢˊ ㄍㄥ ㄓㄤ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L8",
+                "official": null
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            }
+          ],
+          "opposite": [
+            {
+              "idiomId": "idiom-000190",
+              "term": "墨守成規",
+              "sourceNumber": 23,
+              "pronunciation": {
+                "reading": "ㄇㄛˋ ㄕㄡˇ ㄔㄥˊ ㄍㄨㄟ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L8",
+                "official": null
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            }
+          ],
+          "canonicalId": "idiom-000231"
+        },
+        {
+          "idiomId": "idiom-000136",
+          "legacyEntryId": "g6-l8-station-05",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L8",
+          "textbookDefinition": "遵守禮法，不逾越法度。",
+          "textbookSource": "成語加油站",
+          "sourceSection": "加油站",
+          "textbookVolume": null,
+          "workbookReference": null,
+          "sourceRowNumber": 5,
+          "sourceTermColor": "藍",
+          "sourceRecordId": "G6-115-1-L8-station-05",
+          "sourceDocumentId": "115-g6-upper-final-L8",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄒㄩㄣˊ ㄍㄨㄟ ㄉㄠˋ ㄐㄩˇ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L8",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000192"
+          ],
+          "similar": [
+            {
+              "idiomId": "idiom-000233",
+              "term": "安分守己",
+              "sourceNumber": 24,
+              "pronunciation": {
+                "reading": "ㄢ ㄈㄣˋ ㄕㄡˇ ㄐㄧˇ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L8",
+                "official": {
+                  "term": "安分守己",
+                  "reading": "ㄢ ㄈㄣˋ ㄕㄡˇ ㄐㄧˇ",
+                  "variant": null,
+                  "dictionary": "教育部國語辭典簡編本",
+                  "entryId": 39695,
+                  "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=39695"
+                }
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            }
+          ],
+          "opposite": [
+            {
+              "idiomId": "idiom-000153",
+              "term": "胡作非為",
+              "sourceNumber": 25,
+              "pronunciation": {
+                "reading": "ㄏㄨˊ ㄗㄨㄛˋ ㄈㄟ ㄨㄟˊ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L8",
+                "official": null
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            }
+          ],
+          "canonicalId": "idiom-000136"
+        },
+        {
+          "idiomId": "idiom-000234",
+          "legacyEntryId": "g6-l8-workbook-02",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L8",
+          "textbookDefinition": "形容空有虛名，不合實際。",
+          "textbookSource": "成語小站",
+          "sourceSection": "成語小站",
+          "textbookVolume": "乙本",
+          "workbookReference": "乙本2",
+          "sourceRowNumber": 2,
+          "sourceTermColor": "黑",
+          "sourceRecordId": "G6-115-1-L8-workbook-02",
+          "sourceDocumentId": "115-g6-upper-final-L8",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄇㄧㄥˊ ㄅㄨˋ ㄈㄨˋ ㄕˊ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L8",
+            "official": {
+              "term": "名不副實",
+              "reading": "ㄇㄧㄥˊ ㄅㄨˋ ㄈㄨˋ ㄕˊ",
+              "variant": "ㄇㄧㄥˊ ㄅㄨˊ ㄈㄨˋ ㄕˊ",
+              "dictionary": "教育部國語辭典簡編本",
+              "entryId": 4792,
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=4792"
+            }
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000193"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000234"
+        }
+      ],
+      "publicationApproval": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      }
+    },
+    {
+      "academicYear": 115,
+      "grade": 6,
+      "lessonCode": "L9",
+      "legacyBankPath": "./data/idioms-g6-l9.json",
+      "bankMetadata": {
+        "schemaVersion": 1,
+        "kind": "idiom-gap-fill",
+        "status": "approved",
+        "materialStatus": "published"
+      },
+      "lessonMetadata": {
+        "questionCount": 4,
+        "optionCount": 6,
+        "textbook": {
+          "seriesId": "g6-chinese-idioms",
+          "label": "媽媽提供的115六上期末整合成語教材",
+          "volume": "甲本"
+        },
+        "sourceSectionAbsences": [],
+        "practiceAvailability": "published",
+        "questionCountBasis": "沿用既有每課選項數減二規格",
+        "title": "戲臺上的她與他"
+      },
+      "entries": [
+        {
+          "idiomId": "idiom-000235",
+          "legacyEntryId": "g6-l9-workbook-01",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L9",
+          "textbookDefinition": "比喻相距雖近，卻有如相隔天涯一般，無緣相見。",
+          "textbookSource": "成語小站",
+          "sourceSection": "成語小站",
+          "textbookVolume": "甲本",
+          "workbookReference": "甲本1",
+          "sourceRowNumber": 1,
+          "sourceTermColor": "黑",
+          "sourceRecordId": "G6-115-1-L9-workbook-01",
+          "sourceDocumentId": "115-g6-upper-final-L9",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄓˇ ㄔˇ ㄊㄧㄢ ㄧㄚˊ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L9",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000194"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000235"
+        },
+        {
+          "idiomId": "idiom-000236",
+          "legacyEntryId": "g6-l9-workbook-02",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L9",
+          "textbookDefinition": "比喻妻子凶悍發威。",
+          "textbookSource": "成語小站",
+          "sourceSection": "成語小站",
+          "textbookVolume": "甲本",
+          "workbookReference": "甲本2",
+          "sourceRowNumber": 2,
+          "sourceTermColor": "黑",
+          "sourceRecordId": "G6-115-1-L9-workbook-02",
+          "sourceDocumentId": "115-g6-upper-final-L9",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄏㄜˊ ㄉㄨㄥ ㄕ ㄏㄡˇ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L9",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000195"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000236"
+        },
+        {
+          "idiomId": "idiom-000237",
+          "legacyEntryId": "g6-l9-workbook-03",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L9",
+          "textbookDefinition": "慣於興風作浪，卻成不了事的人。",
+          "textbookSource": "成語小站",
+          "sourceSection": "成語小站",
+          "textbookVolume": "甲本",
+          "workbookReference": "甲本3",
+          "sourceRowNumber": 3,
+          "sourceTermColor": "黑",
+          "sourceRecordId": "G6-115-1-L9-workbook-03",
+          "sourceDocumentId": "115-g6-upper-final-L9",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄊㄧㄠˋ ㄌㄧㄤˊ ㄒㄧㄠˇ ㄔㄡˇ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L9",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000196"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000237"
+        },
+        {
+          "idiomId": "idiom-000238",
+          "legacyEntryId": "g6-l9-workbook-04",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L9",
+          "textbookDefinition": "表示自認不如，由衷佩服。",
+          "textbookSource": "成語小站",
+          "sourceSection": "成語小站",
+          "textbookVolume": "甲本",
+          "workbookReference": "甲本4",
+          "sourceRowNumber": 4,
+          "sourceTermColor": "黑",
+          "sourceRecordId": "G6-115-1-L9-workbook-04",
+          "sourceDocumentId": "115-g6-upper-final-L9",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄍㄢ ㄅㄞˋ ㄒㄧㄚˋ ㄈㄥ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L9",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000197"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000238"
+        },
+        {
+          "idiomId": "idiom-000239",
+          "legacyEntryId": "g6-l9-workbook-05",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L9",
+          "textbookDefinition": "比喻人眼界狹小，見識不廣。",
+          "textbookSource": "成語小站",
+          "sourceSection": "成語小站",
+          "textbookVolume": "甲本",
+          "workbookReference": "甲本5",
+          "sourceRowNumber": 5,
+          "sourceTermColor": "黑",
+          "sourceRecordId": "G6-115-1-L9-workbook-05",
+          "sourceDocumentId": "115-g6-upper-final-L9",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄗㄨㄛˋ ㄐㄧㄥˇ ㄍㄨㄢ ㄊㄧㄢ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L9",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000198"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000239"
+        },
+        {
+          "idiomId": "idiom-000103",
+          "legacyEntryId": "g6-l9-workbook-06",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L9",
+          "textbookDefinition": "引用經書典籍等作為說話、作文的依據。",
+          "textbookSource": "成語小站",
+          "sourceSection": "成語小站",
+          "textbookVolume": "甲本",
+          "workbookReference": "甲本6",
+          "sourceRowNumber": 6,
+          "sourceTermColor": "黑",
+          "sourceRecordId": "G6-115-1-L9-workbook-06",
+          "sourceDocumentId": "115-g6-upper-final-L9",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄧㄣˇ ㄐㄧㄥ ㄐㄩˋ ㄉㄧㄢˇ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L9",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000199"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000103"
+        }
+      ],
+      "publicationApproval": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      }
+    },
+    {
+      "academicYear": 115,
+      "grade": 6,
+      "lessonCode": "L10",
+      "legacyBankPath": "./data/idioms-g6-l10.json",
+      "bankMetadata": {
+        "schemaVersion": 1,
+        "kind": "idiom-gap-fill",
+        "status": "approved",
+        "materialStatus": "published"
+      },
+      "lessonMetadata": {
+        "questionCount": 10,
+        "optionCount": 12,
+        "textbook": {
+          "seriesId": "g6-chinese-idioms",
+          "label": "媽媽提供的115六上期末整合成語教材",
+          "volume": "乙本"
+        },
+        "sourceSectionAbsences": [],
+        "practiceAvailability": "published",
+        "questionCountBasis": "沿用既有每課選項數減二規格",
+        "title": "過故人莊"
+      },
+      "entries": [
+        {
+          "idiomId": "idiom-000240",
+          "legacyEntryId": "g6-l10-supplement-01",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L10",
+          "textbookDefinition": "（東漢范式與張劭相約過訪、殺雞炊黍款待，\n後用來比喻朋友之間真摯深厚的情誼與信守約定。）",
+          "textbookSource": "成語大補帖",
+          "sourceSection": "大補帖",
+          "textbookVolume": null,
+          "workbookReference": null,
+          "sourceRowNumber": 1,
+          "sourceTermColor": "藍",
+          "sourceRecordId": "G6-115-1-L10-supplement-01",
+          "sourceDocumentId": "115-g6-upper-final-L10",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄈㄢˋ ㄓㄤ ㄐㄧ ㄕㄨˇ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L10",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000200"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000240"
+        },
+        {
+          "idiomId": "idiom-000241",
+          "legacyEntryId": "g6-l10-supplement-02",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L10",
+          "textbookDefinition": "（比喻兩者不分高下，難分勝負。）",
+          "textbookSource": "成語大補帖",
+          "sourceSection": "大補帖",
+          "textbookVolume": null,
+          "workbookReference": null,
+          "sourceRowNumber": 2,
+          "sourceTermColor": "藍",
+          "sourceRecordId": "G6-115-1-L10-supplement-02",
+          "sourceDocumentId": "115-g6-upper-final-L10",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄅㄨˋ ㄈㄣ ㄒㄩㄢ ㄓˋ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L10",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000201"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000241"
+        },
+        {
+          "idiomId": "idiom-000242",
+          "legacyEntryId": "g6-l10-supplement-03",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L10",
+          "textbookDefinition": "比喻世事無常，變化很快。",
+          "textbookSource": "成語大補帖",
+          "sourceSection": "大補帖",
+          "textbookVolume": "乙本",
+          "workbookReference": "乙本4",
+          "sourceRowNumber": 3,
+          "sourceTermColor": "綠",
+          "sourceRecordId": "G6-115-1-L10-supplement-03",
+          "sourceDocumentId": "115-g6-upper-final-L10",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄘㄤ ㄏㄞˇ ㄙㄤ ㄊㄧㄢˊ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L10",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000202"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000242"
+        },
+        {
+          "idiomId": "idiom-000243",
+          "legacyEntryId": "g6-l10-supplement-04",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L10",
+          "textbookDefinition": "（菊花凋殘、荷花枯萎，形容深秋衰敗蕭索的景象。）",
+          "textbookSource": "成語大補帖",
+          "sourceSection": "大補帖",
+          "textbookVolume": null,
+          "workbookReference": null,
+          "sourceRowNumber": 4,
+          "sourceTermColor": "藍",
+          "sourceRecordId": "G6-115-1-L10-supplement-04",
+          "sourceDocumentId": "115-g6-upper-final-L10",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄐㄩˊ ㄌㄠˇ ㄏㄜˊ ㄎㄨ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L10",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000203"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000243"
+        },
+        {
+          "idiomId": "idiom-000244",
+          "legacyEntryId": "g6-l10-supplement-05",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L10",
+          "textbookDefinition": "（保持純真質樸的本性，不慕虛華。）",
+          "textbookSource": "成語大補帖",
+          "sourceSection": "大補帖",
+          "textbookVolume": null,
+          "workbookReference": null,
+          "sourceRowNumber": 5,
+          "sourceTermColor": "藍",
+          "sourceRecordId": "G6-115-1-L10-supplement-05",
+          "sourceDocumentId": "115-g6-upper-final-L10",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄅㄠˋ ㄙㄨˋ ㄏㄨㄞˊ ㄆㄨˊ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L10",
+            "official": {
+              "term": "抱素懷樸",
+              "reading": "ㄅㄠˋ ㄙㄨˋ ㄏㄨㄞˊ ㄆㄨˊ",
+              "variant": null,
+              "dictionary": "教育部重編國語辭典修訂本",
+              "entryId": 16082,
+              "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=16082"
+            }
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000204"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000244"
+        },
+        {
+          "idiomId": "idiom-000245",
+          "legacyEntryId": "g6-l10-supplement-06",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L10",
+          "textbookDefinition": "有過錯卻安然不以為恥辱。",
+          "textbookSource": "成語大補帖",
+          "sourceSection": "大補帖",
+          "textbookVolume": "乙本",
+          "workbookReference": "乙本6",
+          "sourceRowNumber": 6,
+          "sourceTermColor": "綠",
+          "sourceRecordId": "G6-115-1-L10-supplement-06",
+          "sourceDocumentId": "115-g6-upper-final-L10",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄊㄧㄢˊ ㄅㄨˋ ㄓ ㄔˇ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L10",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000205"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000245"
+        },
+        {
+          "idiomId": "idiom-000246",
+          "legacyEntryId": "g6-l10-station-01",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L10",
+          "textbookDefinition": "比喻光明的前途。",
+          "textbookSource": "成語加油站",
+          "sourceSection": "加油站",
+          "textbookVolume": "乙本",
+          "workbookReference": "乙本1",
+          "sourceRowNumber": 1,
+          "sourceTermColor": "綠",
+          "sourceRecordId": "G6-115-1-L10-station-01",
+          "sourceDocumentId": "115-g6-upper-final-L10",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄎㄤ ㄓㄨㄤ ㄉㄚˋ ㄉㄠˋ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L10",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000206"
+          ],
+          "similar": [
+            {
+              "idiomId": "idiom-000247",
+              "term": "陽關大道",
+              "sourceNumber": 20,
+              "pronunciation": {
+                "reading": "ㄧㄤˊ ㄍㄨㄢ ㄉㄚˋ ㄉㄠˋ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L10",
+                "official": null
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            }
+          ],
+          "opposite": [
+            {
+              "idiomId": "idiom-000248",
+              "term": "羊腸小徑",
+              "sourceNumber": 21,
+              "pronunciation": {
+                "reading": "ㄧㄤˊ ㄔㄤˊ ㄒㄧㄠˇ ㄐㄧㄥˋ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L10",
+                "official": null
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            }
+          ],
+          "canonicalId": "idiom-000246"
+        },
+        {
+          "idiomId": "idiom-000249",
+          "legacyEntryId": "g6-l10-station-02",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L10",
+          "textbookDefinition": "痛痛快快、毫無顧忌地把想說的話全部講出來。",
+          "textbookSource": "成語加油站",
+          "sourceSection": "加油站",
+          "textbookVolume": "乙本",
+          "workbookReference": "乙本2",
+          "sourceRowNumber": 2,
+          "sourceTermColor": "綠",
+          "sourceRecordId": "G6-115-1-L10-station-02",
+          "sourceDocumentId": "115-g6-upper-final-L10",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄔㄤˋ ㄙㄨㄛˇ ㄩˋ ㄧㄢˊ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L10",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000207"
+          ],
+          "similar": [
+            {
+              "idiomId": "idiom-000250",
+              "term": "言無不盡",
+              "sourceNumber": 22,
+              "pronunciation": {
+                "reading": "ㄧㄢˊ ㄨˊ ㄅㄨˋ ㄐㄧㄣˋ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L10",
+                "official": null
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            }
+          ],
+          "opposite": [
+            {
+              "idiomId": "idiom-000251",
+              "term": "欲言又止",
+              "sourceNumber": 23,
+              "pronunciation": {
+                "reading": "ㄩˋ ㄧㄢˊ ㄧㄡˋ ㄓˇ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L10",
+                "official": null
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            }
+          ],
+          "canonicalId": "idiom-000249"
+        },
+        {
+          "idiomId": "idiom-000252",
+          "legacyEntryId": "g6-l10-station-03",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L10",
+          "textbookDefinition": "高高湧起的巨大波浪。比喻重大的糾紛或風波。",
+          "textbookSource": "成語加油站",
+          "sourceSection": "加油站",
+          "textbookVolume": "乙本",
+          "workbookReference": "乙本3",
+          "sourceRowNumber": 3,
+          "sourceTermColor": "綠",
+          "sourceRecordId": "G6-115-1-L10-station-03",
+          "sourceDocumentId": "115-g6-upper-final-L10",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄒㄩㄢ ㄖㄢˊ ㄉㄚˋ ㄅㄛ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L10",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000208"
+          ],
+          "similar": [],
+          "opposite": [
+            {
+              "idiomId": "idiom-000253",
+              "term": "風平浪靜",
+              "sourceNumber": 24,
+              "pronunciation": {
+                "reading": "ㄈㄥ ㄆㄧㄥˊ ㄌㄤˋ ㄐㄧㄥˋ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L10",
+                "official": null
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            }
+          ],
+          "canonicalId": "idiom-000252"
+        },
+        {
+          "idiomId": "idiom-000254",
+          "legacyEntryId": "g6-l10-station-04",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L10",
+          "textbookDefinition": "比喻拐彎抹角罵人。",
+          "textbookSource": "成語加油站",
+          "sourceSection": "加油站",
+          "textbookVolume": null,
+          "workbookReference": null,
+          "sourceRowNumber": 4,
+          "sourceTermColor": "藍",
+          "sourceRecordId": "G6-115-1-L10-station-04",
+          "sourceDocumentId": "115-g6-upper-final-L10",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄓˇ ㄙㄤ ㄇㄚˋ ㄏㄨㄞˊ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L10",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000209"
+          ],
+          "similar": [],
+          "opposite": [
+            {
+              "idiomId": "idiom-000255",
+              "term": "直言不諱",
+              "sourceNumber": 25,
+              "pronunciation": {
+                "reading": "ㄓˊ ㄧㄢˊ ㄅㄨˋ ㄏㄨㄟˋ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L10",
+                "official": null
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            },
+            {
+              "idiomId": "idiom-000256",
+              "term": "開門見山",
+              "sourceNumber": 26,
+              "pronunciation": {
+                "reading": "ㄎㄞ ㄇㄣˊ ㄐㄧㄢˋ ㄕㄢ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L10",
+                "official": null
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            }
+          ],
+          "canonicalId": "idiom-000254"
+        },
+        {
+          "idiomId": "idiom-000257",
+          "legacyEntryId": "g6-l10-station-05",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L10",
+          "textbookDefinition": "既能勤勞又能節儉。",
+          "textbookSource": "成語加油站",
+          "sourceSection": "加油站",
+          "textbookVolume": null,
+          "workbookReference": null,
+          "sourceRowNumber": 5,
+          "sourceTermColor": "藍",
+          "sourceRecordId": "G6-115-1-L10-station-05",
+          "sourceDocumentId": "115-g6-upper-final-L10",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄎㄜˋ ㄑㄧㄣˊ ㄎㄜˋ ㄐㄧㄢˇ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L10",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000210"
+          ],
+          "similar": [
+            {
+              "idiomId": "idiom-000258",
+              "term": "惟儉惟勤",
+              "sourceNumber": 27,
+              "pronunciation": {
+                "reading": "ㄨㄟˊ ㄐㄧㄢˇ ㄨㄟˊ ㄑㄧㄣˊ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L10",
+                "official": null
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            }
+          ],
+          "opposite": [
+            {
+              "idiomId": "idiom-000259",
+              "term": "揮金如土",
+              "sourceNumber": 28,
+              "pronunciation": {
+                "reading": "ㄏㄨㄟ ㄐㄧㄣ ㄖㄨˊ ㄊㄨˇ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L10",
+                "official": null
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            }
+          ],
+          "canonicalId": "idiom-000257"
+        },
+        {
+          "idiomId": "idiom-000260",
+          "legacyEntryId": "g6-l10-workbook-05",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L10",
+          "textbookDefinition": "比喻前人的教訓近在眼前，不可不慎。",
+          "textbookSource": "成語小站",
+          "sourceSection": "成語小站",
+          "textbookVolume": "乙本",
+          "workbookReference": "乙本5",
+          "sourceRowNumber": 5,
+          "sourceTermColor": "黑",
+          "sourceRecordId": "G6-115-1-L10-workbook-05",
+          "sourceDocumentId": "115-g6-upper-final-L10",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄧㄣ ㄐㄧㄢˋ ㄅㄨˋ ㄩㄢˇ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L10",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000211"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000260"
+        }
+      ],
+      "publicationApproval": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      }
+    },
+    {
+      "academicYear": 115,
+      "grade": 6,
+      "lessonCode": "L11",
+      "legacyBankPath": "./data/idioms-g6-l11.json",
+      "bankMetadata": {
+        "schemaVersion": 1,
+        "kind": "idiom-gap-fill",
+        "status": "approved",
+        "materialStatus": "published"
+      },
+      "lessonMetadata": {
+        "questionCount": 4,
+        "optionCount": 6,
+        "textbook": {
+          "seriesId": "g6-chinese-idioms",
+          "label": "媽媽提供的115六上期末整合成語教材",
+          "volume": "甲本"
+        },
+        "sourceSectionAbsences": [],
+        "practiceAvailability": "published",
+        "questionCountBasis": "沿用既有每課選項數減二規格",
+        "title": "來一碗溫暖的羹湯"
+      },
+      "entries": [
+        {
+          "idiomId": "idiom-000261",
+          "legacyEntryId": "g6-l11-workbook-01",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L11",
+          "textbookDefinition": "充當人民的喉嚨、舌頭。\n比喻代替人民說話，表達意見。多用於致贈民意代表的題辭。",
+          "textbookSource": "成語小站",
+          "sourceSection": "成語小站",
+          "textbookVolume": "甲本",
+          "workbookReference": "甲本1",
+          "sourceRowNumber": 1,
+          "sourceTermColor": "黑",
+          "sourceRecordId": "G6-115-1-L11-workbook-01",
+          "sourceDocumentId": "115-g6-upper-final-L11",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄨㄟˋ ㄇㄧㄣˊ ㄏㄡˊ ㄕㄜˊ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "textbook-priority-applied",
+            "sourceDocumentId": "115-g6-upper-final-L11",
+            "official": {
+              "term": "為民喉舌",
+              "reading": "ㄨㄟˊ ㄇㄧㄣˊ ㄏㄡˊ ㄕㄜˊ",
+              "variant": null,
+              "dictionary": "教育部國語辭典簡編本",
+              "entryId": 43337,
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=43337"
+            },
+            "issue": "依教材優先採ㄨㄟˋ；教育部ㄨㄟˊ並存，非老師另行確認",
+            "policyDecision": {
+              "term": "為民喉舌",
+              "preferred_for_exam": "ㄨㄟˋ ㄇㄧㄣˊ ㄏㄡˊ ㄕㄜˊ",
+              "basis": "工地回報原教材為ㄨㄟˋ；依既定教材優先原則，採本課原圖讀音",
+              "alternate": "教育部國語辭典簡編本為ㄨㄟˊ",
+              "source_url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=43337",
+              "note": "依工地回報保留異讀，不宣稱教育部採ㄨㄟˋ；必要時再確認老師，本次不因異讀阻擋其他詞語。"
+            }
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000212"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000261"
+        },
+        {
+          "idiomId": "idiom-000118",
+          "legacyEntryId": "g6-l11-workbook-02",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L11",
+          "textbookDefinition": "大街小巷中的談說議論。",
+          "textbookSource": "成語小站",
+          "sourceSection": "成語小站",
+          "textbookVolume": "甲本",
+          "workbookReference": "甲本2",
+          "sourceRowNumber": 2,
+          "sourceTermColor": "黑",
+          "sourceRecordId": "G6-115-1-L11-workbook-02",
+          "sourceDocumentId": "115-g6-upper-final-L11",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄐㄧㄝ ㄊㄢˊ ㄒㄧㄤˋ ㄧˋ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L11",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000213"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000118"
+        },
+        {
+          "idiomId": "idiom-000262",
+          "legacyEntryId": "g6-l11-workbook-03",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L11",
+          "textbookDefinition": "比喻仇人相遇。",
+          "textbookSource": "成語小站",
+          "sourceSection": "成語小站",
+          "textbookVolume": "甲本",
+          "workbookReference": "甲本3",
+          "sourceRowNumber": 3,
+          "sourceTermColor": "黑",
+          "sourceRecordId": "G6-115-1-L11-workbook-03",
+          "sourceDocumentId": "115-g6-upper-final-L11",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄒㄧㄚˊ ㄌㄨˋ ㄒㄧㄤ ㄈㄥˊ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L11",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000214"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000262"
+        },
+        {
+          "idiomId": "idiom-000263",
+          "legacyEntryId": "g6-l11-workbook-04",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L11",
+          "textbookDefinition": "為了要使對方就範，故意先放鬆一步。",
+          "textbookSource": "成語小站",
+          "sourceSection": "成語小站",
+          "textbookVolume": "甲本",
+          "workbookReference": "甲本4",
+          "sourceRowNumber": 4,
+          "sourceTermColor": "黑",
+          "sourceRecordId": "G6-115-1-L11-workbook-04",
+          "sourceDocumentId": "115-g6-upper-final-L11",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄩˋ ㄑㄧㄣˊ ㄍㄨˋ ㄗㄨㄥˋ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L11",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000215"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000263"
+        },
+        {
+          "idiomId": "idiom-000264",
+          "legacyEntryId": "g6-l11-workbook-05",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L11",
+          "textbookDefinition": "形容有所顧忌，而停止腳步，不敢向前。",
+          "textbookSource": "成語小站",
+          "sourceSection": "成語小站",
+          "textbookVolume": "甲本",
+          "workbookReference": "甲本5",
+          "sourceRowNumber": 5,
+          "sourceTermColor": "黑",
+          "sourceRecordId": "G6-115-1-L11-workbook-05",
+          "sourceDocumentId": "115-g6-upper-final-L11",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄍㄨㄛˇ ㄗㄨˊ ㄅㄨˋ ㄑㄧㄢˊ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L11",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000216"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000264"
+        },
+        {
+          "idiomId": "idiom-000265",
+          "legacyEntryId": "g6-l11-workbook-06",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L11",
+          "textbookDefinition": "在備受寵愛縱容中成長。",
+          "textbookSource": "成語小站",
+          "sourceSection": "成語小站",
+          "textbookVolume": "甲本",
+          "workbookReference": "甲本6",
+          "sourceRowNumber": 6,
+          "sourceTermColor": "黑",
+          "sourceRecordId": "G6-115-1-L11-workbook-06",
+          "sourceDocumentId": "115-g6-upper-final-L11",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄐㄧㄠ ㄕㄥ ㄍㄨㄢˋ ㄧㄤˇ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L11",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000217"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000265"
+        }
+      ],
+      "publicationApproval": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      }
+    },
+    {
+      "academicYear": 115,
+      "grade": 6,
+      "lessonCode": "L12",
+      "legacyBankPath": "./data/idioms-g6-l12.json",
+      "bankMetadata": {
+        "schemaVersion": 1,
+        "kind": "idiom-gap-fill",
+        "status": "approved",
+        "materialStatus": "published"
+      },
+      "lessonMetadata": {
+        "questionCount": 10,
+        "optionCount": 12,
+        "textbook": {
+          "seriesId": "g6-chinese-idioms",
+          "label": "媽媽提供的115六上期末整合成語教材",
+          "volume": "乙本"
+        },
+        "sourceSectionAbsences": [],
+        "practiceAvailability": "published",
+        "questionCountBasis": "沿用既有每課選項數減二規格",
+        "title": "存根"
+      },
+      "entries": [
+        {
+          "idiomId": "idiom-000266",
+          "legacyEntryId": "g6-l12-supplement-01",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L12",
+          "textbookDefinition": "（沒有什麼能與之相比，形容非常出色或獨一無二。）",
+          "textbookSource": "成語大補帖",
+          "sourceSection": "大補帖",
+          "textbookVolume": null,
+          "workbookReference": null,
+          "sourceRowNumber": 1,
+          "sourceTermColor": "藍",
+          "sourceRecordId": "G6-115-1-L12-supplement-01",
+          "sourceDocumentId": "115-g6-upper-final-L12",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄨˊ ㄎㄜˇ ㄅㄧˇ ㄋㄧˇ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L12",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000218"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000266"
+        },
+        {
+          "idiomId": "idiom-000267",
+          "legacyEntryId": "g6-l12-supplement-02",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L12",
+          "textbookDefinition": "（比喻生前死後都感恩圖報。）",
+          "textbookSource": "成語大補帖",
+          "sourceSection": "大補帖",
+          "textbookVolume": null,
+          "workbookReference": null,
+          "sourceRowNumber": 2,
+          "sourceTermColor": "藍",
+          "sourceRecordId": "G6-115-1-L12-supplement-02",
+          "sourceDocumentId": "115-g6-upper-final-L12",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄐㄧㄝˊ ㄘㄠˇ ㄒㄧㄢˊ ㄏㄨㄢˊ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L12",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000219"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000267"
+        },
+        {
+          "idiomId": "idiom-000071",
+          "legacyEntryId": "g6-l12-supplement-03",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L12",
+          "textbookDefinition": "比喻經過世事汰換而極少數留存的可貴人物或成果。",
+          "textbookSource": "成語大補帖",
+          "sourceSection": "大補帖",
+          "textbookVolume": "乙本",
+          "workbookReference": "乙本2",
+          "sourceRowNumber": 3,
+          "sourceTermColor": "綠",
+          "sourceRecordId": "G6-115-1-L12-supplement-03",
+          "sourceDocumentId": "115-g6-upper-final-L12",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄕㄨㄛˋ ㄍㄨㄛˇ ㄐㄧㄣˇ ㄘㄨㄣˊ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L12",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000220"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000071"
+        },
+        {
+          "idiomId": "idiom-000268",
+          "legacyEntryId": "g6-l12-supplement-04",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L12",
+          "textbookDefinition": "（單憑口頭說說沒有憑據，不足採信。）",
+          "textbookSource": "成語大補帖",
+          "sourceSection": "大補帖",
+          "textbookVolume": null,
+          "workbookReference": null,
+          "sourceRowNumber": 4,
+          "sourceTermColor": "藍",
+          "sourceRecordId": "G6-115-1-L12-supplement-04",
+          "sourceDocumentId": "115-g6-upper-final-L12",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄎㄡˇ ㄕㄨㄛ ㄨˊ ㄆㄧㄥˊ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L12",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000221"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000268"
+        },
+        {
+          "idiomId": "idiom-000269",
+          "legacyEntryId": "g6-l12-supplement-05",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L12",
+          "textbookDefinition": "（小聲地私下交談。）",
+          "textbookSource": "成語大補帖",
+          "sourceSection": "大補帖",
+          "textbookVolume": null,
+          "workbookReference": null,
+          "sourceRowNumber": 5,
+          "sourceTermColor": "藍",
+          "sourceRecordId": "G6-115-1-L12-supplement-05",
+          "sourceDocumentId": "115-g6-upper-final-L12",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄑㄧㄝˋ ㄑㄧㄝˋ ㄙ ㄩˇ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L12",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000222"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000269"
+        },
+        {
+          "idiomId": "idiom-000270",
+          "legacyEntryId": "g6-l12-supplement-06",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L12",
+          "textbookDefinition": "形容不擇手段的取得權利、財物。",
+          "textbookSource": "成語大補帖",
+          "sourceSection": "大補帖",
+          "textbookVolume": "乙本",
+          "workbookReference": "乙本1",
+          "sourceRowNumber": 6,
+          "sourceTermColor": "綠",
+          "sourceRecordId": "G6-115-1-L12-supplement-06",
+          "sourceDocumentId": "115-g6-upper-final-L12",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄑㄧㄠˇ ㄑㄩˇ ㄏㄠˊ ㄉㄨㄛˊ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L12",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000223"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000270"
+        },
+        {
+          "idiomId": "idiom-000271",
+          "legacyEntryId": "g6-l12-station-01",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L12",
+          "textbookDefinition": "比喻事情只差最後一步，卻因未能堅持到底而前功盡棄。",
+          "textbookSource": "成語加油站",
+          "sourceSection": "加油站",
+          "textbookVolume": null,
+          "workbookReference": null,
+          "sourceRowNumber": 1,
+          "sourceTermColor": "藍",
+          "sourceRecordId": "G6-115-1-L12-station-01",
+          "sourceDocumentId": "115-g6-upper-final-L12",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄍㄨㄥ ㄎㄨㄟ ㄧ ㄎㄨㄟˋ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L12",
+            "official": {
+              "term": "功虧一簣",
+              "reading": "ㄍㄨㄥ ㄎㄨㄟ ㄧ ㄎㄨㄟˋ",
+              "variant": "ㄍㄨㄥ ㄎㄨㄟ ㄧˊ ㄎㄨㄟˋ",
+              "dictionary": "教育部國語辭典簡編本",
+              "entryId": 17631,
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=17631"
+            }
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000224"
+          ],
+          "similar": [
+            {
+              "idiomId": "idiom-000272",
+              "term": "功敗垂成",
+              "sourceNumber": 18,
+              "pronunciation": {
+                "reading": "ㄍㄨㄥ ㄅㄞˋ ㄔㄨㄟˊ ㄔㄥˊ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L12",
+                "official": null
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            }
+          ],
+          "opposite": [
+            {
+              "idiomId": "idiom-000273",
+              "term": "堅持不懈",
+              "sourceNumber": 19,
+              "pronunciation": {
+                "reading": "ㄐㄧㄢ ㄔˊ ㄅㄨˋ ㄒㄧㄝˋ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L12",
+                "official": null
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            }
+          ],
+          "canonicalId": "idiom-000271"
+        },
+        {
+          "idiomId": "idiom-000274",
+          "legacyEntryId": "g6-l12-station-02",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L12",
+          "textbookDefinition": "內心痛苦像被刀割一樣。",
+          "textbookSource": "成語加油站",
+          "sourceSection": "加油站",
+          "textbookVolume": "乙本",
+          "workbookReference": "乙本3",
+          "sourceRowNumber": 2,
+          "sourceTermColor": "綠",
+          "sourceRecordId": "G6-115-1-L12-station-02",
+          "sourceDocumentId": "115-g6-upper-final-L12",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄒㄧㄣ ㄖㄨˊ ㄉㄠ ㄍㄜ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L12",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000225"
+          ],
+          "similar": [
+            {
+              "idiomId": "idiom-000275",
+              "term": "肝腸寸斷",
+              "sourceNumber": 20,
+              "pronunciation": {
+                "reading": "ㄍㄢ ㄔㄤˊ ㄘㄨㄣˋ ㄉㄨㄢˋ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L12",
+                "official": null
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            }
+          ],
+          "opposite": [
+            {
+              "idiomId": "idiom-000276",
+              "term": "心花怒放",
+              "sourceNumber": 21,
+              "pronunciation": {
+                "reading": "ㄒㄧㄣ ㄏㄨㄚ ㄋㄨˋ ㄈㄤˋ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L12",
+                "official": null
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            }
+          ],
+          "canonicalId": "idiom-000274"
+        },
+        {
+          "idiomId": "idiom-000277",
+          "legacyEntryId": "g6-l12-station-03",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L12",
+          "textbookDefinition": "比喻人能洞察一切，看到極細微的地方。",
+          "textbookSource": "成語加油站",
+          "sourceSection": "加油站",
+          "textbookVolume": null,
+          "workbookReference": null,
+          "sourceRowNumber": 3,
+          "sourceTermColor": "藍",
+          "sourceRecordId": "G6-115-1-L12-station-03",
+          "sourceDocumentId": "115-g6-upper-final-L12",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄇㄧㄥˊ ㄔㄚˊ ㄑㄧㄡ ㄏㄠˊ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L12",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000226"
+          ],
+          "similar": [
+            {
+              "idiomId": "idiom-000278",
+              "term": "洞若觀火",
+              "sourceNumber": 22,
+              "pronunciation": {
+                "reading": "ㄉㄨㄥˋ ㄖㄨㄛˋ ㄍㄨㄢ ㄏㄨㄛˇ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L12",
+                "official": null
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            }
+          ],
+          "opposite": [
+            {
+              "idiomId": "idiom-000279",
+              "term": "霧裡看花",
+              "sourceNumber": 23,
+              "pronunciation": {
+                "reading": "ㄨˋ ㄌㄧˇ ㄎㄢˋ ㄏㄨㄚ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L12",
+                "official": null
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            }
+          ],
+          "canonicalId": "idiom-000277"
+        },
+        {
+          "idiomId": "idiom-000280",
+          "legacyEntryId": "g6-l12-station-04",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L12",
+          "textbookDefinition": "生拉硬扯，牽強解釋。",
+          "textbookSource": "成語加油站",
+          "sourceSection": "加油站",
+          "textbookVolume": "乙本",
+          "workbookReference": "乙本5",
+          "sourceRowNumber": 4,
+          "sourceTermColor": "綠",
+          "sourceRecordId": "G6-115-1-L12-station-04",
+          "sourceDocumentId": "115-g6-upper-final-L12",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄔㄨㄢ ㄗㄠˊ ㄈㄨˋ ㄏㄨㄟˋ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L12",
+            "official": {
+              "term": "穿鑿附會",
+              "reading": "ㄔㄨㄢ ㄗㄠˊ ㄈㄨˋ ㄏㄨㄟˋ",
+              "variant": null,
+              "dictionary": "教育部國語辭典簡編本",
+              "entryId": 32800,
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=32800"
+            }
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000227"
+          ],
+          "similar": [
+            {
+              "idiomId": "idiom-000281",
+              "term": "生搬硬套",
+              "sourceNumber": 24,
+              "pronunciation": {
+                "reading": "ㄕㄥ ㄅㄢ ㄧㄥˋ ㄊㄠˋ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L12",
+                "official": null
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            }
+          ],
+          "opposite": [
+            {
+              "idiomId": "idiom-000282",
+              "term": "言之有理",
+              "sourceNumber": 25,
+              "pronunciation": {
+                "reading": "ㄧㄢˊ ㄓ ㄧㄡˇ ㄌㄧˇ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L12",
+                "official": null
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            }
+          ],
+          "canonicalId": "idiom-000280"
+        },
+        {
+          "idiomId": "idiom-000283",
+          "legacyEntryId": "g6-l12-station-05",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L12",
+          "textbookDefinition": "為別人做出嫁時穿的衣裳。\n比喻徒然為他人辛苦，自己卻得不到好處。",
+          "textbookSource": "成語加油站",
+          "sourceSection": "加油站",
+          "textbookVolume": "乙本",
+          "workbookReference": "乙本4",
+          "sourceRowNumber": 5,
+          "sourceTermColor": "綠",
+          "sourceRecordId": "G6-115-1-L12-station-05",
+          "sourceDocumentId": "115-g6-upper-final-L12",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄨㄟˋ ㄖㄣˊ ㄗㄨㄛˋ ㄐㄧㄚˋ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L12",
+            "official": {
+              "term": "為人作嫁",
+              "reading": "ㄨㄟˋ ㄖㄣˊ ㄗㄨㄛˋ ㄐㄧㄚˋ",
+              "variant": null,
+              "dictionary": "教育部國語辭典簡編本",
+              "entryId": 43564,
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=43564"
+            }
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000228"
+          ],
+          "similar": [
+            {
+              "idiomId": "idiom-000284",
+              "term": "徒勞無功",
+              "sourceNumber": 26,
+              "pronunciation": {
+                "reading": "ㄊㄨˊ ㄌㄠˊ ㄨˊ ㄍㄨㄥ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L12",
+                "official": null
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            }
+          ],
+          "opposite": [
+            {
+              "idiomId": "idiom-000285",
+              "term": "坐享其成",
+              "sourceNumber": 27,
+              "pronunciation": {
+                "reading": "ㄗㄨㄛˋ ㄒㄧㄤˇ ㄑㄧˊ ㄔㄥˊ",
+                "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+                "reviewStatus": "ai-source-image-checked",
+                "sourceDocumentId": "115-g6-upper-final-L12",
+                "official": null
+              },
+              "independentDefinition": null,
+              "definitionStatus": "not-provided"
+            }
+          ],
+          "canonicalId": "idiom-000283"
+        },
+        {
+          "idiomId": "idiom-000286",
+          "legacyEntryId": "g6-l12-workbook-06",
+          "academicYear": 115,
+          "grade": 6,
+          "lessonCode": "L12",
+          "textbookDefinition": "比喻懷胎足月生產。也比喻時機成熟，事情自然成功。",
+          "textbookSource": "成語小站",
+          "sourceSection": "成語小站",
+          "textbookVolume": "乙本",
+          "workbookReference": "乙本6",
+          "sourceRowNumber": 6,
+          "sourceTermColor": "黑",
+          "sourceRecordId": "G6-115-1-L12-workbook-06",
+          "sourceDocumentId": "115-g6-upper-final-L12",
+          "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+          "pronunciation": {
+            "reading": "ㄍㄨㄚ ㄕㄨˊ ㄉㄧˋ ㄌㄨㄛˋ",
+            "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+            "reviewStatus": "ai-source-image-checked",
+            "sourceDocumentId": "115-g6-upper-final-L12",
+            "official": null
+          },
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "questionIds": [
+            "question-000229"
+          ],
+          "similar": [],
+          "opposite": [],
+          "canonicalId": "idiom-000286"
+        }
+      ],
+      "publicationApproval": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      }
     }
   ],
   "unassignedMaterials": [
@@ -5008,6 +8300,87 @@
         "confirmedBy": "媽媽",
         "confirmedAt": "2026-11-02",
         "source": "本次115 G3 24題情境題完整補件，依編號逐字匯入，不自行優化"
+      }
+    },
+    {
+      "id": "115-g6-upper-final-L7",
+      "title": "115 G6上期末 L7 整合成語教材",
+      "academicYear": 115,
+      "grade": 6,
+      "lessonCode": "L7",
+      "source": "媽媽提供的整合教材原圖",
+      "review": {
+        "status": "ai-source-image-checked",
+        "manualReview": "not-performed"
+      }
+    },
+    {
+      "id": "115-g6-upper-final-L8",
+      "title": "115 G6上期末 L8 整合成語教材",
+      "academicYear": 115,
+      "grade": 6,
+      "lessonCode": "L8",
+      "source": "媽媽提供的整合教材原圖",
+      "review": {
+        "status": "ai-source-image-checked",
+        "manualReview": "not-performed"
+      }
+    },
+    {
+      "id": "115-g6-upper-final-L9",
+      "title": "115 G6上期末 L9 整合成語教材",
+      "academicYear": 115,
+      "grade": 6,
+      "lessonCode": "L9",
+      "source": "媽媽提供的整合教材原圖",
+      "review": {
+        "status": "ai-source-image-checked",
+        "manualReview": "not-performed"
+      }
+    },
+    {
+      "id": "115-g6-upper-final-L10",
+      "title": "115 G6上期末 L10 整合成語教材",
+      "academicYear": 115,
+      "grade": 6,
+      "lessonCode": "L10",
+      "source": "媽媽提供的整合教材原圖",
+      "review": {
+        "status": "ai-source-image-checked",
+        "manualReview": "not-performed"
+      }
+    },
+    {
+      "id": "115-g6-upper-final-L11",
+      "title": "115 G6上期末 L11 整合成語教材",
+      "academicYear": 115,
+      "grade": 6,
+      "lessonCode": "L11",
+      "source": "媽媽提供的整合教材原圖",
+      "review": {
+        "status": "ai-source-image-checked",
+        "manualReview": "not-performed"
+      }
+    },
+    {
+      "id": "115-g6-upper-final-L12",
+      "title": "115 G6上期末 L12 整合成語教材",
+      "academicYear": 115,
+      "grade": 6,
+      "lessonCode": "L12",
+      "source": "媽媽提供的整合教材原圖",
+      "review": {
+        "status": "ai-source-image-checked",
+        "manualReview": "not-performed"
+      }
+    },
+    {
+      "id": "115-g6-upper-final-context-v1.2",
+      "title": "G6 115上期末情境句補件v1.2",
+      "source": "姐姐自編情境句，非教材原句",
+      "review": {
+        "status": "ai-semantic-reviewed",
+        "manualReview": "not-performed"
       }
     }
   ]

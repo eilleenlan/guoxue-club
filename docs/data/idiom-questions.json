@@ -3418,6 +3418,2174 @@
         "confirmedAt": "2026-11-02",
         "source": "本次115 G3 24題情境題完整補件，依編號逐字匯入，不自行優化"
       }
+    },
+    {
+      "questionId": "question-000171",
+      "idiomId": "idiom-000198",
+      "text": "他雖然能快速轉筆，卻謙稱這只是＿＿＿＿，沒什麼值得誇耀的。",
+      "answerId": "idiom-000198",
+      "answer": "雕蟲小技",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L7-supplement-01",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L7"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [
+          "idiom-000008"
+        ],
+        "excludedOptionTerms": [
+          "班門弄斧"
+        ]
+      }
+    },
+    {
+      "questionId": "question-000172",
+      "idiomId": "idiom-000199",
+      "text": "兩人從幼稚園就住在同一條巷子，一起長大，是一對＿＿＿＿的好朋友。",
+      "answerId": "idiom-000199",
+      "answer": "青梅竹馬",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L7-supplement-02",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L7"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [],
+        "excludedOptionTerms": []
+      }
+    },
+    {
+      "questionId": "question-000173",
+      "idiomId": "idiom-000200",
+      "text": "他在外地努力多年，事業有成，終於＿＿＿＿，回到故鄉看望鄉親。",
+      "answerId": "idiom-000200",
+      "answer": "衣錦還鄉",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L7-supplement-03",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L7"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [],
+        "excludedOptionTerms": []
+      }
+    },
+    {
+      "questionId": "question-000174",
+      "idiomId": "idiom-000201",
+      "text": "這座城堡四周設有多重防禦工事，猶如＿＿＿＿，敵軍難以攻破。",
+      "answerId": "idiom-000201",
+      "answer": "銅牆鐵壁",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L7-supplement-04",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L7"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [],
+        "excludedOptionTerms": []
+      }
+    },
+    {
+      "questionId": "question-000175",
+      "idiomId": "idiom-000202",
+      "text": "這位學者熟悉古代典籍，也深入研究現代科技，學識之廣可說是＿＿＿＿。",
+      "answerId": "idiom-000202",
+      "answer": "茹古涵今",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L7-supplement-05",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L7"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [
+          "idiom-000103"
+        ],
+        "excludedOptionTerms": [
+          "引經據典"
+        ]
+      }
+    },
+    {
+      "questionId": "question-000176",
+      "idiomId": "idiom-000203",
+      "text": "孩子遲遲未歸，奶奶便＿＿＿＿，盼著孩子平安出現在巷口。",
+      "answerId": "idiom-000203",
+      "answer": "倚門佇望",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L7-supplement-06",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L7"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [
+          "idiom-000031"
+        ],
+        "excludedOptionTerms": [
+          "迫不及待"
+        ]
+      }
+    },
+    {
+      "questionId": "question-000177",
+      "idiomId": "idiom-000204",
+      "text": "光是想到半夜獨自經過那條漆黑的山路，他就＿＿＿＿。",
+      "answerId": "idiom-000204",
+      "answer": "不寒而慄",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L7-station-01",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L7"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [
+          "idiom-000205"
+        ],
+        "excludedOptionTerms": [
+          "毛骨悚然"
+        ]
+      }
+    },
+    {
+      "questionId": "question-000178",
+      "idiomId": "idiom-000207",
+      "text": "為了眼前的利益把池塘的水抽乾、捕光所有的魚，這種＿＿＿＿的做法將使未來無魚可捕。",
+      "answerId": "idiom-000207",
+      "answer": "竭澤而漁",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L7-station-02",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L7"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [
+          "idiom-000208",
+          "idiom-000270"
+        ],
+        "excludedOptionTerms": [
+          "殺雞取卵",
+          "巧取豪奪"
+        ]
+      }
+    },
+    {
+      "questionId": "question-000179",
+      "idiomId": "idiom-000209",
+      "text": "明明是他自己弄壞了公物，卻顛倒黑白硬說是同學做的，簡直是＿＿＿＿。",
+      "answerId": "idiom-000209",
+      "answer": "指鹿為馬",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L7-station-03",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L7"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [
+          "idiom-000007",
+          "idiom-000061"
+        ],
+        "excludedOptionTerms": [
+          "含血噴人",
+          "憑空捏造"
+        ]
+      }
+    },
+    {
+      "questionId": "question-000180",
+      "idiomId": "idiom-000211",
+      "text": "這場表演本來就很精彩，最後加入的燈光效果更是＿＿＿＿。",
+      "answerId": "idiom-000211",
+      "answer": "錦上添花",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L7-station-04",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L7"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [
+          "idiom-000212",
+          "idiom-000266"
+        ],
+        "excludedOptionTerms": [
+          "如虎添翼",
+          "無可比擬"
+        ]
+      }
+    },
+    {
+      "questionId": "question-000181",
+      "idiomId": "idiom-000214",
+      "text": "爬山時水壺空了，他只好想像山下冰涼的檸檬水，暫時＿＿＿＿。",
+      "answerId": "idiom-000214",
+      "answer": "望梅止渴",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L7-station-05",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L7"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [
+          "idiom-000215"
+        ],
+        "excludedOptionTerms": [
+          "畫餅充飢"
+        ]
+      }
+    },
+    {
+      "questionId": "question-000182",
+      "idiomId": "idiom-000216",
+      "text": "他不小心撞到桌角，痛得＿＿＿＿，張開嘴露出牙齒，臉部也扭曲了。",
+      "answerId": "idiom-000216",
+      "answer": "齜牙咧嘴",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L8-supplement-01",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L8"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [],
+        "excludedOptionTerms": []
+      },
+      "sentenceRevision": {
+        "kind": "context-clarification",
+        "originalText": "他不小心撞到桌角，痛得＿＿，連話都說不出來。",
+        "reason": "加上可辨識的語境線索，降低同課多解；僅修改自編題句，不動教材"
+      }
+    },
+    {
+      "questionId": "question-000183",
+      "idiomId": "idiom-000217",
+      "text": "他天天羨慕別人的英文很好，卻從不練習，這樣＿＿＿＿是沒有用的。",
+      "answerId": "idiom-000217",
+      "answer": "臨淵羨魚",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L8-supplement-02",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L8"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [],
+        "excludedOptionTerms": []
+      }
+    },
+    {
+      "questionId": "question-000184",
+      "idiomId": "idiom-000218",
+      "text": "那名騙子送來厚禮，又說了許多好聽的話，想藉＿＿＿＿來取得老人的信任。",
+      "answerId": "idiom-000218",
+      "answer": "幣重言甘",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L8-supplement-03",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L8"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [],
+        "excludedOptionTerms": []
+      }
+    },
+    {
+      "questionId": "question-000185",
+      "idiomId": "idiom-000219",
+      "text": "在悶熱的房間讀書太久，他感到＿＿＿＿，頭部昏暈發脹，連簡單的算式也想不清楚。",
+      "answerId": "idiom-000219",
+      "answer": "頭昏腦脹",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L8-supplement-04",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L8"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [],
+        "excludedOptionTerms": []
+      },
+      "sentenceRevision": {
+        "kind": "context-clarification",
+        "originalText": "在悶熱的房間讀書太久，他感到＿＿，連簡單的算式也想不清楚。",
+        "reason": "加上可辨識的語境線索，降低同課多解；僅修改自編題句，不動教材"
+      }
+    },
+    {
+      "questionId": "question-000186",
+      "idiomId": "idiom-000220",
+      "text": "搬了一整天的家具，大家累得＿＿＿＿，四肢都沒力氣，再也搬不動東西。",
+      "answerId": "idiom-000220",
+      "answer": "筋疲力盡",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L8-supplement-05",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L8"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [],
+        "excludedOptionTerms": []
+      },
+      "sentenceRevision": {
+        "kind": "context-clarification",
+        "originalText": "搬了一整天的家具，大家累得＿＿，一坐下就不想再動。",
+        "reason": "加上可辨識的語境線索，降低同課多解；僅修改自編題句，不動教材"
+      }
+    },
+    {
+      "questionId": "question-000187",
+      "idiomId": "idiom-000221",
+      "text": "他沒問過朋友的意願，就認定大家都會參加旅行，這只是他的＿＿＿＿。",
+      "answerId": "idiom-000221",
+      "answer": "一廂情願",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L8-supplement-06",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L8"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [],
+        "excludedOptionTerms": []
+      }
+    },
+    {
+      "questionId": "question-000188",
+      "idiomId": "idiom-000222",
+      "text": "這家號稱全校圖書最多的圖書館，果然藏書豐富，是＿＿＿＿的閱讀寶庫。",
+      "answerId": "idiom-000222",
+      "answer": "名副其實",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L8-station-01",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L8"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [
+          "idiom-000223",
+          "idiom-000266"
+        ],
+        "excludedOptionTerms": [
+          "名不虛傳",
+          "無可比擬"
+        ]
+      }
+    },
+    {
+      "questionId": "question-000189",
+      "idiomId": "idiom-000225",
+      "text": "外婆平日樂於助人，這次生病，大家都祝願她＿＿＿＿，早日康復。",
+      "answerId": "idiom-000225",
+      "answer": "吉人天相",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L8-station-02",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L8"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [],
+        "excludedOptionTerms": []
+      }
+    },
+    {
+      "questionId": "question-000190",
+      "idiomId": "idiom-000228",
+      "text": "我們拿著老師畫的校園地圖，依照上面標出的路線＿＿＿＿，很快就找到了寶藏。",
+      "answerId": "idiom-000228",
+      "answer": "按圖索驥",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L8-station-03",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L8"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [],
+        "excludedOptionTerms": []
+      }
+    },
+    {
+      "questionId": "question-000191",
+      "idiomId": "idiom-000231",
+      "text": "這套管理辦法已經造成許多問題，校方決定＿＿＿＿，採用全新的制度。",
+      "answerId": "idiom-000231",
+      "answer": "改弦易轍",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L8-station-04",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L8"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [
+          "idiom-000232"
+        ],
+        "excludedOptionTerms": [
+          "改弦更張"
+        ]
+      }
+    },
+    {
+      "questionId": "question-000192",
+      "idiomId": "idiom-000136",
+      "text": "他平時＿＿＿＿，排隊、借書都依照規定辦理，從不逾越規矩。",
+      "answerId": "idiom-000136",
+      "answer": "循規蹈矩",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L8-station-05",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L8"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [
+          "idiom-000233",
+          "idiom-000028",
+          "idiom-000002"
+        ],
+        "excludedOptionTerms": [
+          "安分守己",
+          "率由舊章",
+          "小心翼翼"
+        ]
+      }
+    },
+    {
+      "questionId": "question-000193",
+      "idiomId": "idiom-000234",
+      "text": "這個號稱「超大遊樂場」的地方，其實只有一座小溜滑梯，實在＿＿＿＿。",
+      "answerId": "idiom-000234",
+      "answer": "名不副實",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L8-workbook-02",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L8"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [
+          "idiom-000224"
+        ],
+        "excludedOptionTerms": [
+          "有名無實"
+        ]
+      }
+    },
+    {
+      "questionId": "question-000194",
+      "idiomId": "idiom-000235",
+      "text": "雖然兩人住在同一棟大樓，卻因作息完全不同，幾年都見不到面，彷彿＿＿＿＿。",
+      "answerId": "idiom-000235",
+      "answer": "咫尺天涯",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L9-workbook-01",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L9"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [],
+        "excludedOptionTerms": []
+      }
+    },
+    {
+      "questionId": "question-000195",
+      "idiomId": "idiom-000236",
+      "text": "故事裡那位妻子氣得大聲訓斥丈夫，作者用＿＿＿＿形容她發怒的場面。",
+      "answerId": "idiom-000236",
+      "answer": "河東獅吼",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L9-workbook-02",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L9"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [],
+        "excludedOptionTerms": []
+      }
+    },
+    {
+      "questionId": "question-000196",
+      "idiomId": "idiom-000237",
+      "text": "那個到處挑撥、妄想引起混亂的人，最終什麼事也沒辦成，只是個＿＿＿＿。",
+      "answerId": "idiom-000237",
+      "answer": "跳梁小丑",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L9-workbook-03",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L9"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [],
+        "excludedOptionTerms": []
+      }
+    },
+    {
+      "questionId": "question-000197",
+      "idiomId": "idiom-000238",
+      "text": "看完對手精湛的演奏，他自認技不如人，心服口服地＿＿＿＿。",
+      "answerId": "idiom-000238",
+      "answer": "甘拜下風",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L9-workbook-04",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L9"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [],
+        "excludedOptionTerms": []
+      }
+    },
+    {
+      "questionId": "question-000198",
+      "idiomId": "idiom-000239",
+      "text": "如果只了解自己住的地方，就以為世界全都是這樣，未免＿＿＿＿。",
+      "answerId": "idiom-000239",
+      "answer": "坐井觀天",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L9-workbook-05",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L9"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [
+          "idiom-000021"
+        ],
+        "excludedOptionTerms": [
+          "不辨菽麥"
+        ]
+      }
+    },
+    {
+      "questionId": "question-000199",
+      "idiomId": "idiom-000103",
+      "text": "寫這篇文章時，她＿＿＿＿，引用古籍中的例子來支持自己的觀點。",
+      "answerId": "idiom-000103",
+      "answer": "引經據典",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L9-workbook-06",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L9"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [
+          "idiom-000202",
+          "idiom-000020"
+        ],
+        "excludedOptionTerms": [
+          "茹古涵今",
+          "拾人牙慧"
+        ]
+      }
+    },
+    {
+      "questionId": "question-000200",
+      "idiomId": "idiom-000240",
+      "text": "兩位好友仍信守約定、準時相聚，讓人想起以范式與張劭為典故的＿＿＿＿。",
+      "answerId": "idiom-000240",
+      "answer": "范張雞黍",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L10-supplement-01",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L10"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [],
+        "excludedOptionTerms": []
+      },
+      "sentenceRevision": {
+        "kind": "context-clarification",
+        "originalText": "即使相隔多年，兩位好友仍遵守當初的約定，準時相聚，讓人想起＿＿的深厚情誼。",
+        "reason": "加上可辨識的語境線索，降低同課多解；僅修改自編題句，不動教材"
+      }
+    },
+    {
+      "questionId": "question-000201",
+      "idiomId": "idiom-000241",
+      "text": "兩位選手的表現都非常出色，實力＿＿＿＿，一時難以分出勝負。",
+      "answerId": "idiom-000241",
+      "answer": "不分軒輊",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L10-supplement-02",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L10"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [],
+        "excludedOptionTerms": []
+      }
+    },
+    {
+      "questionId": "question-000202",
+      "idiomId": "idiom-000242",
+      "text": "多年後重返故鄉，昔日的農田竟成了繁華的街區，令人感嘆＿＿＿＿。",
+      "answerId": "idiom-000242",
+      "answer": "滄海桑田",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L10-supplement-03",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L10"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [],
+        "excludedOptionTerms": []
+      }
+    },
+    {
+      "questionId": "question-000203",
+      "idiomId": "idiom-000243",
+      "text": "深秋的花園裡，菊花凋殘、荷葉枯萎，一片＿＿＿＿的蕭索景象。",
+      "answerId": "idiom-000243",
+      "answer": "菊老荷枯",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L10-supplement-04",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L10"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [],
+        "excludedOptionTerms": []
+      }
+    },
+    {
+      "questionId": "question-000204",
+      "idiomId": "idiom-000244",
+      "text": "即使成名之後，他仍保持純真質樸的本性，不慕虛華，可說是＿＿＿＿。",
+      "answerId": "idiom-000244",
+      "answer": "抱素懷樸",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L10-supplement-05",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L10"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [],
+        "excludedOptionTerms": []
+      },
+      "sentenceRevision": {
+        "kind": "context-clarification",
+        "originalText": "即使成名之後，他仍維持簡單的生活方式，不追求華麗排場，可說是＿＿。",
+        "reason": "加上可辨識的語境線索，降低同課多解；僅修改自編題句，不動教材"
+      }
+    },
+    {
+      "questionId": "question-000205",
+      "idiomId": "idiom-000245",
+      "text": "他明知自己說了謊，卻絲毫不覺得羞愧，還得意地向朋友炫耀，實在＿＿＿＿。",
+      "answerId": "idiom-000245",
+      "answer": "恬不知恥",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L10-supplement-06",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L10"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [],
+        "excludedOptionTerms": []
+      }
+    },
+    {
+      "questionId": "question-000206",
+      "idiomId": "idiom-000246",
+      "text": "努力培養專業能力，便是在為自己的未來鋪出一條＿＿＿＿。",
+      "answerId": "idiom-000246",
+      "answer": "康莊大道",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L10-station-01",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L10"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [
+          "idiom-000247"
+        ],
+        "excludedOptionTerms": [
+          "陽關大道"
+        ]
+      }
+    },
+    {
+      "questionId": "question-000207",
+      "idiomId": "idiom-000249",
+      "text": "老師鼓勵全班自由表達看法，讓同學在討論時＿＿＿＿，不必擔心受到責備。",
+      "answerId": "idiom-000249",
+      "answer": "暢所欲言",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L10-station-02",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L10"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [
+          "idiom-000250",
+          "idiom-000066",
+          "idiom-000118"
+        ],
+        "excludedOptionTerms": [
+          "言無不盡",
+          "侃侃而談",
+          "街談巷議"
+        ]
+      }
+    },
+    {
+      "questionId": "question-000208",
+      "idiomId": "idiom-000252",
+      "text": "那項突如其來的新規定引起激烈爭論，在校內掀起＿＿＿＿。",
+      "answerId": "idiom-000252",
+      "answer": "軒然大波",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L10-station-03",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L10"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [],
+        "excludedOptionTerms": []
+      }
+    },
+    {
+      "questionId": "question-000209",
+      "idiomId": "idiom-000254",
+      "text": "他表面上在批評遲到的陌生人，其實是在暗罵旁邊的朋友，這就是＿＿＿＿。",
+      "answerId": "idiom-000254",
+      "answer": "指桑罵槐",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L10-station-04",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L10"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [
+          "idiom-000065"
+        ],
+        "excludedOptionTerms": [
+          "冷嘲熱諷"
+        ]
+      }
+    },
+    {
+      "questionId": "question-000210",
+      "idiomId": "idiom-000257",
+      "text": "祖父一生＿＿＿＿，努力工作又節省開支，從不浪費資源。",
+      "answerId": "idiom-000257",
+      "answer": "克勤克儉",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L10-station-05",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L10"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [
+          "idiom-000258"
+        ],
+        "excludedOptionTerms": [
+          "惟儉惟勤"
+        ]
+      }
+    },
+    {
+      "questionId": "question-000211",
+      "idiomId": "idiom-000260",
+      "text": "上一屆因為準備不足而失敗，＿＿＿＿，我們這次一定要更加謹慎。",
+      "answerId": "idiom-000260",
+      "answer": "殷鑑不遠",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L10-workbook-05",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L10"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [],
+        "excludedOptionTerms": []
+      }
+    },
+    {
+      "questionId": "question-000212",
+      "idiomId": "idiom-000261",
+      "text": "居民希望民意代表能＿＿＿＿，把交通安全問題和大家的需求反映給政府。",
+      "answerId": "idiom-000261",
+      "answer": "為民喉舌",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L11-workbook-01",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L11"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [],
+        "excludedOptionTerms": []
+      }
+    },
+    {
+      "questionId": "question-000213",
+      "idiomId": "idiom-000118",
+      "text": "新公園即將開放的消息，成了附近居民＿＿＿＿的話題。",
+      "answerId": "idiom-000118",
+      "answer": "街談巷議",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L11-workbook-02",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L11"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [
+          "idiom-000249",
+          "idiom-000269"
+        ],
+        "excludedOptionTerms": [
+          "暢所欲言",
+          "竊竊私語"
+        ]
+      }
+    },
+    {
+      "questionId": "question-000214",
+      "idiomId": "idiom-000262",
+      "text": "兩個早已結怨的對手，竟然在一條窄巷中碰面，真是＿＿＿＿。",
+      "answerId": "idiom-000262",
+      "answer": "狹路相逢",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L11-workbook-03",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L11"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [],
+        "excludedOptionTerms": []
+      }
+    },
+    {
+      "questionId": "question-000215",
+      "idiomId": "idiom-000263",
+      "text": "故事裡的將領故意放敵方一馬，讓對方放鬆戒心，以便稍後制服他，這是＿＿＿＿之計。",
+      "answerId": "idiom-000263",
+      "answer": "欲擒故縱",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L11-workbook-04",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L11"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [],
+        "excludedOptionTerms": []
+      }
+    },
+    {
+      "questionId": "question-000216",
+      "idiomId": "idiom-000264",
+      "text": "她很想報名比賽，卻又擔心失敗，遲遲＿＿＿＿。",
+      "answerId": "idiom-000264",
+      "answer": "裹足不前",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L11-workbook-05",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L11"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [],
+        "excludedOptionTerms": []
+      }
+    },
+    {
+      "questionId": "question-000217",
+      "idiomId": "idiom-000265",
+      "text": "他從小受到家人過度寵愛，凡事都有人代勞，可說是＿＿＿＿。",
+      "answerId": "idiom-000265",
+      "answer": "嬌生慣養",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L11-workbook-06",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L11"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [],
+        "excludedOptionTerms": []
+      }
+    },
+    {
+      "questionId": "question-000218",
+      "idiomId": "idiom-000266",
+      "text": "這幅畫的精細程度與獨特風格，是其他作品＿＿＿＿的。",
+      "answerId": "idiom-000266",
+      "answer": "無可比擬",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L12-supplement-01",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L12"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [
+          "idiom-000211",
+          "idiom-000222"
+        ],
+        "excludedOptionTerms": [
+          "錦上添花",
+          "名副其實"
+        ]
+      }
+    },
+    {
+      "questionId": "question-000219",
+      "idiomId": "idiom-000267",
+      "text": "他非常感謝恩人救助自己，立誓即使身故也要＿＿＿＿，報答這份恩情。",
+      "answerId": "idiom-000267",
+      "answer": "結草銜環",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L12-supplement-02",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L12"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [],
+        "excludedOptionTerms": []
+      }
+    },
+    {
+      "questionId": "question-000220",
+      "idiomId": "idiom-000071",
+      "text": "那一排古宅經過多年的拆除與改建，如今已＿＿＿＿，只有這一棟保存下來。",
+      "answerId": "idiom-000071",
+      "answer": "碩果僅存",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L12-supplement-03",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L12"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [],
+        "excludedOptionTerms": []
+      },
+      "sentenceRevision": {
+        "kind": "context-clarification",
+        "originalText": "經過多年的拆除與改建，這座老街的古宅已所剩無幾，它是＿＿的珍貴建築。",
+        "reason": "加上可辨識的語境線索，降低同課多解；僅修改自編題句，不動教材"
+      }
+    },
+    {
+      "questionId": "question-000221",
+      "idiomId": "idiom-000268",
+      "text": "你只說自己已經付過款，卻拿不出收據或其他證明，這樣＿＿＿＿。",
+      "answerId": "idiom-000268",
+      "answer": "口說無憑",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L12-supplement-04",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L12"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [],
+        "excludedOptionTerms": []
+      }
+    },
+    {
+      "questionId": "question-000222",
+      "idiomId": "idiom-000269",
+      "text": "圖書館裡不能大聲說話，兩位同學只能在角落＿＿＿＿。",
+      "answerId": "idiom-000269",
+      "answer": "竊竊私語",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L12-supplement-05",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L12"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [
+          "idiom-000118"
+        ],
+        "excludedOptionTerms": [
+          "街談巷議"
+        ]
+      }
+    },
+    {
+      "questionId": "question-000223",
+      "idiomId": "idiom-000270",
+      "text": "他利用騙術和威脅侵占別人的土地，這種＿＿＿＿的行為令人不齒。",
+      "answerId": "idiom-000270",
+      "answer": "巧取豪奪",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L12-supplement-06",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L12"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [
+          "idiom-000039",
+          "idiom-000207"
+        ],
+        "excludedOptionTerms": [
+          "橫行霸道",
+          "竭澤而漁"
+        ]
+      }
+    },
+    {
+      "questionId": "question-000224",
+      "idiomId": "idiom-000271",
+      "text": "這項作品已經完成了九成九，卻因最後一道工序沒有做好而失敗，真是＿＿＿＿。",
+      "answerId": "idiom-000271",
+      "answer": "功虧一簣",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L12-station-01",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L12"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [
+          "idiom-000272"
+        ],
+        "excludedOptionTerms": [
+          "功敗垂成"
+        ]
+      }
+    },
+    {
+      "questionId": "question-000225",
+      "idiomId": "idiom-000274",
+      "text": "看到心愛的寵物病得十分嚴重，她難過得＿＿＿＿。",
+      "answerId": "idiom-000274",
+      "answer": "心如刀割",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L12-station-02",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L12"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [
+          "idiom-000275"
+        ],
+        "excludedOptionTerms": [
+          "肝腸寸斷"
+        ]
+      }
+    },
+    {
+      "questionId": "question-000226",
+      "idiomId": "idiom-000277",
+      "text": "這位檢查員眼光敏銳，連零件上極細微的裂痕也沒有漏掉，真是＿＿＿＿。",
+      "answerId": "idiom-000277",
+      "answer": "明察秋毫",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L12-station-03",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L12"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [
+          "idiom-000278"
+        ],
+        "excludedOptionTerms": [
+          "洞若觀火"
+        ]
+      }
+    },
+    {
+      "questionId": "question-000227",
+      "idiomId": "idiom-000280",
+      "text": "那篇文章明明沒有這個意思，他卻硬把不相關的事件湊在一起解釋，根本是＿＿＿＿。",
+      "answerId": "idiom-000280",
+      "answer": "穿鑿附會",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L12-station-04",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L12"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [
+          "idiom-000061"
+        ],
+        "excludedOptionTerms": [
+          "憑空捏造"
+        ]
+      }
+    },
+    {
+      "questionId": "question-000228",
+      "idiomId": "idiom-000283",
+      "text": "她辛苦準備所有資料，成果卻被別人拿去領獎，自己毫無所得，等於＿＿＿＿。",
+      "answerId": "idiom-000283",
+      "answer": "為人作嫁",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L12-station-05",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L12"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [
+          "idiom-000284"
+        ],
+        "excludedOptionTerms": [
+          "徒勞無功"
+        ]
+      }
+    },
+    {
+      "questionId": "question-000229",
+      "idiomId": "idiom-000286",
+      "text": "準備工作逐步完成，條件都成熟了，計畫的成功也就如同＿＿＿＿般自然。",
+      "answerId": "idiom-000286",
+      "answer": "瓜熟蒂落",
+      "source": "姐姐自編情境句（非教材原句）",
+      "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+      "sourceHandoffKey": "G6-115-1-L12-workbook-06",
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 6,
+          "semester": "上學期",
+          "lessonCode": "L12"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionIds": [],
+        "excludedOptionTerms": []
+      }
     }
   ]
 }

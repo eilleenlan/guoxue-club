@@ -20,7 +20,9 @@ function setupCombined(selected,grade){
  const sync=()=>{const keys=checked(),chosen=selected.filter(l=>keys.includes(l.academicYear+':'+l.grade+':'+l.code));$('combined-count').textContent='已選 '+keys.length+' 課';$('combined-summary').textContent=chosen.length?chosen.map(l=>l.academicYear+' '+l.code).join('、'):'尚未選課，請先選擇課次。';$('combined-start').disabled=keys.length===0;for(const [mode,id] of Object.entries(modeButtons))$(id).setAttribute('aria-pressed',String(selectionMode===mode));};
  choices.onchange=()=>{selectionMode='custom';sync();};
  toggle.onclick=()=>{panel.hidden=!panel.hidden;toggle.setAttribute('aria-expanded',String(!panel.hidden));selectionMode='custom';sync();};
- const scope=scopes.find(s=>s.confirmed===true&&s.grade===grade&&s.lessonCodes.every(code=>selected.some(l=>l.academicYear===s.academicYear&&l.code===code)));
+ const availableScopes=scopes.filter(s=>s.confirmed===true&&s.grade===grade&&s.lessonCodes.every(code=>selected.some(l=>l.academicYear===s.academicYear&&l.code===code)));
+ const scope=availableScopes.find(s=>s.currentDefault===true)??(previewMode?availableScopes.find(s=>s.previewDefault===true):null)??availableScopes[0];
+ $('combined-scope').textContent=scope?.label??'本次考試';
  $('combined-scope').hidden=!scope;
  $('combined-scope').onclick=()=>{if(!scope)return;const keys=new Set(scope.lessonCodes.map(code=>scope.academicYear+':'+grade+':'+code));choices.querySelectorAll('input').forEach(n=>n.checked=keys.has(n.value));selectionMode='exam';sync();};
  for(const [id,value] of [['combined-all',true],['combined-clear',false]])$(id).onclick=()=>{choices.querySelectorAll('input').forEach(n=>n.checked=value);selectionMode=value?'all':'custom';sync();};

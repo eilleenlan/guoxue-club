@@ -1,0 +1,484 @@
+{
+  "schemaVersion": 1,
+  "kind": "idiom-gap-fill",
+  "status": "approved",
+  "materialStatus": "published",
+  "lesson": {
+    "academicYear": 115,
+    "grade": 6,
+    "code": "L11",
+    "questionCount": 4,
+    "optionCount": 6,
+    "textbook": {
+      "seriesId": "g6-chinese-idioms",
+      "label": "媽媽提供的115六上期末整合成語教材",
+      "volume": "甲本"
+    },
+    "sourceSectionAbsences": [],
+    "practiceAvailability": "published",
+    "questionCountBasis": "沿用既有每課選項數減二規格",
+    "title": "來一碗溫暖的羹湯"
+  },
+  "entries": [
+    {
+      "id": "g6-l11-workbook-01",
+      "term": "為民喉舌",
+      "definition": "充當人民的喉嚨、舌頭。\n比喻代替人民說話，表達意見。多用於致贈民意代表的題辭。",
+      "academicYear": 115,
+      "grade": 6,
+      "lesson": "L11",
+      "textbookSource": "成語小站",
+      "sourceSection": "成語小站",
+      "textbookVolume": "甲本",
+      "workbookReference": "甲本1",
+      "sourceRowNumber": 1,
+      "sourceTermColor": "黑",
+      "sourceRecordId": "G6-115-1-L11-workbook-01",
+      "sourceDocumentId": "115-g6-upper-final-L11",
+      "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+      "pronunciation": {
+        "reading": "ㄨㄟˋ ㄇㄧㄣˊ ㄏㄡˊ ㄕㄜˊ",
+        "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+        "reviewStatus": "textbook-priority-applied",
+        "sourceDocumentId": "115-g6-upper-final-L11",
+        "official": {
+          "term": "為民喉舌",
+          "reading": "ㄨㄟˊ ㄇㄧㄣˊ ㄏㄡˊ ㄕㄜˊ",
+          "variant": null,
+          "dictionary": "教育部國語辭典簡編本",
+          "entryId": 43337,
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=43337"
+        },
+        "issue": "依教材優先採ㄨㄟˋ；教育部ㄨㄟˊ並存，非老師另行確認",
+        "policyDecision": {
+          "term": "為民喉舌",
+          "preferred_for_exam": "ㄨㄟˋ ㄇㄧㄣˊ ㄏㄡˊ ㄕㄜˊ",
+          "basis": "工地回報原教材為ㄨㄟˋ；依既定教材優先原則，採本課原圖讀音",
+          "alternate": "教育部國語辭典簡編本為ㄨㄟˊ",
+          "source_url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=43337",
+          "note": "依工地回報保留異讀，不宣稱教育部採ㄨㄟˋ；必要時再確認老師，本次不因異讀阻擋其他詞語。"
+        }
+      },
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "similar": [],
+      "opposite": [],
+      "canonicalId": "idiom-000261",
+      "examples": [
+        {
+          "id": "g6-l11-workbook-01-context-v12",
+          "text": "居民希望民意代表能＿＿＿＿，把交通安全問題和大家的需求反映給政府。",
+          "answerId": "g6-l11-workbook-01",
+          "answer": "為民喉舌",
+          "source": "姐姐自編情境句（非教材原句）",
+          "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+          "sourceHandoffKey": "G6-115-1-L11-workbook-01",
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 6,
+              "semester": "上學期",
+              "lessonCode": "L11"
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionIds": [],
+            "excludedOptionTerms": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "g6-l11-workbook-02",
+      "term": "街談巷議",
+      "definition": "大街小巷中的談說議論。",
+      "academicYear": 115,
+      "grade": 6,
+      "lesson": "L11",
+      "textbookSource": "成語小站",
+      "sourceSection": "成語小站",
+      "textbookVolume": "甲本",
+      "workbookReference": "甲本2",
+      "sourceRowNumber": 2,
+      "sourceTermColor": "黑",
+      "sourceRecordId": "G6-115-1-L11-workbook-02",
+      "sourceDocumentId": "115-g6-upper-final-L11",
+      "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+      "pronunciation": {
+        "reading": "ㄐㄧㄝ ㄊㄢˊ ㄒㄧㄤˋ ㄧˋ",
+        "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+        "reviewStatus": "ai-source-image-checked",
+        "sourceDocumentId": "115-g6-upper-final-L11",
+        "official": null
+      },
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "similar": [],
+      "opposite": [],
+      "canonicalId": "idiom-000118",
+      "examples": [
+        {
+          "id": "g6-l11-workbook-02-context-v12",
+          "text": "新公園即將開放的消息，成了附近居民＿＿＿＿的話題。",
+          "answerId": "g6-l11-workbook-02",
+          "answer": "街談巷議",
+          "source": "姐姐自編情境句（非教材原句）",
+          "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+          "sourceHandoffKey": "G6-115-1-L11-workbook-02",
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 6,
+              "semester": "上學期",
+              "lessonCode": "L11"
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionIds": [
+              "idiom-000249",
+              "idiom-000269"
+            ],
+            "excludedOptionTerms": [
+              "暢所欲言",
+              "竊竊私語"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "g6-l11-workbook-03",
+      "term": "狹路相逢",
+      "definition": "比喻仇人相遇。",
+      "academicYear": 115,
+      "grade": 6,
+      "lesson": "L11",
+      "textbookSource": "成語小站",
+      "sourceSection": "成語小站",
+      "textbookVolume": "甲本",
+      "workbookReference": "甲本3",
+      "sourceRowNumber": 3,
+      "sourceTermColor": "黑",
+      "sourceRecordId": "G6-115-1-L11-workbook-03",
+      "sourceDocumentId": "115-g6-upper-final-L11",
+      "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+      "pronunciation": {
+        "reading": "ㄒㄧㄚˊ ㄌㄨˋ ㄒㄧㄤ ㄈㄥˊ",
+        "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+        "reviewStatus": "ai-source-image-checked",
+        "sourceDocumentId": "115-g6-upper-final-L11",
+        "official": null
+      },
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "similar": [],
+      "opposite": [],
+      "canonicalId": "idiom-000262",
+      "examples": [
+        {
+          "id": "g6-l11-workbook-03-context-v12",
+          "text": "兩個早已結怨的對手，竟然在一條窄巷中碰面，真是＿＿＿＿。",
+          "answerId": "g6-l11-workbook-03",
+          "answer": "狹路相逢",
+          "source": "姐姐自編情境句（非教材原句）",
+          "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+          "sourceHandoffKey": "G6-115-1-L11-workbook-03",
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 6,
+              "semester": "上學期",
+              "lessonCode": "L11"
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionIds": [],
+            "excludedOptionTerms": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "g6-l11-workbook-04",
+      "term": "欲擒故縱",
+      "definition": "為了要使對方就範，故意先放鬆一步。",
+      "academicYear": 115,
+      "grade": 6,
+      "lesson": "L11",
+      "textbookSource": "成語小站",
+      "sourceSection": "成語小站",
+      "textbookVolume": "甲本",
+      "workbookReference": "甲本4",
+      "sourceRowNumber": 4,
+      "sourceTermColor": "黑",
+      "sourceRecordId": "G6-115-1-L11-workbook-04",
+      "sourceDocumentId": "115-g6-upper-final-L11",
+      "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+      "pronunciation": {
+        "reading": "ㄩˋ ㄑㄧㄣˊ ㄍㄨˋ ㄗㄨㄥˋ",
+        "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+        "reviewStatus": "ai-source-image-checked",
+        "sourceDocumentId": "115-g6-upper-final-L11",
+        "official": null
+      },
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "similar": [],
+      "opposite": [],
+      "canonicalId": "idiom-000263",
+      "examples": [
+        {
+          "id": "g6-l11-workbook-04-context-v12",
+          "text": "故事裡的將領故意放敵方一馬，讓對方放鬆戒心，以便稍後制服他，這是＿＿＿＿之計。",
+          "answerId": "g6-l11-workbook-04",
+          "answer": "欲擒故縱",
+          "source": "姐姐自編情境句（非教材原句）",
+          "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+          "sourceHandoffKey": "G6-115-1-L11-workbook-04",
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 6,
+              "semester": "上學期",
+              "lessonCode": "L11"
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionIds": [],
+            "excludedOptionTerms": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "g6-l11-workbook-05",
+      "term": "裹足不前",
+      "definition": "形容有所顧忌，而停止腳步，不敢向前。",
+      "academicYear": 115,
+      "grade": 6,
+      "lesson": "L11",
+      "textbookSource": "成語小站",
+      "sourceSection": "成語小站",
+      "textbookVolume": "甲本",
+      "workbookReference": "甲本5",
+      "sourceRowNumber": 5,
+      "sourceTermColor": "黑",
+      "sourceRecordId": "G6-115-1-L11-workbook-05",
+      "sourceDocumentId": "115-g6-upper-final-L11",
+      "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+      "pronunciation": {
+        "reading": "ㄍㄨㄛˇ ㄗㄨˊ ㄅㄨˋ ㄑㄧㄢˊ",
+        "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+        "reviewStatus": "ai-source-image-checked",
+        "sourceDocumentId": "115-g6-upper-final-L11",
+        "official": null
+      },
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "similar": [],
+      "opposite": [],
+      "canonicalId": "idiom-000264",
+      "examples": [
+        {
+          "id": "g6-l11-workbook-05-context-v12",
+          "text": "她很想報名比賽，卻又擔心失敗，遲遲＿＿＿＿。",
+          "answerId": "g6-l11-workbook-05",
+          "answer": "裹足不前",
+          "source": "姐姐自編情境句（非教材原句）",
+          "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+          "sourceHandoffKey": "G6-115-1-L11-workbook-05",
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 6,
+              "semester": "上學期",
+              "lessonCode": "L11"
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionIds": [],
+            "excludedOptionTerms": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "g6-l11-workbook-06",
+      "term": "嬌生慣養",
+      "definition": "在備受寵愛縱容中成長。",
+      "academicYear": 115,
+      "grade": 6,
+      "lesson": "L11",
+      "textbookSource": "成語小站",
+      "sourceSection": "成語小站",
+      "textbookVolume": "甲本",
+      "workbookReference": "甲本6",
+      "sourceRowNumber": 6,
+      "sourceTermColor": "黑",
+      "sourceRecordId": "G6-115-1-L11-workbook-06",
+      "sourceDocumentId": "115-g6-upper-final-L11",
+      "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+      "pronunciation": {
+        "reading": "ㄐㄧㄠ ㄕㄥ ㄍㄨㄢˋ ㄧㄤˇ",
+        "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+        "reviewStatus": "ai-source-image-checked",
+        "sourceDocumentId": "115-g6-upper-final-L11",
+        "official": null
+      },
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "similar": [],
+      "opposite": [],
+      "canonicalId": "idiom-000265",
+      "examples": [
+        {
+          "id": "g6-l11-workbook-06-context-v12",
+          "text": "他從小受到家人過度寵愛，凡事都有人代勞，可說是＿＿＿＿。",
+          "answerId": "g6-l11-workbook-06",
+          "answer": "嬌生慣養",
+          "source": "姐姐自編情境句（非教材原句）",
+          "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+          "sourceHandoffKey": "G6-115-1-L11-workbook-06",
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 6,
+              "semester": "上學期",
+              "lessonCode": "L11"
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionIds": [],
+            "excludedOptionTerms": []
+          }
+        }
+      ]
+    }
+  ]
+}

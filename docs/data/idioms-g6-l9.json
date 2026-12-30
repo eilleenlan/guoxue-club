@@ -1,0 +1,472 @@
+{
+  "schemaVersion": 1,
+  "kind": "idiom-gap-fill",
+  "status": "approved",
+  "materialStatus": "published",
+  "lesson": {
+    "academicYear": 115,
+    "grade": 6,
+    "code": "L9",
+    "questionCount": 4,
+    "optionCount": 6,
+    "textbook": {
+      "seriesId": "g6-chinese-idioms",
+      "label": "媽媽提供的115六上期末整合成語教材",
+      "volume": "甲本"
+    },
+    "sourceSectionAbsences": [],
+    "practiceAvailability": "published",
+    "questionCountBasis": "沿用既有每課選項數減二規格",
+    "title": "戲臺上的她與他"
+  },
+  "entries": [
+    {
+      "id": "g6-l9-workbook-01",
+      "term": "咫尺天涯",
+      "definition": "比喻相距雖近，卻有如相隔天涯一般，無緣相見。",
+      "academicYear": 115,
+      "grade": 6,
+      "lesson": "L9",
+      "textbookSource": "成語小站",
+      "sourceSection": "成語小站",
+      "textbookVolume": "甲本",
+      "workbookReference": "甲本1",
+      "sourceRowNumber": 1,
+      "sourceTermColor": "黑",
+      "sourceRecordId": "G6-115-1-L9-workbook-01",
+      "sourceDocumentId": "115-g6-upper-final-L9",
+      "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+      "pronunciation": {
+        "reading": "ㄓˇ ㄔˇ ㄊㄧㄢ ㄧㄚˊ",
+        "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+        "reviewStatus": "ai-source-image-checked",
+        "sourceDocumentId": "115-g6-upper-final-L9",
+        "official": null
+      },
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "similar": [],
+      "opposite": [],
+      "canonicalId": "idiom-000235",
+      "examples": [
+        {
+          "id": "g6-l9-workbook-01-context-v12",
+          "text": "雖然兩人住在同一棟大樓，卻因作息完全不同，幾年都見不到面，彷彿＿＿＿＿。",
+          "answerId": "g6-l9-workbook-01",
+          "answer": "咫尺天涯",
+          "source": "姐姐自編情境句（非教材原句）",
+          "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+          "sourceHandoffKey": "G6-115-1-L9-workbook-01",
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 6,
+              "semester": "上學期",
+              "lessonCode": "L9"
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionIds": [],
+            "excludedOptionTerms": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "g6-l9-workbook-02",
+      "term": "河東獅吼",
+      "definition": "比喻妻子凶悍發威。",
+      "academicYear": 115,
+      "grade": 6,
+      "lesson": "L9",
+      "textbookSource": "成語小站",
+      "sourceSection": "成語小站",
+      "textbookVolume": "甲本",
+      "workbookReference": "甲本2",
+      "sourceRowNumber": 2,
+      "sourceTermColor": "黑",
+      "sourceRecordId": "G6-115-1-L9-workbook-02",
+      "sourceDocumentId": "115-g6-upper-final-L9",
+      "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+      "pronunciation": {
+        "reading": "ㄏㄜˊ ㄉㄨㄥ ㄕ ㄏㄡˇ",
+        "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+        "reviewStatus": "ai-source-image-checked",
+        "sourceDocumentId": "115-g6-upper-final-L9",
+        "official": null
+      },
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "similar": [],
+      "opposite": [],
+      "canonicalId": "idiom-000236",
+      "examples": [
+        {
+          "id": "g6-l9-workbook-02-context-v12",
+          "text": "故事裡那位妻子氣得大聲訓斥丈夫，作者用＿＿＿＿形容她發怒的場面。",
+          "answerId": "g6-l9-workbook-02",
+          "answer": "河東獅吼",
+          "source": "姐姐自編情境句（非教材原句）",
+          "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+          "sourceHandoffKey": "G6-115-1-L9-workbook-02",
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 6,
+              "semester": "上學期",
+              "lessonCode": "L9"
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionIds": [],
+            "excludedOptionTerms": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "g6-l9-workbook-03",
+      "term": "跳梁小丑",
+      "definition": "慣於興風作浪，卻成不了事的人。",
+      "academicYear": 115,
+      "grade": 6,
+      "lesson": "L9",
+      "textbookSource": "成語小站",
+      "sourceSection": "成語小站",
+      "textbookVolume": "甲本",
+      "workbookReference": "甲本3",
+      "sourceRowNumber": 3,
+      "sourceTermColor": "黑",
+      "sourceRecordId": "G6-115-1-L9-workbook-03",
+      "sourceDocumentId": "115-g6-upper-final-L9",
+      "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+      "pronunciation": {
+        "reading": "ㄊㄧㄠˋ ㄌㄧㄤˊ ㄒㄧㄠˇ ㄔㄡˇ",
+        "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+        "reviewStatus": "ai-source-image-checked",
+        "sourceDocumentId": "115-g6-upper-final-L9",
+        "official": null
+      },
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "similar": [],
+      "opposite": [],
+      "canonicalId": "idiom-000237",
+      "examples": [
+        {
+          "id": "g6-l9-workbook-03-context-v12",
+          "text": "那個到處挑撥、妄想引起混亂的人，最終什麼事也沒辦成，只是個＿＿＿＿。",
+          "answerId": "g6-l9-workbook-03",
+          "answer": "跳梁小丑",
+          "source": "姐姐自編情境句（非教材原句）",
+          "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+          "sourceHandoffKey": "G6-115-1-L9-workbook-03",
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 6,
+              "semester": "上學期",
+              "lessonCode": "L9"
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionIds": [],
+            "excludedOptionTerms": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "g6-l9-workbook-04",
+      "term": "甘拜下風",
+      "definition": "表示自認不如，由衷佩服。",
+      "academicYear": 115,
+      "grade": 6,
+      "lesson": "L9",
+      "textbookSource": "成語小站",
+      "sourceSection": "成語小站",
+      "textbookVolume": "甲本",
+      "workbookReference": "甲本4",
+      "sourceRowNumber": 4,
+      "sourceTermColor": "黑",
+      "sourceRecordId": "G6-115-1-L9-workbook-04",
+      "sourceDocumentId": "115-g6-upper-final-L9",
+      "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+      "pronunciation": {
+        "reading": "ㄍㄢ ㄅㄞˋ ㄒㄧㄚˋ ㄈㄥ",
+        "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+        "reviewStatus": "ai-source-image-checked",
+        "sourceDocumentId": "115-g6-upper-final-L9",
+        "official": null
+      },
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "similar": [],
+      "opposite": [],
+      "canonicalId": "idiom-000238",
+      "examples": [
+        {
+          "id": "g6-l9-workbook-04-context-v12",
+          "text": "看完對手精湛的演奏，他自認技不如人，心服口服地＿＿＿＿。",
+          "answerId": "g6-l9-workbook-04",
+          "answer": "甘拜下風",
+          "source": "姐姐自編情境句（非教材原句）",
+          "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+          "sourceHandoffKey": "G6-115-1-L9-workbook-04",
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 6,
+              "semester": "上學期",
+              "lessonCode": "L9"
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionIds": [],
+            "excludedOptionTerms": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "g6-l9-workbook-05",
+      "term": "坐井觀天",
+      "definition": "比喻人眼界狹小，見識不廣。",
+      "academicYear": 115,
+      "grade": 6,
+      "lesson": "L9",
+      "textbookSource": "成語小站",
+      "sourceSection": "成語小站",
+      "textbookVolume": "甲本",
+      "workbookReference": "甲本5",
+      "sourceRowNumber": 5,
+      "sourceTermColor": "黑",
+      "sourceRecordId": "G6-115-1-L9-workbook-05",
+      "sourceDocumentId": "115-g6-upper-final-L9",
+      "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+      "pronunciation": {
+        "reading": "ㄗㄨㄛˋ ㄐㄧㄥˇ ㄍㄨㄢ ㄊㄧㄢ",
+        "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+        "reviewStatus": "ai-source-image-checked",
+        "sourceDocumentId": "115-g6-upper-final-L9",
+        "official": null
+      },
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "similar": [],
+      "opposite": [],
+      "canonicalId": "idiom-000239",
+      "examples": [
+        {
+          "id": "g6-l9-workbook-05-context-v12",
+          "text": "如果只了解自己住的地方，就以為世界全都是這樣，未免＿＿＿＿。",
+          "answerId": "g6-l9-workbook-05",
+          "answer": "坐井觀天",
+          "source": "姐姐自編情境句（非教材原句）",
+          "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+          "sourceHandoffKey": "G6-115-1-L9-workbook-05",
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 6,
+              "semester": "上學期",
+              "lessonCode": "L9"
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionIds": [
+              "idiom-000021"
+            ],
+            "excludedOptionTerms": [
+              "不辨菽麥"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "g6-l9-workbook-06",
+      "term": "引經據典",
+      "definition": "引用經書典籍等作為說話、作文的依據。",
+      "academicYear": 115,
+      "grade": 6,
+      "lesson": "L9",
+      "textbookSource": "成語小站",
+      "sourceSection": "成語小站",
+      "textbookVolume": "甲本",
+      "workbookReference": "甲本6",
+      "sourceRowNumber": 6,
+      "sourceTermColor": "黑",
+      "sourceRecordId": "G6-115-1-L9-workbook-06",
+      "sourceDocumentId": "115-g6-upper-final-L9",
+      "definitionSource": "使用者提供的整合教材原圖；AI文字終核，非媽媽逐字人工驗收",
+      "pronunciation": {
+        "reading": "ㄧㄣˇ ㄐㄧㄥ ㄐㄩˋ ㄉㄧㄢˇ",
+        "notation": "字典本調；原圖逐字核對，一與不不混入連讀變調",
+        "reviewStatus": "ai-source-image-checked",
+        "sourceDocumentId": "115-g6-upper-final-L9",
+        "official": null
+      },
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-30",
+        "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "本次正式發布施工單"
+      },
+      "similar": [],
+      "opposite": [],
+      "canonicalId": "idiom-000103",
+      "examples": [
+        {
+          "id": "g6-l9-workbook-06-context-v12",
+          "text": "寫這篇文章時，她＿＿＿＿，引用古籍中的例子來支持自己的觀點。",
+          "answerId": "g6-l9-workbook-06",
+          "answer": "引經據典",
+          "source": "姐姐自編情境句（非教材原句）",
+          "sourceDocumentId": "115-g6-upper-final-context-v1.2",
+          "sourceHandoffKey": "G6-115-1-L9-workbook-06",
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 6,
+              "semester": "上學期",
+              "lessonCode": "L9"
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-30",
+            "label": "媽媽版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "本次正式發布施工單"
+          },
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionIds": [
+              "idiom-000202",
+              "idiom-000020"
+            ],
+            "excludedOptionTerms": [
+              "茹古涵今",
+              "拾人牙慧"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
