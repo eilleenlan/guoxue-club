@@ -1,0 +1,471 @@
+{
+  "schemaVersion": 1,
+  "kind": "idiom-gap-fill",
+  "status": "approved",
+  "sourceDescription": "媽媽本次G4甲乙本第一批教材原圖；練習僅採自編情境，原教材造句私人封存。",
+  "publicationApproval": {
+    "status": "approved",
+    "confirmedBy": "媽媽",
+    "confirmedAt": "2026-12-31",
+    "approvalScope": "release-with-ai-content-check",
+    "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+    "fullTextHumanReview": false,
+    "mobilePhysicalReview": false,
+    "additionalManualReview": "waived",
+    "source": "G4甲乙本第一批正式發布授權"
+  },
+  "lesson": {
+    "academicYear": 115,
+    "grade": 4,
+    "code": "L11",
+    "questionCount": 3,
+    "optionCount": 5,
+    "textbook": {
+      "publisher": null,
+      "volume": null,
+      "title": "美食島",
+      "section": "甲乙本／成語小站"
+    }
+  },
+  "entries": [
+    {
+      "id": "g4-l11-01",
+      "term": "大刀闊斧",
+      "definition": "形容做事果斷有魄力。",
+      "academicYear": 115,
+      "grade": 4,
+      "lesson": "L11",
+      "canonicalId": "idiom-000350",
+      "batchId": "115-g4-upper-final-batch1",
+      "sourceRecordId": "G4-115U-L11-01",
+      "sourceRowNumber": 1,
+      "anchorCharacter": "闊",
+      "sourceDocumentId": "g4-115-upper-final-page-9",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g4-115-upper-final-page-9",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G4甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄉㄚˋ ㄉㄠ ㄎㄨㄛˋ ㄈㄨˇ",
+        "baseReading": "ㄉㄚˋ ㄉㄠ ㄎㄨㄛˋ ㄈㄨˇ",
+        "textbook": {
+          "reading": "ㄉㄚˋ ㄉㄠ ㄎㄨㄛˋ ㄈㄨˇ",
+          "sourceDocumentId": "g4-115-upper-final-page-9",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄉㄚˋ ㄉㄠ ㄎㄨㄛˋ ㄈㄨˇ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=7007"
+        },
+        "candidateReading": "ㄉㄚˋ ㄉㄠ ㄎㄨㄛˋ ㄈㄨˇ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；保留教材字形，官方詞條異體字另記於私人核證紀錄。"
+      },
+      "examples": [
+        {
+          "id": "g4-l11-01-final-batch1",
+          "text": "新任社長果斷地取消無效的流程並重新分工，＿＿＿＿地改善社團管理。",
+          "answerId": "g4-l11-01",
+          "answer": "大刀闊斧",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G4-115U-L11-01",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G4甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 4,
+              "lessonCode": "L11",
+              "batchId": "115-g4-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [],
+            "excludedOptionIds": [],
+            "note": "單課五選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g4-l11-02",
+      "term": "臥薪嘗膽",
+      "definition": "越王句踐戰敗後以柴草臥鋪，並經常舔嘗苦膽，以時時警惕自己不忘所受苦難的故事。後用以比喻刻苦自勵。",
+      "academicYear": 115,
+      "grade": 4,
+      "lesson": "L11",
+      "canonicalId": "idiom-000351",
+      "batchId": "115-g4-upper-final-batch1",
+      "sourceRecordId": "G4-115U-L11-02",
+      "sourceRowNumber": 2,
+      "anchorCharacter": "嘗",
+      "sourceDocumentId": "g4-115-upper-final-page-9",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g4-115-upper-final-page-9",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G4甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄨㄛˋ ㄒㄧㄣ ㄔㄤˊ ㄉㄢˇ",
+        "baseReading": "ㄨㄛˋ ㄒㄧㄣ ㄔㄤˊ ㄉㄢˇ",
+        "textbook": {
+          "reading": "ㄨㄛˋ ㄒㄧㄣ ㄔㄤˊ ㄉㄢˇ",
+          "sourceDocumentId": "g4-115-upper-final-page-9",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄨㄛˋ ㄒㄧㄣ ㄔㄤˊ ㄉㄢˇ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=43159"
+        },
+        "candidateReading": "ㄨㄛˋ ㄒㄧㄣ ㄔㄤˊ ㄉㄢˇ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；保留教材字形，官方詞條異體字另記於私人核證紀錄。"
+      },
+      "examples": [
+        {
+          "id": "g4-l11-02-final-batch1",
+          "text": "球隊上次慘敗後，隊員以失敗為警惕，刻苦訓練、自我勉勵，希望重振雄風，展現＿＿＿＿的精神。",
+          "answerId": "g4-l11-02",
+          "answer": "臥薪嘗膽",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G4-115U-L11-02",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G4甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 4,
+              "lessonCode": "L11",
+              "batchId": "115-g4-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [
+              "百折不撓",
+              "力爭上游"
+            ],
+            "excludedOptionIds": [
+              "idiom-000090",
+              "idiom-000343"
+            ],
+            "note": "單課五選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g4-l11-03",
+      "term": "破釜沉舟",
+      "definition": "形容做事果決，義無反顧。",
+      "academicYear": 115,
+      "grade": 4,
+      "lesson": "L11",
+      "canonicalId": "idiom-000352",
+      "batchId": "115-g4-upper-final-batch1",
+      "sourceRecordId": "G4-115U-L11-03",
+      "sourceRowNumber": 3,
+      "anchorCharacter": "沉",
+      "sourceDocumentId": "g4-115-upper-final-page-9",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g4-115-upper-final-page-9",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G4甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄆㄛˋ ㄈㄨˇ ㄔㄣˊ ㄓㄡ",
+        "baseReading": "ㄆㄛˋ ㄈㄨˇ ㄔㄣˊ ㄓㄡ",
+        "textbook": {
+          "reading": "ㄆㄛˋ ㄈㄨˇ ㄔㄣˊ ㄓㄡ",
+          "sourceDocumentId": "g4-115-upper-final-page-9",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄆㄛˋ ㄈㄨˇ ㄔㄣˊ ㄓㄡ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=2470"
+        },
+        "candidateReading": "ㄆㄛˋ ㄈㄨˇ ㄔㄣˊ ㄓㄡ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；保留教材字形，官方詞條異體字另記於私人核證紀錄。"
+      },
+      "examples": [
+        {
+          "id": "g4-l11-03-final-batch1",
+          "text": "為了完成這次挑戰，他下定決心不再給自己留退路，拿出＿＿＿＿的勇氣。",
+          "answerId": "g4-l11-03",
+          "answer": "破釜沉舟",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G4-115U-L11-03",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G4甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 4,
+              "lessonCode": "L11",
+              "batchId": "115-g4-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [
+              "義無反顧"
+            ],
+            "excludedOptionIds": [
+              "idiom-000131"
+            ],
+            "note": "單課五選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g4-l11-04",
+      "term": "鑽牛角尖",
+      "definition": "比喻人固執而不知變通，費力的研究無用或無法解決的問題。",
+      "academicYear": 115,
+      "grade": 4,
+      "lesson": "L11",
+      "canonicalId": "idiom-000353",
+      "batchId": "115-g4-upper-final-batch1",
+      "sourceRecordId": "G4-115U-L11-04",
+      "sourceRowNumber": 4,
+      "anchorCharacter": "鑽",
+      "sourceDocumentId": "g4-115-upper-final-page-10",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g4-115-upper-final-page-10",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G4甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄗㄨㄢ ㄋㄧㄡˊ ㄐㄧㄠˇ ㄐㄧㄢ",
+        "baseReading": "ㄗㄨㄢ ㄋㄧㄡˊ ㄐㄧㄠˇ ㄐㄧㄢ",
+        "textbook": {
+          "reading": "ㄗㄨㄢ ㄋㄧㄡˊ ㄐㄧㄠˇ ㄐㄧㄢ",
+          "sourceDocumentId": "g4-115-upper-final-page-10",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄗㄨㄢ ㄋㄧㄡˊ ㄐㄧㄠˇ ㄐㄧㄢ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=37623"
+        },
+        "candidateReading": "ㄗㄨㄢ ㄋㄧㄡˊ ㄐㄧㄠˇ ㄐㄧㄢ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；保留教材字形，官方詞條異體字另記於私人核證紀錄。"
+      },
+      "examples": [
+        {
+          "id": "g4-l11-04-final-batch1",
+          "text": "他明知這條解題路線走不通，仍固執地反覆嘗試，不肯改用別的方法，真是在＿＿＿＿。",
+          "answerId": "g4-l11-04",
+          "answer": "鑽牛角尖",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G4-115U-L11-04",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G4甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 4,
+              "lessonCode": "L11",
+              "batchId": "115-g4-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [
+              "守株待兔"
+            ],
+            "excludedOptionIds": [
+              "idiom-000347"
+            ],
+            "note": "單課五選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g4-l11-05",
+      "term": "腰纏萬貫",
+      "definition": "形容非常富有。",
+      "academicYear": 115,
+      "grade": 4,
+      "lesson": "L11",
+      "canonicalId": "idiom-000354",
+      "batchId": "115-g4-upper-final-batch1",
+      "sourceRecordId": "G4-115U-L11-05",
+      "sourceRowNumber": 5,
+      "anchorCharacter": "纏",
+      "sourceDocumentId": "g4-115-upper-final-page-10",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g4-115-upper-final-page-10",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G4甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄧㄠ ㄔㄢˊ ㄨㄢˋ ㄍㄨㄢˋ",
+        "baseReading": "ㄧㄠ ㄔㄢˊ ㄨㄢˋ ㄍㄨㄢˋ",
+        "textbook": {
+          "reading": "ㄧㄠ ㄔㄢˊ ㄨㄢˋ ㄍㄨㄢˋ",
+          "sourceDocumentId": "g4-115-upper-final-page-10",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄧㄠ ㄔㄢˊ ㄨㄢˋ ㄍㄨㄢˋ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=41032"
+        },
+        "candidateReading": "ㄧㄠ ㄔㄢˊ ㄨㄢˋ ㄍㄨㄢˋ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；保留教材字形，官方詞條異體字另記於私人核證紀錄。"
+      },
+      "examples": [
+        {
+          "id": "g4-l11-05-final-batch1",
+          "text": "故事中的商人擁有大量金銀和田地，可說是＿＿＿＿。",
+          "answerId": "g4-l11-05",
+          "answer": "腰纏萬貫",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G4-115U-L11-05",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G4甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 4,
+              "lessonCode": "L11",
+              "batchId": "115-g4-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [],
+            "excludedOptionIds": [],
+            "note": "單課五選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    }
+  ]
+}

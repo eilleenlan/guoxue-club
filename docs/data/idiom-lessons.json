@@ -324,6 +324,60 @@
       "status": "published",
       "href": "./idioms-g3-l12.html",
       "bank": "./data/idioms-g3-l12.json"
+    },
+    {
+      "academicYear": 115,
+      "grade": 4,
+      "code": "L7",
+      "number": 7,
+      "status": "published",
+      "href": "./idioms-g4-l7.html",
+      "bank": "./data/idioms-g4-l7.json"
+    },
+    {
+      "academicYear": 115,
+      "grade": 4,
+      "code": "L8",
+      "number": 8,
+      "status": "published",
+      "href": "./idioms-g4-l8.html",
+      "bank": "./data/idioms-g4-l8.json"
+    },
+    {
+      "academicYear": 115,
+      "grade": 4,
+      "code": "L9",
+      "number": 9,
+      "status": "published",
+      "href": "./idioms-g4-l9.html",
+      "bank": "./data/idioms-g4-l9.json"
+    },
+    {
+      "academicYear": 115,
+      "grade": 4,
+      "code": "L10",
+      "number": 10,
+      "status": "published",
+      "href": "./idioms-g4-l10.html",
+      "bank": "./data/idioms-g4-l10.json"
+    },
+    {
+      "academicYear": 115,
+      "grade": 4,
+      "code": "L11",
+      "number": 11,
+      "status": "published",
+      "href": "./idioms-g4-l11.html",
+      "bank": "./data/idioms-g4-l11.json"
+    },
+    {
+      "academicYear": 115,
+      "grade": 4,
+      "code": "L12",
+      "number": 12,
+      "status": "published",
+      "href": "./idioms-g4-l12.html",
+      "bank": "./data/idioms-g4-l12.json"
     }
   ],
   "lessonTitles": [
@@ -548,6 +602,48 @@
       "code": "L12",
       "title": "不一樣的團圓",
       "source": "媽媽本次G3第一批施工單"
+    },
+    {
+      "academicYear": 115,
+      "grade": 4,
+      "code": "L7",
+      "title": "松鼠先生的麵包",
+      "source": "媽媽本次G4第一批施工單"
+    },
+    {
+      "academicYear": 115,
+      "grade": 4,
+      "code": "L8",
+      "title": "平凡的大俠",
+      "source": "媽媽本次G4第一批施工單"
+    },
+    {
+      "academicYear": 115,
+      "grade": 4,
+      "code": "L9",
+      "title": "王子折箭",
+      "source": "媽媽本次G4第一批施工單"
+    },
+    {
+      "academicYear": 115,
+      "grade": 4,
+      "code": "L10",
+      "title": "海中的熱帶雨林",
+      "source": "媽媽本次G4第一批施工單"
+    },
+    {
+      "academicYear": 115,
+      "grade": 4,
+      "code": "L11",
+      "title": "美食島",
+      "source": "媽媽本次G4第一批施工單"
+    },
+    {
+      "academicYear": 115,
+      "grade": 4,
+      "code": "L12",
+      "title": "寧靜的音樂會",
+      "source": "媽媽本次G4第一批施工單"
     }
   ],
   "practiceScopes": [
@@ -671,6 +767,28 @@
       "activationStatus": "published",
       "scopeCompleteness": "first-batch-only",
       "source": "本次僅甲乙本24詞；後續補充依授權增量匯入，不視為完整期末教材。",
+      "currentDefault": true
+    },
+    {
+      "id": "115-g4-final-batch1",
+      "academicYear": 115,
+      "grade": 4,
+      "semester": "上學期",
+      "exam": "期末考",
+      "label": "115上期末｜甲乙本第一批",
+      "lessonCodes": [
+        "L7",
+        "L8",
+        "L9",
+        "L10",
+        "L11",
+        "L12"
+      ],
+      "confirmed": true,
+      "defaultSelected": true,
+      "activationStatus": "published",
+      "scopeCompleteness": "first-batch-only",
+      "source": "本次僅甲乙本30詞；後續補充依授權增量匯入，不視為完整期末教材。",
       "currentDefault": true
     }
   ],

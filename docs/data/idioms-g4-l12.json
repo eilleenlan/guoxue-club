@@ -1,0 +1,461 @@
+{
+  "schemaVersion": 1,
+  "kind": "idiom-gap-fill",
+  "status": "approved",
+  "sourceDescription": "媽媽本次G4甲乙本第一批教材原圖；練習僅採自編情境，原教材造句私人封存。",
+  "publicationApproval": {
+    "status": "approved",
+    "confirmedBy": "媽媽",
+    "confirmedAt": "2026-12-31",
+    "approvalScope": "release-with-ai-content-check",
+    "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+    "fullTextHumanReview": false,
+    "mobilePhysicalReview": false,
+    "additionalManualReview": "waived",
+    "source": "G4甲乙本第一批正式發布授權"
+  },
+  "lesson": {
+    "academicYear": 115,
+    "grade": 4,
+    "code": "L12",
+    "questionCount": 3,
+    "optionCount": 5,
+    "textbook": {
+      "publisher": null,
+      "volume": null,
+      "title": "寧靜的音樂會",
+      "section": "甲乙本／成語小站"
+    }
+  },
+  "entries": [
+    {
+      "id": "g4-l12-01",
+      "term": "息事寧人",
+      "definition": "指平息紛爭，以使彼此相安。",
+      "academicYear": 115,
+      "grade": 4,
+      "lesson": "L12",
+      "canonicalId": "idiom-000355",
+      "batchId": "115-g4-upper-final-batch1",
+      "sourceRecordId": "G4-115U-L12-01",
+      "sourceRowNumber": 1,
+      "anchorCharacter": "寧",
+      "sourceDocumentId": "g4-115-upper-final-page-11",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g4-115-upper-final-page-11",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G4甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄒㄧˊ ㄕˋ ㄋㄧㄥˊ ㄖㄣˊ",
+        "baseReading": "ㄒㄧˊ ㄕˋ ㄋㄧㄥˊ ㄖㄣˊ",
+        "textbook": {
+          "reading": "ㄒㄧˊ ㄕˋ ㄋㄧㄥˊ ㄖㄣˊ",
+          "sourceDocumentId": "g4-115-upper-final-page-11",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄒㄧˊ ㄕˋ ㄋㄧㄥˊ ㄖㄣˊ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=26366"
+        },
+        "candidateReading": "ㄒㄧˊ ㄕˋ ㄋㄧㄥˊ ㄖㄣˊ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；保留教材字形，官方詞條異體字另記於私人核證紀錄。"
+      },
+      "examples": [
+        {
+          "id": "g4-l12-01-final-batch1",
+          "text": "為了讓正在爭吵的兩家人恢復和平，里長出面協調，希望＿＿＿＿。",
+          "answerId": "g4-l12-01",
+          "answer": "息事寧人",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G4-115U-L12-01",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G4甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 4,
+              "lessonCode": "L12",
+              "batchId": "115-g4-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [],
+            "excludedOptionIds": [],
+            "note": "單課五選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g4-l12-02",
+      "term": "唇亡齒寒",
+      "definition": "比喻關係密切，利害相關。",
+      "academicYear": 115,
+      "grade": 4,
+      "lesson": "L12",
+      "canonicalId": "idiom-000356",
+      "batchId": "115-g4-upper-final-batch1",
+      "sourceRecordId": "G4-115U-L12-02",
+      "sourceRowNumber": 2,
+      "anchorCharacter": "唇",
+      "sourceDocumentId": "g4-115-upper-final-page-11",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g4-115-upper-final-page-11",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G4甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄔㄨㄣˊ ㄨㄤˊ ㄔˇ ㄏㄢˊ",
+        "baseReading": "ㄔㄨㄣˊ ㄨㄤˊ ㄔˇ ㄏㄢˊ",
+        "textbook": {
+          "reading": "ㄔㄨㄣˊ ㄨㄤˊ ㄔˇ ㄏㄢˊ",
+          "sourceDocumentId": "g4-115-upper-final-page-11",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄔㄨㄣˊ ㄨㄤˊ ㄔˇ ㄏㄢˊ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=32946"
+        },
+        "candidateReading": "ㄔㄨㄣˊ ㄨㄤˊ ㄔˇ ㄏㄢˊ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；保留教材字形，官方詞條異體字另記於私人核證紀錄。"
+      },
+      "examples": [
+        {
+          "id": "g4-l12-02-final-batch1",
+          "text": "兩支合作團隊互相依賴，一方若遭遇困難，另一方也會受到影響，正是＿＿＿＿。",
+          "answerId": "g4-l12-02",
+          "answer": "唇亡齒寒",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G4-115U-L12-02",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G4甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 4,
+              "lessonCode": "L12",
+              "batchId": "115-g4-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [],
+            "excludedOptionIds": [],
+            "note": "單課五選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g4-l12-03",
+      "term": "賞心悅目",
+      "definition": "因欣賞美好的事物而心情舒暢。",
+      "academicYear": 115,
+      "grade": 4,
+      "lesson": "L12",
+      "canonicalId": "idiom-000357",
+      "batchId": "115-g4-upper-final-batch1",
+      "sourceRecordId": "G4-115U-L12-03",
+      "sourceRowNumber": 3,
+      "anchorCharacter": "悅",
+      "sourceDocumentId": "g4-115-upper-final-page-11",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g4-115-upper-final-page-11",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G4甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄕㄤˇ ㄒㄧㄣ ㄩㄝˋ ㄇㄨˋ",
+        "baseReading": "ㄕㄤˇ ㄒㄧㄣ ㄩㄝˋ ㄇㄨˋ",
+        "textbook": {
+          "reading": "ㄕㄤˇ ㄒㄧㄣ ㄩㄝˋ ㄇㄨˋ",
+          "sourceDocumentId": "g4-115-upper-final-page-11",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄕㄤˇ ㄒㄧㄣ ㄩㄝˋ ㄇㄨˋ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=34864"
+        },
+        "candidateReading": "ㄕㄤˇ ㄒㄧㄣ ㄩㄝˋ ㄇㄨˋ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；保留教材字形，官方詞條異體字另記於私人核證紀錄。"
+      },
+      "examples": [
+        {
+          "id": "g4-l12-03-final-batch1",
+          "text": "公園裡盛開的花朵色彩繽紛，看了讓人心情愉快，十分＿＿＿＿。",
+          "answerId": "g4-l12-03",
+          "answer": "賞心悅目",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G4-115U-L12-03",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G4甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 4,
+              "lessonCode": "L12",
+              "batchId": "115-g4-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [],
+            "excludedOptionIds": [],
+            "note": "單課五選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g4-l12-04",
+      "term": "約法三章",
+      "definition": "泛指事先約好或規定的事。",
+      "academicYear": 115,
+      "grade": 4,
+      "lesson": "L12",
+      "canonicalId": "idiom-000358",
+      "batchId": "115-g4-upper-final-batch1",
+      "sourceRecordId": "G4-115U-L12-04",
+      "sourceRowNumber": 4,
+      "anchorCharacter": "章",
+      "sourceDocumentId": "g4-115-upper-final-page-12",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g4-115-upper-final-page-12",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G4甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄩㄝ ㄈㄚˇ ㄙㄢ ㄓㄤ",
+        "baseReading": "ㄩㄝ ㄈㄚˇ ㄙㄢ ㄓㄤ",
+        "textbook": {
+          "reading": "ㄩㄝ ㄈㄚˇ ㄙㄢ ㄓㄤ",
+          "sourceDocumentId": "g4-115-upper-final-page-12",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄩㄝ ㄈㄚˇ ㄙㄢ ㄓㄤ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=44570"
+        },
+        "candidateReading": "ㄩㄝ ㄈㄚˇ ㄙㄢ ㄓㄤ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；保留教材字形，官方詞條異體字另記於私人核證紀錄。"
+      },
+      "examples": [
+        {
+          "id": "g4-l12-04-final-batch1",
+          "text": "出發露營前，大家先訂好共同遵守的規則，＿＿＿＿，避免到時發生爭執。",
+          "answerId": "g4-l12-04",
+          "answer": "約法三章",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G4-115U-L12-04",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G4甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 4,
+              "lessonCode": "L12",
+              "batchId": "115-g4-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [],
+            "excludedOptionIds": [],
+            "note": "單課五選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g4-l12-05",
+      "term": "並駕齊驅",
+      "definition": "用來比喻彼此實力相當，不分軒輊。",
+      "academicYear": 115,
+      "grade": 4,
+      "lesson": "L12",
+      "canonicalId": "idiom-000145",
+      "batchId": "115-g4-upper-final-batch1",
+      "sourceRecordId": "G4-115U-L12-05",
+      "sourceRowNumber": 5,
+      "anchorCharacter": "齊",
+      "sourceDocumentId": "g4-115-upper-final-page-12",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g4-115-upper-final-page-12",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G4甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄅㄧㄥˋ ㄐㄧㄚˋ ㄑㄧˊ ㄑㄩ",
+        "baseReading": "ㄅㄧㄥˋ ㄐㄧㄚˋ ㄑㄧˊ ㄑㄩ",
+        "textbook": {
+          "reading": "ㄅㄧㄥˋ ㄐㄧㄚˋ ㄑㄧˊ ㄑㄩ",
+          "sourceDocumentId": "g4-115-upper-final-page-12",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄅㄧㄥˋ ㄐㄧㄚˋ ㄑㄧˊ ㄑㄩ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=1819"
+        },
+        "candidateReading": "ㄅㄧㄥˋ ㄐㄧㄚˋ ㄑㄧˊ ㄑㄩ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；保留教材字形，官方詞條異體字另記於私人核證紀錄。"
+      },
+      "examples": [
+        {
+          "id": "g4-l12-05-final-batch1",
+          "text": "兩位跑者的速度與耐力相當，整場比賽始終＿＿＿＿，難分高下。",
+          "answerId": "g4-l12-05",
+          "answer": "並駕齊驅",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G4-115U-L12-05",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G4甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 4,
+              "lessonCode": "L12",
+              "batchId": "115-g4-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [
+              "勢均力敵"
+            ],
+            "excludedOptionIds": [
+              "idiom-000140"
+            ],
+            "note": "單課五選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    }
+  ]
+}

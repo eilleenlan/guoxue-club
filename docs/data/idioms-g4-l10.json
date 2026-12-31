@@ -1,0 +1,467 @@
+{
+  "schemaVersion": 1,
+  "kind": "idiom-gap-fill",
+  "status": "approved",
+  "sourceDescription": "媽媽本次G4甲乙本第一批教材原圖；練習僅採自編情境，原教材造句私人封存。",
+  "publicationApproval": {
+    "status": "approved",
+    "confirmedBy": "媽媽",
+    "confirmedAt": "2026-12-31",
+    "approvalScope": "release-with-ai-content-check",
+    "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+    "fullTextHumanReview": false,
+    "mobilePhysicalReview": false,
+    "additionalManualReview": "waived",
+    "source": "G4甲乙本第一批正式發布授權"
+  },
+  "lesson": {
+    "academicYear": 115,
+    "grade": 4,
+    "code": "L10",
+    "questionCount": 3,
+    "optionCount": 5,
+    "textbook": {
+      "publisher": null,
+      "volume": null,
+      "title": "海中的熱帶雨林",
+      "section": "甲乙本／成語小站"
+    }
+  },
+  "entries": [
+    {
+      "id": "g4-l10-01",
+      "term": "處心積慮",
+      "definition": "千方百慮，蓄意已久。",
+      "academicYear": 115,
+      "grade": 4,
+      "lesson": "L10",
+      "canonicalId": "idiom-000346",
+      "batchId": "115-g4-upper-final-batch1",
+      "sourceRecordId": "G4-115U-L10-01",
+      "sourceRowNumber": 1,
+      "anchorCharacter": "積",
+      "sourceDocumentId": "g4-115-upper-final-page-7",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g4-115-upper-final-page-7",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G4甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄔㄨˇ ㄒㄧㄣ ㄐㄧ ㄌㄩˋ",
+        "baseReading": "ㄔㄨˇ ㄒㄧㄣ ㄐㄧ ㄌㄩˋ",
+        "textbook": {
+          "reading": "ㄔㄨˇ ㄒㄧㄣ ㄐㄧ ㄌㄩˋ",
+          "sourceDocumentId": "g4-115-upper-final-page-7",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄔㄨˇ ㄒㄧㄣ ㄐㄧ ㄌㄩˋ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=32654"
+        },
+        "candidateReading": "ㄔㄨˇ ㄒㄧㄣ ㄐㄧ ㄌㄩˋ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；保留教材字形，官方詞條異體字另記於私人核證紀錄。"
+      },
+      "examples": [
+        {
+          "id": "g4-l10-01-final-batch1",
+          "text": "故事中的反派早就打定主意，花了很長時間想方設法布置騙局，真是＿＿＿＿。",
+          "answerId": "g4-l10-01",
+          "answer": "處心積慮",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G4-115U-L10-01",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G4甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 4,
+              "lessonCode": "L10",
+              "batchId": "115-g4-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [],
+            "excludedOptionIds": [],
+            "note": "單課五選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g4-l10-02",
+      "term": "碩果僅存",
+      "definition": "比喻經過世事汰換而極少數留存的可貴人物或成果。",
+      "academicYear": 115,
+      "grade": 4,
+      "lesson": "L10",
+      "canonicalId": "idiom-000071",
+      "batchId": "115-g4-upper-final-batch1",
+      "sourceRecordId": "G4-115U-L10-02",
+      "sourceRowNumber": 2,
+      "anchorCharacter": "存",
+      "sourceDocumentId": "g4-115-upper-final-page-7",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g4-115-upper-final-page-7",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G4甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄕㄨㄛˋ ㄍㄨㄛˇ ㄐㄧㄣˇ ㄘㄨㄣˊ",
+        "baseReading": "ㄕㄨㄛˋ ㄍㄨㄛˇ ㄐㄧㄣˇ ㄘㄨㄣˊ",
+        "textbook": {
+          "reading": "ㄕㄨㄛˋ ㄍㄨㄛˇ ㄐㄧㄣˇ ㄘㄨㄣˊ",
+          "sourceDocumentId": "g4-115-upper-final-page-7",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄕㄨㄛˋ ㄍㄨㄛˇ ㄐㄧㄣˇ ㄘㄨㄣˊ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=35551"
+        },
+        "candidateReading": "ㄕㄨㄛˋ ㄍㄨㄛˇ ㄐㄧㄣˇ ㄘㄨㄣˊ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；保留教材字形，官方詞條異體字另記於私人核證紀錄。"
+      },
+      "examples": [
+        {
+          "id": "g4-l10-02-final-batch1",
+          "text": "村裡原有許多百年老屋，如今只剩下一棟珍貴的古宅，可說是＿＿＿＿。",
+          "answerId": "g4-l10-02",
+          "answer": "碩果僅存",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G4-115U-L10-02",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G4甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 4,
+              "lessonCode": "L10",
+              "batchId": "115-g4-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [],
+            "excludedOptionIds": [],
+            "note": "單課五選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g4-l10-03",
+      "term": "守株待兔",
+      "definition": "比喻拘泥守成，不知變通或妄想不勞而獲。",
+      "academicYear": 115,
+      "grade": 4,
+      "lesson": "L10",
+      "canonicalId": "idiom-000347",
+      "batchId": "115-g4-upper-final-batch1",
+      "sourceRecordId": "G4-115U-L10-03",
+      "sourceRowNumber": 3,
+      "anchorCharacter": "株",
+      "sourceDocumentId": "g4-115-upper-final-page-7",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g4-115-upper-final-page-7",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G4甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄕㄡˇ ㄓㄨ ㄉㄞˋ ㄊㄨˋ",
+        "baseReading": "ㄕㄡˇ ㄓㄨ ㄉㄞˋ ㄊㄨˋ",
+        "textbook": {
+          "reading": "ㄕㄡˇ ㄓㄨ ㄉㄞˋ ㄊㄨˋ",
+          "sourceDocumentId": "g4-115-upper-final-page-7",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄕㄡˇ ㄓㄨ ㄉㄞˋ ㄊㄨˋ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=34250"
+        },
+        "candidateReading": "ㄕㄡˇ ㄓㄨ ㄉㄞˋ ㄊㄨˋ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；保留教材字形，官方詞條異體字另記於私人核證紀錄。"
+      },
+      "examples": [
+        {
+          "id": "g4-l10-03-final-batch1",
+          "text": "他不願努力找工作，只想等好機會自己送上門，這種＿＿＿＿的想法很難成功。",
+          "answerId": "g4-l10-03",
+          "answer": "守株待兔",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G4-115U-L10-03",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G4甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 4,
+              "lessonCode": "L10",
+              "batchId": "115-g4-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [
+              "鑽牛角尖"
+            ],
+            "excludedOptionIds": [
+              "idiom-000353"
+            ],
+            "note": "單課五選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g4-l10-04",
+      "term": "天衣無縫",
+      "definition": "比喻詩文渾然天成，沒有斧鑿痕跡。",
+      "academicYear": 115,
+      "grade": 4,
+      "lesson": "L10",
+      "canonicalId": "idiom-000348",
+      "batchId": "115-g4-upper-final-batch1",
+      "sourceRecordId": "G4-115U-L10-04",
+      "sourceRowNumber": 4,
+      "anchorCharacter": "縫",
+      "sourceDocumentId": "g4-115-upper-final-page-7",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g4-115-upper-final-page-7",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G4甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄊㄧㄢ ㄧ ㄨˊ ㄈㄥˋ",
+        "baseReading": "ㄊㄧㄢ ㄧ ㄨˊ ㄈㄥˋ",
+        "textbook": {
+          "reading": "ㄊㄧㄢ ㄧ ㄨˊ ㄈㄥˋ",
+          "sourceDocumentId": "g4-115-upper-final-page-7",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄊㄧㄢ ㄧ ㄨˊ ㄈㄥˋ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=11221"
+        },
+        "candidateReading": "ㄊㄧㄢ ㄧ ㄨˊ ㄈㄥˋ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；保留教材字形，官方詞條異體字另記於私人核證紀錄。"
+      },
+      "examples": [
+        {
+          "id": "g4-l10-04-final-batch1",
+          "text": "這篇故事前後情節自然連接，細節一點也不突兀，整體可說＿＿＿＿。",
+          "answerId": "g4-l10-04",
+          "answer": "天衣無縫",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G4-115U-L10-04",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G4甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 4,
+              "lessonCode": "L10",
+              "batchId": "115-g4-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [
+              "爐火純青",
+              "無懈可擊"
+            ],
+            "excludedOptionIds": [
+              "idiom-000336",
+              "idiom-000110"
+            ],
+            "note": "單課五選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g4-l10-05",
+      "term": "海底撈針",
+      "definition": "比喻東西很難找到或事情很難做到。",
+      "academicYear": 115,
+      "grade": 4,
+      "lesson": "L10",
+      "canonicalId": "idiom-000349",
+      "batchId": "115-g4-upper-final-batch1",
+      "sourceRecordId": "G4-115U-L10-05",
+      "sourceRowNumber": 5,
+      "anchorCharacter": "撈",
+      "sourceDocumentId": "g4-115-upper-final-page-8",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g4-115-upper-final-page-8",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G4甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄏㄞˇ ㄉㄧˇ ㄌㄠ ㄓㄣ",
+        "baseReading": "ㄏㄞˇ ㄉㄧˇ ㄌㄠ ㄓㄣ",
+        "textbook": {
+          "reading": "ㄏㄞˇ ㄉㄧˇ ㄌㄠ ㄓㄣ",
+          "sourceDocumentId": "g4-115-upper-final-page-8",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "重編國語辭典修訂本",
+          "reading": "ㄏㄞˇ ㄉㄧˇ ㄌㄠ ㄓㄣ",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=80152"
+        },
+        "candidateReading": "ㄏㄞˇ ㄉㄧˇ ㄌㄠ ㄓㄣ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；保留教材字形，官方詞條異體字另記於私人核證紀錄。"
+      },
+      "examples": [
+        {
+          "id": "g4-l10-05-final-batch1",
+          "text": "在廣大的沙灘上尋找一顆不知掉在哪裡的小珠子，簡直像＿＿＿＿。",
+          "answerId": "g4-l10-05",
+          "answer": "海底撈針",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G4-115U-L10-05",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G4甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 4,
+              "lessonCode": "L10",
+              "batchId": "115-g4-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [],
+            "excludedOptionIds": [],
+            "note": "單課五選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    }
+  ]
+}
