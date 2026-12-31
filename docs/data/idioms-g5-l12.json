@@ -1,0 +1,565 @@
+{
+  "schemaVersion": 1,
+  "kind": "idiom-gap-fill",
+  "status": "approved",
+  "sourceDescription": "媽媽本次G5 115上期末四張教材原圖；AI終核、本機驗收候選",
+  "publicationApproval": {
+    "status": "approved",
+    "confirmedBy": "媽媽",
+    "confirmedAt": "2026-12-31",
+    "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+    "approvalScope": "layout-and-release",
+    "fullTextHumanReview": false,
+    "mobilePhysicalReview": false,
+    "additionalManualReview": "waived",
+    "source": "媽媽本次G5 115上期末成語正式發布授權"
+  },
+  "lesson": {
+    "academicYear": 115,
+    "grade": 5,
+    "code": "L12",
+    "questionCount": 4,
+    "optionCount": 6,
+    "textbook": {
+      "publisher": "康軒",
+      "volume": null,
+      "label": "115學年度G5學校成語教材"
+    }
+  },
+  "entries": [
+    {
+      "id": "g5-l12-01",
+      "term": "老馬識途",
+      "definition": "老馬認得走過的路。\n比喻有經驗的人對情況比較熟悉，容易把工作做好。",
+      "academicYear": 115,
+      "grade": 5,
+      "lesson": "L12",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "媽媽本次G5 115上期末成語正式發布授權"
+      },
+      "canonicalId": "idiom-000320",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-4",
+      "textbookSource": "一般",
+      "textbookVolume": null,
+      "sourceDocumentId": "g5-115-upper-final-page-4",
+      "sourceRecordId": "G5-115U-L12-01",
+      "sourceRowNumber": 1,
+      "sourcePrintedNumber": 1,
+      "sourceSection": "一般",
+      "sourceTermColor": "black",
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄌㄠˇ ㄇㄚˇ ㄕˋ ㄊㄨˊ",
+        "baseReading": "ㄌㄠˇ ㄇㄚˇ ㄕˋ ㄊㄨˊ",
+        "textbook": {
+          "reading": "ㄌㄠˇ ㄇㄚˇ ㄕˋ ㄊㄨˊ",
+          "sourceDocumentId": "g5-115-upper-final-page-4",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄌㄠˇ ㄇㄚˇ ㄕˋ ㄊㄨˊ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=13494&la=0&powerMode=0"
+        },
+        "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+        "candidateReading": "ㄌㄠˇ ㄇㄚˇ ㄕˋ ㄊㄨˊ",
+        "status": "verified-against-textbook-and-official"
+      },
+      "examples": [
+        {
+          "id": "g5-l12-01-final-v1",
+          "text": "資深嚮導走過這條山路無數次，＿＿＿＿，很快就帶我們找到正確的方向。",
+          "answerId": "g5-l12-01",
+          "answer": "老馬識途",
+          "source": "姐姐自編情境題，非教材原句",
+          "sourceRecordId": "G5-115U-L12-01",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 5,
+              "lessonCode": "L12"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [
+              "歷歷在目"
+            ],
+            "excludedOptionIds": [
+              "idiom-000101"
+            ],
+            "note": "同課逐句檢查；跨課可能多解者依既有引擎排除同回合選項。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g5-l12-02",
+      "term": "捲土重來",
+      "definition": "比喻兵敗後，重組兵力，再次來過。\n後比喻失敗後重新整頓，再次來過。",
+      "academicYear": 115,
+      "grade": 5,
+      "lesson": "L12",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "媽媽本次G5 115上期末成語正式發布授權"
+      },
+      "canonicalId": "idiom-000321",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-4",
+      "textbookSource": "一般",
+      "textbookVolume": null,
+      "sourceDocumentId": "g5-115-upper-final-page-4",
+      "sourceRecordId": "G5-115U-L12-02",
+      "sourceRowNumber": 2,
+      "sourcePrintedNumber": 2,
+      "sourceSection": "一般",
+      "sourceTermColor": "black",
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄐㄩㄢˇ ㄊㄨˇ ㄔㄨㄥˊ ㄌㄞˊ",
+        "baseReading": "ㄐㄩㄢˇ ㄊㄨˇ ㄔㄨㄥˊ ㄌㄞˊ",
+        "textbook": {
+          "reading": "ㄐㄩㄢˇ ㄊㄨˇ ㄔㄨㄥˊ ㄌㄞˊ",
+          "sourceDocumentId": "g5-115-upper-final-page-4",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄐㄩㄢˇ ㄊㄨˇ ㄔㄨㄥˊ ㄌㄞˊ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=24217&la=0&powerMode=0"
+        },
+        "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+        "candidateReading": "ㄐㄩㄢˇ ㄊㄨˇ ㄔㄨㄥˊ ㄌㄞˊ",
+        "status": "verified-against-textbook-and-official"
+      },
+      "examples": [
+        {
+          "id": "g5-l12-02-final-v1",
+          "text": "去年比賽落敗的原班隊員留下來加強訓練，準備重組力量，明年再戰同一項比賽，決心＿＿＿＿。",
+          "answerId": "g5-l12-02",
+          "answer": "捲土重來",
+          "source": "姐姐自編情境題，非教材原句",
+          "sourceRecordId": "G5-115U-L12-02",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 5,
+              "lessonCode": "L12"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [
+              "死灰復燃"
+            ],
+            "excludedOptionIds": [
+              "idiom-000070"
+            ],
+            "note": "同課逐句檢查；跨課可能多解者依既有引擎排除同回合選項。"
+          },
+          "sentenceRevision": {
+            "originalText": "上次比賽落敗後，球隊重新整頓陣容、加強訓練，希望明年＿＿。",
+            "reason": "區分同課捲土重來與另起爐灶：原團隊失敗後再戰／離開舊團體自立門戶。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g5-l12-03",
+      "term": "垂頭喪氣",
+      "definition": "低垂著頭，意氣消沉。形容失意沮喪的樣子。",
+      "academicYear": 115,
+      "grade": 5,
+      "lesson": "L12",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "媽媽本次G5 115上期末成語正式發布授權"
+      },
+      "canonicalId": "idiom-000033",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-4",
+      "textbookSource": "一般",
+      "textbookVolume": null,
+      "sourceDocumentId": "g5-115-upper-final-page-4",
+      "sourceRecordId": "G5-115U-L12-03",
+      "sourceRowNumber": 3,
+      "sourcePrintedNumber": 3,
+      "sourceSection": "一般",
+      "sourceTermColor": "black",
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄔㄨㄟˊ ㄊㄡˊ ㄙㄤˋ ㄑㄧˋ",
+        "baseReading": "ㄔㄨㄟˊ ㄊㄡˊ ㄙㄤˋ ㄑㄧˋ",
+        "textbook": {
+          "reading": "ㄔㄨㄟˊ ㄊㄡˊ ㄙㄤˋ ㄑㄧˋ",
+          "sourceDocumentId": "g5-115-upper-final-page-4",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄔㄨㄟˊ ㄊㄡˊ ㄙㄤˋ ㄑㄧˋ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=32752&la=0&powerMode=0"
+        },
+        "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+        "candidateReading": "ㄔㄨㄟˊ ㄊㄡˊ ㄙㄤˋ ㄑㄧˋ",
+        "status": "verified-against-textbook-and-official"
+      },
+      "examples": [
+        {
+          "id": "g5-l12-03-final-v1",
+          "text": "得知自己落選後，他低著頭、無精打采地走回座位，顯得＿＿＿＿。",
+          "answerId": "g5-l12-03",
+          "answer": "垂頭喪氣",
+          "source": "姐姐自編情境題，非教材原句",
+          "sourceRecordId": "G5-115U-L12-03",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 5,
+              "lessonCode": "L12"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [],
+            "excludedOptionIds": [],
+            "note": "同課逐句檢查；跨課可能多解者依既有引擎排除同回合選項。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g5-l12-04",
+      "term": "困獸猶鬥",
+      "definition": "被圍困的野獸尚且作最後的搏鬥。比喻處於絕境，仍然奮力抵抗。",
+      "academicYear": 115,
+      "grade": 5,
+      "lesson": "L12",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "媽媽本次G5 115上期末成語正式發布授權"
+      },
+      "canonicalId": "idiom-000322",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-4",
+      "textbookSource": "一般",
+      "textbookVolume": null,
+      "sourceDocumentId": "g5-115-upper-final-page-4",
+      "sourceRecordId": "G5-115U-L12-04",
+      "sourceRowNumber": 4,
+      "sourcePrintedNumber": 4,
+      "sourceSection": "一般",
+      "sourceTermColor": "black",
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄎㄨㄣˋ ㄕㄡˋ ㄧㄡˊ ㄉㄡˋ",
+        "baseReading": "ㄎㄨㄣˋ ㄕㄡˋ ㄧㄡˊ ㄉㄡˋ",
+        "textbook": {
+          "reading": "ㄎㄨㄣˋ ㄕㄡˋ ㄧㄡˊ ㄉㄡˋ",
+          "sourceDocumentId": "g5-115-upper-final-page-4",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄎㄨㄣˋ ㄕㄡˋ ㄧㄡˊ ㄉㄡˋ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=18838&la=0&powerMode=0"
+        },
+        "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+        "candidateReading": "ㄎㄨㄣˋ ㄕㄡˋ ㄧㄡˊ ㄉㄡˋ",
+        "status": "verified-against-textbook-and-official"
+      },
+      "examples": [
+        {
+          "id": "g5-l12-04-final-v1",
+          "text": "那支隊伍已經被逼到淘汰邊緣，卻仍拼命防守、毫不放棄，正是＿＿＿＿。",
+          "answerId": "g5-l12-04",
+          "answer": "困獸猶鬥",
+          "source": "姐姐自編情境題，非教材原句",
+          "sourceRecordId": "G5-115U-L12-04",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 5,
+              "lessonCode": "L12"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [
+              "百折不撓"
+            ],
+            "excludedOptionIds": [
+              "idiom-000090"
+            ],
+            "note": "同課逐句檢查；跨課可能多解者依既有引擎排除同回合選項。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g5-l12-05",
+      "term": "死心塌地",
+      "definition": "形容心意已定，不再改變。也用來表示心裡踏實或放心之意。",
+      "academicYear": 115,
+      "grade": 5,
+      "lesson": "L12",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "媽媽本次G5 115上期末成語正式發布授權"
+      },
+      "canonicalId": "idiom-000323",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-4",
+      "textbookSource": "一般",
+      "textbookVolume": null,
+      "sourceDocumentId": "g5-115-upper-final-page-4",
+      "sourceRecordId": "G5-115U-L12-05",
+      "sourceRowNumber": 5,
+      "sourcePrintedNumber": 5,
+      "sourceSection": "一般",
+      "sourceTermColor": "black",
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄙˇ ㄒㄧㄣ ㄊㄚ ㄉㄧˋ",
+        "baseReading": "ㄙˇ ㄒㄧㄣ ㄊㄚ ㄉㄧˋ",
+        "textbook": {
+          "reading": "ㄙˇ ㄒㄧㄣ ㄊㄚ ㄉㄧˋ",
+          "sourceDocumentId": "g5-115-upper-final-page-4",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄙˇ ㄒㄧㄣ ㄊㄚ ㄉㄧˋ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=38613&la=0&powerMode=0"
+        },
+        "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+        "candidateReading": "ㄙˇ ㄒㄧㄣ ㄊㄚ ㄉㄧˋ",
+        "status": "verified-against-textbook-and-official"
+      },
+      "examples": [
+        {
+          "id": "g5-l12-05-final-v1",
+          "text": "他認定這是自己想走的路，無論別人如何勸說，都＿＿＿＿地投入這項工作。",
+          "answerId": "g5-l12-05",
+          "answer": "死心塌地",
+          "source": "姐姐自編情境題，非教材原句",
+          "sourceRecordId": "G5-115U-L12-05",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 5,
+              "lessonCode": "L12"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [
+              "百折不撓"
+            ],
+            "excludedOptionIds": [
+              "idiom-000090"
+            ],
+            "note": "同課逐句檢查；跨課可能多解者依既有引擎排除同回合選項。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g5-l12-06",
+      "term": "另起爐灶",
+      "definition": "比喻另立門戶。也比喻捨棄舊事物，重新來過。",
+      "academicYear": 115,
+      "grade": 5,
+      "lesson": "L12",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "媽媽本次G5 115上期末成語正式發布授權"
+      },
+      "canonicalId": "idiom-000324",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-4",
+      "textbookSource": "一般",
+      "textbookVolume": null,
+      "sourceDocumentId": "g5-115-upper-final-page-4",
+      "sourceRecordId": "G5-115U-L12-06",
+      "sourceRowNumber": 6,
+      "sourcePrintedNumber": 6,
+      "sourceSection": "一般",
+      "sourceTermColor": "black",
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄌㄧㄥˋ ㄑㄧˇ ㄌㄨˊ ㄗㄠˋ",
+        "baseReading": "ㄌㄧㄥˋ ㄑㄧˇ ㄌㄨˊ ㄗㄠˋ",
+        "textbook": {
+          "reading": "ㄌㄧㄥˋ ㄑㄧˇ ㄌㄨˊ ㄗㄠˋ",
+          "sourceDocumentId": "g5-115-upper-final-page-4",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄌㄧㄥˋ ㄑㄧˇ ㄌㄨˊ ㄗㄠˋ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=15230&la=0&powerMode=0"
+        },
+        "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+        "candidateReading": "ㄌㄧㄥˋ ㄑㄧˇ ㄌㄨˊ ㄗㄠˋ",
+        "status": "verified-against-textbook-and-official"
+      },
+      "examples": [
+        {
+          "id": "g5-l12-06-final-v1",
+          "text": "他離開原來的公司，不再隸屬舊團隊，而是自立門戶、成立自己的工作室，決定＿＿＿＿。",
+          "answerId": "g5-l12-06",
+          "answer": "另起爐灶",
+          "source": "姐姐自編情境題，非教材原句",
+          "sourceRecordId": "G5-115U-L12-06",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 5,
+              "lessonCode": "L12"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [],
+            "excludedOptionIds": [],
+            "note": "同課逐句檢查；跨課可能多解者依既有引擎排除同回合選項。"
+          },
+          "sentenceRevision": {
+            "originalText": "原本的設計完全不合需求，大家決定放棄舊方案，＿＿，從頭設計新作品。",
+            "reason": "區分同課捲土重來與另起爐灶：原團隊失敗後再戰／離開舊團體自立門戶。"
+          }
+        }
+      ]
+    }
+  ]
+}

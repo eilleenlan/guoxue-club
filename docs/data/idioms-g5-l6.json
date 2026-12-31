@@ -1,0 +1,929 @@
+{
+  "schemaVersion": 1,
+  "kind": "idiom-gap-fill",
+  "status": "approved",
+  "sourceDescription": "使用者本次G5康軒L3～L6教材整理稿交接包；非逐字教材原文",
+  "contentApproval": {
+    "source": "G5 L3～L6內容驗收及線上綜合練習施工指令；漸入佳境採允許的終於修句",
+    "questionCount": 6
+  },
+  "publicationApproval": {
+    "status": "approved",
+    "confirmedBy": "媽媽",
+    "confirmedAt": "2026-12-31",
+    "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+    "approvalScope": "layout-and-release",
+    "fullTextHumanReview": false,
+    "mobilePhysicalReview": false,
+    "additionalManualReview": "waived",
+    "source": "媽媽本次G5 115上期末成語正式發布授權"
+  },
+  "lesson": {
+    "academicYear": 115,
+    "grade": 5,
+    "code": "L6",
+    "questionCount": 4,
+    "optionCount": 6,
+    "textbook": {
+      "publisher": "康軒",
+      "label": "115學年度G5康軒教材整理稿",
+      "volume": null
+    }
+  },
+  "entries": [
+    {
+      "id": "g5-l6-01",
+      "term": "引經據典",
+      "definition": "引用經書典籍等作為說話、作文的依據。",
+      "academicYear": 115,
+      "grade": 5,
+      "lesson": "L6",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-1",
+      "textbookSource": "一般",
+      "textbookVolume": null,
+      "textbookSources": [
+        {
+          "textbookSource": "成語大補帖",
+          "textbookVolume": null,
+          "sourceLabel": "成語大補帖",
+          "definitionKind": "textbook-summary"
+        },
+        {
+          "textbookSource": "甲／乙本生字延伸",
+          "textbookVolume": null,
+          "sourceLabel": "甲／乙本生字延伸（未細分分冊）",
+          "definitionKind": "textbook-summary"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "媽媽本次G5 115上期末成語正式發布授權"
+      },
+      "reviewHistory": [
+        {
+          "status": "pending",
+          "label": "候選待人工確認",
+          "confirmedBy": null
+        }
+      ],
+      "textbookHistory": [
+        {
+          "textbookDefinition": "引用經書典籍等作為說話、作文的依據",
+          "definitionKind": "textbook-summary",
+          "definitionSource": "使用者本次教材內容整理稿，非逐字教材原文",
+          "textbookSource": "成語大補帖、甲／乙本生字延伸",
+          "review": {
+            "status": "approved",
+            "label": "媽媽已核准本次24題清單",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-11-01",
+            "source": "G5 L3～L6內容驗收及線上綜合練習施工指令；漸入佳境採允許的終於修句"
+          }
+        }
+      ],
+      "canonicalId": "idiom-000103",
+      "sourceDocumentId": "g5-115-upper-final-page-1",
+      "sourceRecordId": "G5-115U-L06-01",
+      "sourceRowNumber": 1,
+      "sourcePrintedNumber": 1,
+      "sourceSection": "一般",
+      "sourceTermColor": "green",
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄧㄣˇ ㄐㄧㄥ ㄐㄩˋ ㄉㄧㄢˇ",
+        "baseReading": "ㄧㄣˇ ㄐㄧㄥ ㄐㄩˋ ㄉㄧㄢˇ",
+        "textbook": {
+          "reading": "ㄧㄣˇ ㄐㄧㄥ ㄐㄩˋ ㄉㄧㄢˇ",
+          "sourceDocumentId": "g5-115-upper-final-page-1",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄧㄣˇ ㄐㄧㄥ ㄐㄩˋ ㄉㄧㄢˇ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=42121&la=0&powerMode=0"
+        },
+        "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+        "candidateReading": "ㄧㄣˇ ㄐㄧㄥ ㄐㄩˋ ㄉㄧㄢˇ",
+        "status": "verified-against-textbook-and-official"
+      },
+      "examples": [
+        {
+          "id": "g5-l6-01-example-01",
+          "text": "為了說明節約的重要，哥哥在演講時＿＿＿＿，引用古籍中的話作為論點的依據。",
+          "answerId": "g5-l6-01",
+          "answer": "引經據典",
+          "source": "Codex依本次授權擬候選句，非教材原句",
+          "review": {
+            "status": "approved",
+            "label": "媽媽已核准本次24題清單",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-11-01",
+            "source": "G5 L3～L6內容驗收及線上綜合練習施工指令；漸入佳境採允許的終於修句"
+          },
+          "initialCheck": {
+            "status": "candidate-check-only",
+            "needsRevision": false,
+            "competingAnswers": [],
+            "note": "依本課六選項檢視，未見同等合理競爭答案；新擬題仍待人工驗收。"
+          },
+          "reviewHistory": [
+            {
+              "status": "pending",
+              "label": "候選待人工確認",
+              "confirmedBy": null
+            }
+          ]
+        },
+        {
+          "id": "g5-l6-01-final-v1",
+          "text": "寫作文時，他引用《論語》和古代名家的話來支持自己的觀點，十分善於＿＿＿＿。",
+          "answerId": "g5-l6-01",
+          "answer": "引經據典",
+          "source": "姐姐自編情境題，非教材原句",
+          "sourceRecordId": "G5-115U-L06-01",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 5,
+              "lessonCode": "L6"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [],
+            "excludedOptionIds": [],
+            "note": "同課逐句檢查；跨課可能多解者依既有引擎排除同回合選項。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g5-l6-02",
+      "term": "責無旁貸",
+      "definition": "自己應盡的責任，沒有理由推卸。",
+      "academicYear": 115,
+      "grade": 5,
+      "lesson": "L6",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-1",
+      "textbookSource": "一般",
+      "textbookVolume": null,
+      "textbookSources": [
+        {
+          "textbookSource": "成語大補帖",
+          "textbookVolume": null,
+          "sourceLabel": "成語大補帖",
+          "definitionKind": "textbook-summary"
+        },
+        {
+          "textbookSource": "甲／乙本生字延伸",
+          "textbookVolume": null,
+          "sourceLabel": "甲／乙本生字延伸（未細分分冊）",
+          "definitionKind": "textbook-summary"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "媽媽本次G5 115上期末成語正式發布授權"
+      },
+      "reviewHistory": [
+        {
+          "status": "pending",
+          "label": "候選待人工確認",
+          "confirmedBy": null
+        }
+      ],
+      "textbookHistory": [
+        {
+          "textbookDefinition": "自己應盡的責任，沒有理由推卸",
+          "definitionKind": "textbook-summary",
+          "definitionSource": "使用者本次教材內容整理稿，非逐字教材原文",
+          "textbookSource": "成語大補帖、甲／乙本生字延伸",
+          "review": {
+            "status": "approved",
+            "label": "媽媽已核准本次24題清單",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-11-01",
+            "source": "G5 L3～L6內容驗收及線上綜合練習施工指令；漸入佳境採允許的終於修句"
+          }
+        }
+      ],
+      "canonicalId": "idiom-000104",
+      "sourceDocumentId": "g5-115-upper-final-page-1",
+      "sourceRecordId": "G5-115U-L06-02",
+      "sourceRowNumber": 2,
+      "sourcePrintedNumber": 2,
+      "sourceSection": "一般",
+      "sourceTermColor": "green",
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄗㄜˊ ㄨˊ ㄆㄤˊ ㄉㄞˋ",
+        "baseReading": "ㄗㄜˊ ㄨˊ ㄆㄤˊ ㄉㄞˋ",
+        "textbook": {
+          "reading": "ㄗㄜˊ ㄨˊ ㄆㄤˊ ㄉㄞˋ",
+          "sourceDocumentId": "g5-115-upper-final-page-1",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄗㄜˊ ㄨˊ ㄆㄤˊ ㄉㄞˋ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=37011&la=0&powerMode=0"
+        },
+        "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+        "candidateReading": "ㄗㄜˊ ㄨˊ ㄆㄤˊ ㄉㄞˋ",
+        "status": "verified-against-textbook-and-official"
+      },
+      "examples": [
+        {
+          "id": "g5-l6-02-example-01",
+          "text": "當班上發生緊急狀況時，身為班長的他＿＿＿＿，立刻協助老師維持秩序。",
+          "answerId": "g5-l6-02",
+          "answer": "責無旁貸",
+          "source": "使用者本次完整交付的媽媽已核准情境句",
+          "review": {
+            "status": "approved",
+            "label": "媽媽已核准本次24題清單",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-11-01",
+            "source": "G5 L3～L6內容驗收及線上綜合練習施工指令；漸入佳境採允許的終於修句"
+          },
+          "initialCheck": {
+            "status": "candidate-check-only",
+            "needsRevision": false,
+            "competingAnswers": [],
+            "note": "依本課六選項檢視，未見同等合理競爭答案；新擬題仍待人工驗收。"
+          },
+          "reviewHistory": [
+            {
+              "status": "approved",
+              "label": "媽媽已核准此情境句",
+              "confirmedBy": "媽媽",
+              "confirmedAt": "2026-11-01",
+              "source": "本次交接包明確提供L6責無旁貸核准句"
+            }
+          ]
+        },
+        {
+          "id": "g5-l6-02-final-v1",
+          "text": "身為值日生，我有整理教室的責任，不能推給其他同學，這是我＿＿＿＿的事。",
+          "answerId": "g5-l6-02",
+          "answer": "責無旁貸",
+          "source": "姐姐自編情境題，非教材原句",
+          "sourceRecordId": "G5-115U-L06-02",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 5,
+              "lessonCode": "L6"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [],
+            "excludedOptionIds": [],
+            "note": "同課逐句檢查；跨課可能多解者依既有引擎排除同回合選項。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g5-l6-03",
+      "term": "孤掌難鳴",
+      "definition": "比喻人孤立無助，不能成事。",
+      "academicYear": 115,
+      "grade": 5,
+      "lesson": "L6",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-1",
+      "textbookSource": "一般",
+      "textbookVolume": null,
+      "textbookSources": [
+        {
+          "textbookSource": "成語大補帖",
+          "textbookVolume": null,
+          "sourceLabel": "成語大補帖",
+          "definitionKind": "textbook-summary"
+        },
+        {
+          "textbookSource": "甲／乙本生字延伸",
+          "textbookVolume": null,
+          "sourceLabel": "甲／乙本生字延伸（未細分分冊）",
+          "definitionKind": "textbook-summary"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "媽媽本次G5 115上期末成語正式發布授權"
+      },
+      "reviewHistory": [
+        {
+          "status": "pending",
+          "label": "候選待人工確認",
+          "confirmedBy": null
+        }
+      ],
+      "textbookHistory": [
+        {
+          "textbookDefinition": "比喻人孤立無助，不能成事",
+          "definitionKind": "textbook-summary",
+          "definitionSource": "使用者本次教材內容整理稿，非逐字教材原文",
+          "textbookSource": "成語大補帖、甲／乙本生字延伸",
+          "review": {
+            "status": "approved",
+            "label": "媽媽已核准本次24題清單",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-11-01",
+            "source": "G5 L3～L6內容驗收及線上綜合練習施工指令；漸入佳境採允許的終於修句"
+          }
+        }
+      ],
+      "canonicalId": "idiom-000105",
+      "sourceDocumentId": "g5-115-upper-final-page-1",
+      "sourceRecordId": "G5-115U-L06-03",
+      "sourceRowNumber": 3,
+      "sourcePrintedNumber": 3,
+      "sourceSection": "一般",
+      "sourceTermColor": "green",
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄍㄨ ㄓㄤˇ ㄋㄢˊ ㄇㄧㄥˊ",
+        "baseReading": "ㄍㄨ ㄓㄤˇ ㄋㄢˊ ㄇㄧㄥˊ",
+        "textbook": {
+          "reading": "ㄍㄨ ㄓㄤˇ ㄋㄢˊ ㄇㄧㄥˊ",
+          "sourceDocumentId": "g5-115-upper-final-page-1",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄍㄨ ㄓㄤˇ ㄋㄢˊ ㄇㄧㄥˊ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=16659&la=0&powerMode=0"
+        },
+        "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+        "candidateReading": "ㄍㄨ ㄓㄤˇ ㄋㄢˊ ㄇㄧㄥˊ",
+        "status": "verified-against-textbook-and-official"
+      },
+      "examples": [
+        {
+          "id": "g5-l6-03-example-01",
+          "text": "這項活動需要大家合作，單靠班長一個人＿＿＿＿，很難把所有工作都完成。",
+          "answerId": "g5-l6-03",
+          "answer": "孤掌難鳴",
+          "source": "Codex依本次授權擬候選句，非教材原句",
+          "review": {
+            "status": "approved",
+            "label": "媽媽已核准本次24題清單",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-11-01",
+            "source": "G5 L3～L6內容驗收及線上綜合練習施工指令；漸入佳境採允許的終於修句"
+          },
+          "initialCheck": {
+            "status": "candidate-check-only",
+            "needsRevision": false,
+            "competingAnswers": [],
+            "note": "依本課六選項檢視，未見同等合理競爭答案；新擬題仍待人工驗收。"
+          },
+          "reviewHistory": [
+            {
+              "status": "pending",
+              "label": "候選待人工確認",
+              "confirmedBy": null
+            }
+          ]
+        },
+        {
+          "id": "g5-l6-03-final-v1",
+          "text": "只有班長願意動手布置會場，其他同學都不幫忙，他＿＿＿＿，只好再尋求協助。",
+          "answerId": "g5-l6-03",
+          "answer": "孤掌難鳴",
+          "source": "姐姐自編情境題，非教材原句",
+          "sourceRecordId": "G5-115U-L06-03",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 5,
+              "lessonCode": "L6"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [],
+            "excludedOptionIds": [],
+            "note": "同課逐句檢查；跨課可能多解者依既有引擎排除同回合選項。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g5-l6-04",
+      "term": "漸入佳境",
+      "definition": "比喻境況逐漸進展至美好的境界或興味漸濃。",
+      "academicYear": 115,
+      "grade": 5,
+      "lesson": "L6",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-1",
+      "textbookSource": "一般",
+      "textbookVolume": null,
+      "textbookSources": [
+        {
+          "textbookSource": "成語大補帖",
+          "textbookVolume": null,
+          "sourceLabel": "成語大補帖",
+          "definitionKind": "textbook-summary"
+        },
+        {
+          "textbookSource": "甲／乙本生字延伸",
+          "textbookVolume": null,
+          "sourceLabel": "甲／乙本生字延伸（未細分分冊）",
+          "definitionKind": "textbook-summary"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "媽媽本次G5 115上期末成語正式發布授權"
+      },
+      "reviewHistory": [
+        {
+          "status": "pending",
+          "label": "候選待人工確認",
+          "confirmedBy": null
+        }
+      ],
+      "textbookHistory": [
+        {
+          "textbookDefinition": "比喻境況逐漸進展至美好的境界或興味漸濃",
+          "definitionKind": "textbook-summary",
+          "definitionSource": "使用者本次教材內容整理稿，非逐字教材原文",
+          "textbookSource": "成語大補帖、甲／乙本生字延伸",
+          "review": {
+            "status": "approved",
+            "label": "媽媽已核准本次24題清單",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-11-01",
+            "source": "G5 L3～L6內容驗收及線上綜合練習施工指令；漸入佳境採允許的終於修句"
+          }
+        }
+      ],
+      "canonicalId": "idiom-000106",
+      "sourceDocumentId": "g5-115-upper-final-page-1",
+      "sourceRecordId": "G5-115U-L06-04",
+      "sourceRowNumber": 4,
+      "sourcePrintedNumber": 4,
+      "sourceSection": "一般",
+      "sourceTermColor": "green",
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄐㄧㄢˋ ㄖㄨˋ ㄐㄧㄚ ㄐㄧㄥˋ",
+        "baseReading": "ㄐㄧㄢˋ ㄖㄨˋ ㄐㄧㄚ ㄐㄧㄥˋ",
+        "textbook": {
+          "reading": "ㄐㄧㄢˋ ㄖㄨˋ ㄐㄧㄚ ㄐㄧㄥˋ",
+          "sourceDocumentId": "g5-115-upper-final-page-1",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄐㄧㄢˋ ㄖㄨˋ ㄐㄧㄚ ㄐㄧㄥˋ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=23072&la=0&powerMode=0"
+        },
+        "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+        "candidateReading": "ㄐㄧㄢˋ ㄖㄨˋ ㄐㄧㄚ ㄐㄧㄥˋ",
+        "status": "verified-against-textbook-and-official"
+      },
+      "examples": [
+        {
+          "id": "g5-l6-04-example-01",
+          "text": "剛開始練習書法時，他總是抓不到訣竅，後來越寫越順、越來越有興趣，終於＿＿＿＿。",
+          "answerId": "g5-l6-04",
+          "answer": "漸入佳境",
+          "source": "Codex依本次授權擬候選句，非教材原句",
+          "review": {
+            "status": "approved",
+            "label": "媽媽已核准本次24題清單",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-11-01",
+            "source": "G5 L3～L6內容驗收及線上綜合練習施工指令；漸入佳境採允許的終於修句"
+          },
+          "initialCheck": {
+            "status": "candidate-check-only",
+            "needsRevision": false,
+            "competingAnswers": [],
+            "note": "依本課六選項檢視，未見同等合理競爭答案；新擬題仍待人工驗收。"
+          },
+          "reviewHistory": [
+            {
+              "status": "pending",
+              "label": "候選待人工確認",
+              "confirmedBy": null
+            }
+          ]
+        },
+        {
+          "id": "g5-l6-04-final-v1",
+          "text": "剛學游泳時我很不自在，經過幾週練習，動作愈來愈順暢，也愈來愈享受，逐漸＿＿＿＿。",
+          "answerId": "g5-l6-04",
+          "answer": "漸入佳境",
+          "source": "姐姐自編情境題，非教材原句",
+          "sourceRecordId": "G5-115U-L06-04",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 5,
+              "lessonCode": "L6"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [
+              "心曠神怡"
+            ],
+            "excludedOptionIds": [
+              "idiom-000310"
+            ],
+            "note": "同課逐句檢查；跨課可能多解者依既有引擎排除同回合選項。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g5-l6-05",
+      "term": "上行下效",
+      "definition": "在上位的人怎麼做，下面的人就起而效法。",
+      "academicYear": 115,
+      "grade": 5,
+      "lesson": "L6",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-1",
+      "textbookSource": "一般",
+      "textbookVolume": null,
+      "textbookSources": [
+        {
+          "textbookSource": "成語大補帖",
+          "textbookVolume": null,
+          "sourceLabel": "成語大補帖",
+          "definitionKind": "textbook-summary"
+        },
+        {
+          "textbookSource": "甲／乙本生字延伸",
+          "textbookVolume": null,
+          "sourceLabel": "甲／乙本生字延伸（未細分分冊）",
+          "definitionKind": "textbook-summary"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "媽媽本次G5 115上期末成語正式發布授權"
+      },
+      "reviewHistory": [
+        {
+          "status": "pending",
+          "label": "候選待人工確認",
+          "confirmedBy": null
+        }
+      ],
+      "textbookHistory": [
+        {
+          "textbookDefinition": "在上位的人怎麼做，下面的人就跟著做",
+          "definitionKind": "textbook-summary",
+          "definitionSource": "使用者本次教材內容整理稿，非逐字教材原文",
+          "textbookSource": "成語大補帖、甲／乙本生字延伸",
+          "review": {
+            "status": "approved",
+            "label": "媽媽已核准本次24題清單",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-11-01",
+            "source": "G5 L3～L6內容驗收及線上綜合練習施工指令；漸入佳境採允許的終於修句"
+          }
+        }
+      ],
+      "canonicalId": "idiom-000107",
+      "sourceDocumentId": "g5-115-upper-final-page-1",
+      "sourceRecordId": "G5-115U-L06-05",
+      "sourceRowNumber": 5,
+      "sourcePrintedNumber": 5,
+      "sourceSection": "一般",
+      "sourceTermColor": "green",
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄕㄤˋ ㄒㄧㄥˊ ㄒㄧㄚˋ ㄒㄧㄠˋ",
+        "baseReading": "ㄕㄤˋ ㄒㄧㄥˊ ㄒㄧㄚˋ ㄒㄧㄠˋ",
+        "textbook": {
+          "reading": "ㄕㄤˋ ㄒㄧㄥˊ ㄒㄧㄚˋ ㄒㄧㄠˋ",
+          "sourceDocumentId": "g5-115-upper-final-page-1",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄕㄤˋ ㄒㄧㄥˊ ㄒㄧㄚˋ ㄒㄧㄠˋ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=34926&la=0&powerMode=0"
+        },
+        "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+        "candidateReading": "ㄕㄤˋ ㄒㄧㄥˊ ㄒㄧㄚˋ ㄒㄧㄠˋ",
+        "status": "verified-against-textbook-and-official"
+      },
+      "examples": [
+        {
+          "id": "g5-l6-05-example-01",
+          "text": "校長每天主動撿拾校園垃圾，老師和學生也跟著這樣做，形成＿＿＿＿的良好風氣。",
+          "answerId": "g5-l6-05",
+          "answer": "上行下效",
+          "source": "Codex依本次授權擬候選句，非教材原句",
+          "review": {
+            "status": "approved",
+            "label": "媽媽已核准本次24題清單",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-11-01",
+            "source": "G5 L3～L6內容驗收及線上綜合練習施工指令；漸入佳境採允許的終於修句"
+          },
+          "initialCheck": {
+            "status": "candidate-check-only",
+            "needsRevision": false,
+            "competingAnswers": [],
+            "note": "依本課六選項檢視，未見同等合理競爭答案；新擬題仍待人工驗收。"
+          },
+          "reviewHistory": [
+            {
+              "status": "pending",
+              "label": "候選待人工確認",
+              "confirmedBy": null
+            }
+          ]
+        },
+        {
+          "id": "g5-l6-05-final-v1",
+          "text": "園藝社社長每次都主動整理工具，其他社員也跟著照做，正是＿＿＿＿。",
+          "answerId": "g5-l6-05",
+          "answer": "上行下效",
+          "source": "姐姐自編情境題，非教材原句",
+          "sourceRecordId": "G5-115U-L06-05",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 5,
+              "lessonCode": "L6"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [],
+            "excludedOptionIds": [],
+            "note": "同課逐句檢查；跨課可能多解者依既有引擎排除同回合選項。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g5-l6-06",
+      "term": "以貌取人",
+      "definition": "以容貌儀表作為評斷或選取人才的標準。",
+      "academicYear": 115,
+      "grade": 5,
+      "lesson": "L6",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-1",
+      "textbookSource": "一般",
+      "textbookVolume": null,
+      "textbookSources": [
+        {
+          "textbookSource": "成語大補帖",
+          "textbookVolume": null,
+          "sourceLabel": "成語大補帖",
+          "definitionKind": "textbook-summary"
+        },
+        {
+          "textbookSource": "甲／乙本生字延伸",
+          "textbookVolume": null,
+          "sourceLabel": "甲／乙本生字延伸（未細分分冊）",
+          "definitionKind": "textbook-summary"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "媽媽本次G5 115上期末成語正式發布授權"
+      },
+      "reviewHistory": [
+        {
+          "status": "pending",
+          "label": "候選待人工確認",
+          "confirmedBy": null
+        }
+      ],
+      "textbookHistory": [
+        {
+          "textbookDefinition": "以容貌作為取人的標準",
+          "definitionKind": "textbook-summary",
+          "definitionSource": "使用者本次教材內容整理稿，非逐字教材原文",
+          "textbookSource": "成語大補帖、甲／乙本生字延伸",
+          "review": {
+            "status": "approved",
+            "label": "媽媽已核准本次24題清單",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-11-01",
+            "source": "G5 L3～L6內容驗收及線上綜合練習施工指令；漸入佳境採允許的終於修句"
+          }
+        }
+      ],
+      "canonicalId": "idiom-000108",
+      "sourceDocumentId": "g5-115-upper-final-page-1",
+      "sourceRecordId": "G5-115U-L06-06",
+      "sourceRowNumber": 6,
+      "sourcePrintedNumber": 6,
+      "sourceSection": "一般",
+      "sourceTermColor": "green",
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄧˇ ㄇㄠˋ ㄑㄩˇ ㄖㄣˊ",
+        "baseReading": "ㄧˇ ㄇㄠˋ ㄑㄩˇ ㄖㄣˊ",
+        "textbook": {
+          "reading": "ㄧˇ ㄇㄠˋ ㄑㄩˇ ㄖㄣˊ",
+          "sourceDocumentId": "g5-115-upper-final-page-1",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄧˇ ㄇㄠˋ ㄑㄩˇ ㄖㄣˊ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=40446&la=0&powerMode=0"
+        },
+        "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+        "candidateReading": "ㄧˇ ㄇㄠˋ ㄑㄩˇ ㄖㄣˊ",
+        "status": "verified-against-textbook-and-official"
+      },
+      "examples": [
+        {
+          "id": "g5-l6-06-example-01",
+          "text": "選拔隊長時，不能只看誰長得好看就決定人選，因為＿＿＿＿容易忽略一個人的能力和品德。",
+          "answerId": "g5-l6-06",
+          "answer": "以貌取人",
+          "source": "Codex依本次授權擬候選句，非教材原句",
+          "review": {
+            "status": "approved",
+            "label": "媽媽已核准本次24題清單",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-11-01",
+            "source": "G5 L3～L6內容驗收及線上綜合練習施工指令；漸入佳境採允許的終於修句"
+          },
+          "initialCheck": {
+            "status": "candidate-check-only",
+            "needsRevision": false,
+            "competingAnswers": [],
+            "note": "依本課六選項檢視，未見同等合理競爭答案；新擬題仍待人工驗收。"
+          },
+          "reviewHistory": [
+            {
+              "status": "pending",
+              "label": "候選待人工確認",
+              "confirmedBy": null
+            }
+          ]
+        },
+        {
+          "id": "g5-l6-06-final-v1",
+          "text": "挑選隊員應看能力和品格，不能只看外表是否出眾而＿＿＿＿。",
+          "answerId": "g5-l6-06",
+          "answer": "以貌取人",
+          "source": "姐姐自編情境題，非教材原句",
+          "sourceRecordId": "G5-115U-L06-06",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 5,
+              "lessonCode": "L6"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [],
+            "excludedOptionIds": [],
+            "note": "同課逐句檢查；跨課可能多解者依既有引擎排除同回合選項。"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -2268,6 +2268,348 @@
         "status": "pending",
         "note": "教材釋義保留於各課次；關聯詞未提供獨立釋義，不推定共用定義。"
       }
+    },
+    {
+      "idiomId": "idiom-000287",
+      "term": "莫逆之交",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000288",
+      "term": "同病相憐",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000289",
+      "term": "分庭抗禮",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000290",
+      "term": "絡繹不絕",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000291",
+      "term": "弱肉強食",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000292",
+      "term": "進退維谷",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000293",
+      "term": "戰戰兢兢",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000294",
+      "term": "赤手空拳",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000295",
+      "term": "對症下藥",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000296",
+      "term": "扶老攜幼",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000297",
+      "term": "一觸即發",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000298",
+      "term": "荒唐無稽",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000299",
+      "term": "乾柴烈火",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000300",
+      "term": "畢恭畢敬",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000301",
+      "term": "千真萬確",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000302",
+      "term": "閒言閒語",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000303",
+      "term": "訪古尋幽",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000304",
+      "term": "不眠不休",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000305",
+      "term": "欲罷不能",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000306",
+      "term": "朝三暮四",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000307",
+      "term": "掩耳盜鈴",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000308",
+      "term": "賓至如歸",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000309",
+      "term": "孤陋寡聞",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000310",
+      "term": "心曠神怡",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000311",
+      "term": "放浪形骸",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000312",
+      "term": "一見傾心",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000313",
+      "term": "營私舞弊",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000314",
+      "term": "推心置腹",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000315",
+      "term": "比翼雙飛",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000316",
+      "term": "驚濤駭浪",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000317",
+      "term": "傾國傾城",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000318",
+      "term": "步步為營",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000319",
+      "term": "一笑置之",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000320",
+      "term": "老馬識途",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000321",
+      "term": "捲土重來",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000322",
+      "term": "困獸猶鬥",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000323",
+      "term": "死心塌地",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
+    },
+    {
+      "idiomId": "idiom-000324",
+      "term": "另起爐灶",
+      "basicDefinition": null,
+      "basicDefinitionReview": {
+        "status": "pending",
+        "note": "本次僅核對G5教材釋義，不提升為跨年級共用釋義。"
+      }
     }
   ]
 }

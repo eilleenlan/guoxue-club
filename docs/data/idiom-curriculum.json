@@ -2962,6 +2962,17 @@
         "contentApproval": {
           "source": "G5 L3～L6內容驗收及線上綜合練習施工指令；漸入佳境採允許的終於修句",
           "questionCount": 6
+        },
+        "publicationApproval": {
+          "status": "approved",
+          "confirmedBy": "媽媽",
+          "confirmedAt": "2026-12-31",
+          "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+          "approvalScope": "layout-and-release",
+          "fullTextHumanReview": false,
+          "mobilePhysicalReview": false,
+          "additionalManualReview": "waived",
+          "source": "媽媽本次G5 115上期末成語正式發布授權"
         }
       },
       "lessonMetadata": {
@@ -2980,10 +2991,10 @@
           "academicYear": 115,
           "grade": 5,
           "lessonCode": "L6",
-          "textbookDefinition": "引用經書典籍等作為說話、作文的依據",
-          "definitionKind": "textbook-summary",
-          "definitionSource": "使用者本次教材內容整理稿，非逐字教材原文",
-          "textbookSource": "成語大補帖、甲／乙本生字延伸",
+          "textbookDefinition": "引用經書典籍等作為說話、作文的依據。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-1",
+          "textbookSource": "一般",
           "textbookVolume": null,
           "textbookSources": [
             {
@@ -3001,13 +3012,18 @@
           ],
           "review": {
             "status": "approved",
-            "label": "媽媽已核准本次24題清單",
             "confirmedBy": "媽媽",
-            "confirmedAt": "2026-11-01",
-            "source": "G5 L3～L6內容驗收及線上綜合練習施工指令；漸入佳境採允許的終於修句"
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
           },
           "questionIds": [
-            "question-000105"
+            "question-000105",
+            "question-000230"
           ],
           "reviewHistory": [
             {
@@ -3015,7 +3031,50 @@
               "label": "候選待人工確認",
               "confirmedBy": null
             }
-          ]
+          ],
+          "textbookHistory": [
+            {
+              "textbookDefinition": "引用經書典籍等作為說話、作文的依據",
+              "definitionKind": "textbook-summary",
+              "definitionSource": "使用者本次教材內容整理稿，非逐字教材原文",
+              "textbookSource": "成語大補帖、甲／乙本生字延伸",
+              "review": {
+                "status": "approved",
+                "label": "媽媽已核准本次24題清單",
+                "confirmedBy": "媽媽",
+                "confirmedAt": "2026-11-01",
+                "source": "G5 L3～L6內容驗收及線上綜合練習施工指令；漸入佳境採允許的終於修句"
+              }
+            }
+          ],
+          "canonicalId": "idiom-000103",
+          "sourceDocumentId": "g5-115-upper-final-page-1",
+          "sourceRecordId": "G5-115U-L06-01",
+          "sourceRowNumber": 1,
+          "sourcePrintedNumber": 1,
+          "sourceSection": "一般",
+          "sourceTermColor": "green",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄧㄣˇ ㄐㄧㄥ ㄐㄩˋ ㄉㄧㄢˇ",
+            "baseReading": "ㄧㄣˇ ㄐㄧㄥ ㄐㄩˋ ㄉㄧㄢˇ",
+            "textbook": {
+              "reading": "ㄧㄣˇ ㄐㄧㄥ ㄐㄩˋ ㄉㄧㄢˇ",
+              "sourceDocumentId": "g5-115-upper-final-page-1",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄧㄣˇ ㄐㄧㄥ ㄐㄩˋ ㄉㄧㄢˇ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=42121&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄧㄣˇ ㄐㄧㄥ ㄐㄩˋ ㄉㄧㄢˇ",
+            "status": "verified-against-textbook-and-official"
+          }
         },
         {
           "idiomId": "idiom-000104",
@@ -3023,10 +3082,10 @@
           "academicYear": 115,
           "grade": 5,
           "lessonCode": "L6",
-          "textbookDefinition": "自己應盡的責任，沒有理由推卸",
-          "definitionKind": "textbook-summary",
-          "definitionSource": "使用者本次教材內容整理稿，非逐字教材原文",
-          "textbookSource": "成語大補帖、甲／乙本生字延伸",
+          "textbookDefinition": "自己應盡的責任，沒有理由推卸。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-1",
+          "textbookSource": "一般",
           "textbookVolume": null,
           "textbookSources": [
             {
@@ -3044,13 +3103,18 @@
           ],
           "review": {
             "status": "approved",
-            "label": "媽媽已核准本次24題清單",
             "confirmedBy": "媽媽",
-            "confirmedAt": "2026-11-01",
-            "source": "G5 L3～L6內容驗收及線上綜合練習施工指令；漸入佳境採允許的終於修句"
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
           },
           "questionIds": [
-            "question-000106"
+            "question-000106",
+            "question-000231"
           ],
           "reviewHistory": [
             {
@@ -3058,7 +3122,50 @@
               "label": "候選待人工確認",
               "confirmedBy": null
             }
-          ]
+          ],
+          "textbookHistory": [
+            {
+              "textbookDefinition": "自己應盡的責任，沒有理由推卸",
+              "definitionKind": "textbook-summary",
+              "definitionSource": "使用者本次教材內容整理稿，非逐字教材原文",
+              "textbookSource": "成語大補帖、甲／乙本生字延伸",
+              "review": {
+                "status": "approved",
+                "label": "媽媽已核准本次24題清單",
+                "confirmedBy": "媽媽",
+                "confirmedAt": "2026-11-01",
+                "source": "G5 L3～L6內容驗收及線上綜合練習施工指令；漸入佳境採允許的終於修句"
+              }
+            }
+          ],
+          "canonicalId": "idiom-000104",
+          "sourceDocumentId": "g5-115-upper-final-page-1",
+          "sourceRecordId": "G5-115U-L06-02",
+          "sourceRowNumber": 2,
+          "sourcePrintedNumber": 2,
+          "sourceSection": "一般",
+          "sourceTermColor": "green",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄗㄜˊ ㄨˊ ㄆㄤˊ ㄉㄞˋ",
+            "baseReading": "ㄗㄜˊ ㄨˊ ㄆㄤˊ ㄉㄞˋ",
+            "textbook": {
+              "reading": "ㄗㄜˊ ㄨˊ ㄆㄤˊ ㄉㄞˋ",
+              "sourceDocumentId": "g5-115-upper-final-page-1",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄗㄜˊ ㄨˊ ㄆㄤˊ ㄉㄞˋ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=37011&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄗㄜˊ ㄨˊ ㄆㄤˊ ㄉㄞˋ",
+            "status": "verified-against-textbook-and-official"
+          }
         },
         {
           "idiomId": "idiom-000105",
@@ -3066,10 +3173,10 @@
           "academicYear": 115,
           "grade": 5,
           "lessonCode": "L6",
-          "textbookDefinition": "比喻人孤立無助，不能成事",
-          "definitionKind": "textbook-summary",
-          "definitionSource": "使用者本次教材內容整理稿，非逐字教材原文",
-          "textbookSource": "成語大補帖、甲／乙本生字延伸",
+          "textbookDefinition": "比喻人孤立無助，不能成事。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-1",
+          "textbookSource": "一般",
           "textbookVolume": null,
           "textbookSources": [
             {
@@ -3087,13 +3194,18 @@
           ],
           "review": {
             "status": "approved",
-            "label": "媽媽已核准本次24題清單",
             "confirmedBy": "媽媽",
-            "confirmedAt": "2026-11-01",
-            "source": "G5 L3～L6內容驗收及線上綜合練習施工指令；漸入佳境採允許的終於修句"
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
           },
           "questionIds": [
-            "question-000107"
+            "question-000107",
+            "question-000232"
           ],
           "reviewHistory": [
             {
@@ -3101,7 +3213,50 @@
               "label": "候選待人工確認",
               "confirmedBy": null
             }
-          ]
+          ],
+          "textbookHistory": [
+            {
+              "textbookDefinition": "比喻人孤立無助，不能成事",
+              "definitionKind": "textbook-summary",
+              "definitionSource": "使用者本次教材內容整理稿，非逐字教材原文",
+              "textbookSource": "成語大補帖、甲／乙本生字延伸",
+              "review": {
+                "status": "approved",
+                "label": "媽媽已核准本次24題清單",
+                "confirmedBy": "媽媽",
+                "confirmedAt": "2026-11-01",
+                "source": "G5 L3～L6內容驗收及線上綜合練習施工指令；漸入佳境採允許的終於修句"
+              }
+            }
+          ],
+          "canonicalId": "idiom-000105",
+          "sourceDocumentId": "g5-115-upper-final-page-1",
+          "sourceRecordId": "G5-115U-L06-03",
+          "sourceRowNumber": 3,
+          "sourcePrintedNumber": 3,
+          "sourceSection": "一般",
+          "sourceTermColor": "green",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄍㄨ ㄓㄤˇ ㄋㄢˊ ㄇㄧㄥˊ",
+            "baseReading": "ㄍㄨ ㄓㄤˇ ㄋㄢˊ ㄇㄧㄥˊ",
+            "textbook": {
+              "reading": "ㄍㄨ ㄓㄤˇ ㄋㄢˊ ㄇㄧㄥˊ",
+              "sourceDocumentId": "g5-115-upper-final-page-1",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄍㄨ ㄓㄤˇ ㄋㄢˊ ㄇㄧㄥˊ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=16659&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄍㄨ ㄓㄤˇ ㄋㄢˊ ㄇㄧㄥˊ",
+            "status": "verified-against-textbook-and-official"
+          }
         },
         {
           "idiomId": "idiom-000106",
@@ -3109,10 +3264,10 @@
           "academicYear": 115,
           "grade": 5,
           "lessonCode": "L6",
-          "textbookDefinition": "比喻境況逐漸進展至美好的境界或興味漸濃",
-          "definitionKind": "textbook-summary",
-          "definitionSource": "使用者本次教材內容整理稿，非逐字教材原文",
-          "textbookSource": "成語大補帖、甲／乙本生字延伸",
+          "textbookDefinition": "比喻境況逐漸進展至美好的境界或興味漸濃。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-1",
+          "textbookSource": "一般",
           "textbookVolume": null,
           "textbookSources": [
             {
@@ -3130,13 +3285,18 @@
           ],
           "review": {
             "status": "approved",
-            "label": "媽媽已核准本次24題清單",
             "confirmedBy": "媽媽",
-            "confirmedAt": "2026-11-01",
-            "source": "G5 L3～L6內容驗收及線上綜合練習施工指令；漸入佳境採允許的終於修句"
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
           },
           "questionIds": [
-            "question-000108"
+            "question-000108",
+            "question-000233"
           ],
           "reviewHistory": [
             {
@@ -3144,7 +3304,50 @@
               "label": "候選待人工確認",
               "confirmedBy": null
             }
-          ]
+          ],
+          "textbookHistory": [
+            {
+              "textbookDefinition": "比喻境況逐漸進展至美好的境界或興味漸濃",
+              "definitionKind": "textbook-summary",
+              "definitionSource": "使用者本次教材內容整理稿，非逐字教材原文",
+              "textbookSource": "成語大補帖、甲／乙本生字延伸",
+              "review": {
+                "status": "approved",
+                "label": "媽媽已核准本次24題清單",
+                "confirmedBy": "媽媽",
+                "confirmedAt": "2026-11-01",
+                "source": "G5 L3～L6內容驗收及線上綜合練習施工指令；漸入佳境採允許的終於修句"
+              }
+            }
+          ],
+          "canonicalId": "idiom-000106",
+          "sourceDocumentId": "g5-115-upper-final-page-1",
+          "sourceRecordId": "G5-115U-L06-04",
+          "sourceRowNumber": 4,
+          "sourcePrintedNumber": 4,
+          "sourceSection": "一般",
+          "sourceTermColor": "green",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄐㄧㄢˋ ㄖㄨˋ ㄐㄧㄚ ㄐㄧㄥˋ",
+            "baseReading": "ㄐㄧㄢˋ ㄖㄨˋ ㄐㄧㄚ ㄐㄧㄥˋ",
+            "textbook": {
+              "reading": "ㄐㄧㄢˋ ㄖㄨˋ ㄐㄧㄚ ㄐㄧㄥˋ",
+              "sourceDocumentId": "g5-115-upper-final-page-1",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄐㄧㄢˋ ㄖㄨˋ ㄐㄧㄚ ㄐㄧㄥˋ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=23072&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄐㄧㄢˋ ㄖㄨˋ ㄐㄧㄚ ㄐㄧㄥˋ",
+            "status": "verified-against-textbook-and-official"
+          }
         },
         {
           "idiomId": "idiom-000107",
@@ -3152,10 +3355,10 @@
           "academicYear": 115,
           "grade": 5,
           "lessonCode": "L6",
-          "textbookDefinition": "在上位的人怎麼做，下面的人就跟著做",
-          "definitionKind": "textbook-summary",
-          "definitionSource": "使用者本次教材內容整理稿，非逐字教材原文",
-          "textbookSource": "成語大補帖、甲／乙本生字延伸",
+          "textbookDefinition": "在上位的人怎麼做，下面的人就起而效法。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-1",
+          "textbookSource": "一般",
           "textbookVolume": null,
           "textbookSources": [
             {
@@ -3173,13 +3376,18 @@
           ],
           "review": {
             "status": "approved",
-            "label": "媽媽已核准本次24題清單",
             "confirmedBy": "媽媽",
-            "confirmedAt": "2026-11-01",
-            "source": "G5 L3～L6內容驗收及線上綜合練習施工指令；漸入佳境採允許的終於修句"
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
           },
           "questionIds": [
-            "question-000109"
+            "question-000109",
+            "question-000234"
           ],
           "reviewHistory": [
             {
@@ -3187,7 +3395,50 @@
               "label": "候選待人工確認",
               "confirmedBy": null
             }
-          ]
+          ],
+          "textbookHistory": [
+            {
+              "textbookDefinition": "在上位的人怎麼做，下面的人就跟著做",
+              "definitionKind": "textbook-summary",
+              "definitionSource": "使用者本次教材內容整理稿，非逐字教材原文",
+              "textbookSource": "成語大補帖、甲／乙本生字延伸",
+              "review": {
+                "status": "approved",
+                "label": "媽媽已核准本次24題清單",
+                "confirmedBy": "媽媽",
+                "confirmedAt": "2026-11-01",
+                "source": "G5 L3～L6內容驗收及線上綜合練習施工指令；漸入佳境採允許的終於修句"
+              }
+            }
+          ],
+          "canonicalId": "idiom-000107",
+          "sourceDocumentId": "g5-115-upper-final-page-1",
+          "sourceRecordId": "G5-115U-L06-05",
+          "sourceRowNumber": 5,
+          "sourcePrintedNumber": 5,
+          "sourceSection": "一般",
+          "sourceTermColor": "green",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄕㄤˋ ㄒㄧㄥˊ ㄒㄧㄚˋ ㄒㄧㄠˋ",
+            "baseReading": "ㄕㄤˋ ㄒㄧㄥˊ ㄒㄧㄚˋ ㄒㄧㄠˋ",
+            "textbook": {
+              "reading": "ㄕㄤˋ ㄒㄧㄥˊ ㄒㄧㄚˋ ㄒㄧㄠˋ",
+              "sourceDocumentId": "g5-115-upper-final-page-1",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄕㄤˋ ㄒㄧㄥˊ ㄒㄧㄚˋ ㄒㄧㄠˋ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=34926&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄕㄤˋ ㄒㄧㄥˊ ㄒㄧㄚˋ ㄒㄧㄠˋ",
+            "status": "verified-against-textbook-and-official"
+          }
         },
         {
           "idiomId": "idiom-000108",
@@ -3195,10 +3446,10 @@
           "academicYear": 115,
           "grade": 5,
           "lessonCode": "L6",
-          "textbookDefinition": "以容貌作為取人的標準",
-          "definitionKind": "textbook-summary",
-          "definitionSource": "使用者本次教材內容整理稿，非逐字教材原文",
-          "textbookSource": "成語大補帖、甲／乙本生字延伸",
+          "textbookDefinition": "以容貌儀表作為評斷或選取人才的標準。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-1",
+          "textbookSource": "一般",
           "textbookVolume": null,
           "textbookSources": [
             {
@@ -3216,13 +3467,18 @@
           ],
           "review": {
             "status": "approved",
-            "label": "媽媽已核准本次24題清單",
             "confirmedBy": "媽媽",
-            "confirmedAt": "2026-11-01",
-            "source": "G5 L3～L6內容驗收及線上綜合練習施工指令；漸入佳境採允許的終於修句"
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
           },
           "questionIds": [
-            "question-000110"
+            "question-000110",
+            "question-000235"
           ],
           "reviewHistory": [
             {
@@ -3230,7 +3486,50 @@
               "label": "候選待人工確認",
               "confirmedBy": null
             }
-          ]
+          ],
+          "textbookHistory": [
+            {
+              "textbookDefinition": "以容貌作為取人的標準",
+              "definitionKind": "textbook-summary",
+              "definitionSource": "使用者本次教材內容整理稿，非逐字教材原文",
+              "textbookSource": "成語大補帖、甲／乙本生字延伸",
+              "review": {
+                "status": "approved",
+                "label": "媽媽已核准本次24題清單",
+                "confirmedBy": "媽媽",
+                "confirmedAt": "2026-11-01",
+                "source": "G5 L3～L6內容驗收及線上綜合練習施工指令；漸入佳境採允許的終於修句"
+              }
+            }
+          ],
+          "canonicalId": "idiom-000108",
+          "sourceDocumentId": "g5-115-upper-final-page-1",
+          "sourceRecordId": "G5-115U-L06-06",
+          "sourceRowNumber": 6,
+          "sourcePrintedNumber": 6,
+          "sourceSection": "一般",
+          "sourceTermColor": "green",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄧˇ ㄇㄠˋ ㄑㄩˇ ㄖㄣˊ",
+            "baseReading": "ㄧˇ ㄇㄠˋ ㄑㄩˇ ㄖㄣˊ",
+            "textbook": {
+              "reading": "ㄧˇ ㄇㄠˋ ㄑㄩˇ ㄖㄣˊ",
+              "sourceDocumentId": "g5-115-upper-final-page-1",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄧˇ ㄇㄠˋ ㄑㄩˇ ㄖㄣˊ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=40446&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄧˇ ㄇㄠˋ ㄑㄩˇ ㄖㄣˊ",
+            "status": "verified-against-textbook-and-official"
+          }
         }
       ]
     },
@@ -7714,6 +8013,2498 @@
         "additionalManualReview": "waived",
         "source": "本次正式發布施工單"
       }
+    },
+    {
+      "academicYear": 115,
+      "grade": 5,
+      "lessonCode": "L7",
+      "legacyBankPath": "./data/idioms-g5-l7.json",
+      "bankMetadata": {
+        "schemaVersion": 1,
+        "kind": "idiom-gap-fill",
+        "status": "approved",
+        "sourceDescription": "媽媽本次G5 115上期末四張教材原圖；AI終核、本機驗收候選",
+        "publicationApproval": {
+          "status": "approved",
+          "confirmedBy": "媽媽",
+          "confirmedAt": "2026-12-31",
+          "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+          "approvalScope": "layout-and-release",
+          "fullTextHumanReview": false,
+          "mobilePhysicalReview": false,
+          "additionalManualReview": "waived",
+          "source": "媽媽本次G5 115上期末成語正式發布授權"
+        }
+      },
+      "lessonMetadata": {
+        "questionCount": 4,
+        "optionCount": 6,
+        "textbook": {
+          "publisher": "康軒",
+          "volume": null,
+          "label": "115學年度G5學校成語教材"
+        }
+      },
+      "entries": [
+        {
+          "idiomId": "idiom-000287",
+          "legacyEntryId": "g5-l7-01",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L7",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000236"
+          ],
+          "canonicalId": "idiom-000287",
+          "textbookDefinition": "指心意相投的朋友。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-1",
+          "textbookSource": "一般",
+          "textbookVolume": null,
+          "sourceDocumentId": "g5-115-upper-final-page-1",
+          "sourceRecordId": "G5-115U-L07-01",
+          "sourceRowNumber": 1,
+          "sourcePrintedNumber": 1,
+          "sourceSection": "一般",
+          "sourceTermColor": "green",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄇㄛˋ ㄋㄧˋ ㄓ ㄐㄧㄠ",
+            "baseReading": "ㄇㄛˋ ㄋㄧˋ ㄓ ㄐㄧㄠ",
+            "textbook": {
+              "reading": "ㄇㄛˋ ㄋㄧˋ ㄓ ㄐㄧㄠ",
+              "sourceDocumentId": "g5-115-upper-final-page-1",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄇㄛˋ ㄋㄧˋ ㄓ ㄐㄧㄠ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=3730&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄇㄛˋ ㄋㄧˋ ㄓ ㄐㄧㄠ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000055",
+          "legacyEntryId": "g5-l7-02",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L7",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000237"
+          ],
+          "canonicalId": "idiom-000055",
+          "textbookDefinition": "比喻很有把握。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-1",
+          "textbookSource": "一般",
+          "textbookVolume": null,
+          "sourceDocumentId": "g5-115-upper-final-page-1",
+          "sourceRecordId": "G5-115U-L07-02",
+          "sourceRowNumber": 2,
+          "sourcePrintedNumber": 2,
+          "sourceSection": "一般",
+          "sourceTermColor": "green",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄕˊ ㄋㄚˊ ㄐㄧㄡˇ ㄨㄣˇ",
+            "baseReading": "ㄕˊ ㄋㄚˊ ㄐㄧㄡˇ ㄨㄣˇ",
+            "textbook": {
+              "reading": "ㄕˊ ㄋㄚˊ ㄐㄧㄡˇ ㄨㄣˇ",
+              "sourceDocumentId": "g5-115-upper-final-page-1",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄕˊ ㄋㄚˊ ㄐㄧㄡˇ ㄨㄣˇ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=33268&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄕˊ ㄋㄚˊ ㄐㄧㄡˇ ㄨㄣˇ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000288",
+          "legacyEntryId": "g5-l7-03",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L7",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000238"
+          ],
+          "canonicalId": "idiom-000288",
+          "textbookDefinition": "有同樣不幸遭遇的人互相同情。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-1",
+          "textbookSource": "一般",
+          "textbookVolume": null,
+          "sourceDocumentId": "g5-115-upper-final-page-1",
+          "sourceRecordId": "G5-115U-L07-03",
+          "sourceRowNumber": 3,
+          "sourcePrintedNumber": 3,
+          "sourceSection": "一般",
+          "sourceTermColor": "green",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄊㄨㄥˊ ㄅㄧㄥˋ ㄒㄧㄤ ㄌㄧㄢˊ",
+            "baseReading": "ㄊㄨㄥˊ ㄅㄧㄥˋ ㄒㄧㄤ ㄌㄧㄢˊ",
+            "textbook": {
+              "reading": "ㄊㄨㄥˊ ㄅㄧㄥˋ ㄒㄧㄤ ㄌㄧㄢˊ",
+              "sourceDocumentId": "g5-115-upper-final-page-1",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄊㄨㄥˊ ㄅㄧㄥˋ ㄒㄧㄤ ㄌㄧㄢˊ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=11949&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄊㄨㄥˊ ㄅㄧㄥˋ ㄒㄧㄤ ㄌㄧㄢˊ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000289",
+          "legacyEntryId": "g5-l7-04",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L7",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000239"
+          ],
+          "canonicalId": "idiom-000289",
+          "textbookDefinition": "指分處庭中，相對設禮，以平等的禮節相見。\n比喻地位相當。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-1",
+          "textbookSource": "一般",
+          "textbookVolume": null,
+          "sourceDocumentId": "g5-115-upper-final-page-1",
+          "sourceRecordId": "G5-115U-L07-04",
+          "sourceRowNumber": 4,
+          "sourcePrintedNumber": 4,
+          "sourceSection": "一般",
+          "sourceTermColor": "green",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄈㄣ ㄊㄧㄥˊ ㄎㄤˋ ㄌㄧˇ",
+            "baseReading": "ㄈㄣ ㄊㄧㄥˊ ㄎㄤˋ ㄌㄧˇ",
+            "textbook": {
+              "reading": "ㄈㄣ ㄊㄧㄥˊ ㄎㄤˋ ㄌㄧˇ",
+              "sourceDocumentId": "g5-115-upper-final-page-1",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "重編國語辭典修訂本",
+              "reading": "ㄈㄣ ㄊㄧㄥˊ ㄎㄤˋ ㄌㄧˇ",
+              "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=35523&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄈㄣ ㄊㄧㄥˊ ㄎㄤˋ ㄌㄧˇ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000290",
+          "legacyEntryId": "g5-l7-05",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L7",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000240"
+          ],
+          "canonicalId": "idiom-000290",
+          "textbookDefinition": "形容連續不斷的樣子。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-1",
+          "textbookSource": "一般",
+          "textbookVolume": null,
+          "sourceDocumentId": "g5-115-upper-final-page-1",
+          "sourceRecordId": "G5-115U-L07-05",
+          "sourceRowNumber": 5,
+          "sourcePrintedNumber": 5,
+          "sourceSection": "一般",
+          "sourceTermColor": "green",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄌㄨㄛˋ ㄧˋ ㄅㄨˋ ㄐㄩㄝˊ",
+            "baseReading": "ㄌㄨㄛˋ ㄧˋ ㄅㄨˋ ㄐㄩㄝˊ",
+            "textbook": {
+              "reading": "ㄌㄨㄛˋ ㄧˋ ㄅㄨˋ ㄐㄩㄝˊ",
+              "sourceDocumentId": "g5-115-upper-final-page-1",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄌㄨㄛˋ ㄧˋ ㄅㄨˋ ㄐㄩㄝˊ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=15452&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄌㄨㄛˋ ㄧˋ ㄅㄨˋ ㄐㄩㄝˊ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000291",
+          "legacyEntryId": "g5-l7-06",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L7",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000241"
+          ],
+          "canonicalId": "idiom-000291",
+          "textbookDefinition": "本指動物中弱者被強者吞食，用來比喻強者欺凌、吞併弱者。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-1",
+          "textbookSource": "一般",
+          "textbookVolume": null,
+          "sourceDocumentId": "g5-115-upper-final-page-1",
+          "sourceRecordId": "G5-115U-L07-06",
+          "sourceRowNumber": 6,
+          "sourcePrintedNumber": 6,
+          "sourceSection": "一般",
+          "sourceTermColor": "green",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄖㄨㄛˋ ㄖㄡˋ ㄑㄧㄤˊ ㄕˊ",
+            "baseReading": "ㄖㄨㄛˋ ㄖㄡˋ ㄑㄧㄤˊ ㄕˊ",
+            "textbook": {
+              "reading": "ㄖㄨㄛˋ ㄖㄡˋ ㄑㄧㄤˊ ㄕˊ",
+              "sourceDocumentId": "g5-115-upper-final-page-1",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄖㄨㄛˋ ㄖㄡˋ ㄑㄧㄤˊ ㄕˊ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=36490&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄖㄨㄛˋ ㄖㄡˋ ㄑㄧㄤˊ ㄕˊ",
+            "status": "verified-against-textbook-and-official"
+          }
+        }
+      ]
+    },
+    {
+      "academicYear": 115,
+      "grade": 5,
+      "lessonCode": "L9",
+      "legacyBankPath": "./data/idioms-g5-l9.json",
+      "bankMetadata": {
+        "schemaVersion": 1,
+        "kind": "idiom-gap-fill",
+        "status": "approved",
+        "sourceDescription": "媽媽本次G5 115上期末四張教材原圖；AI終核、本機驗收候選",
+        "publicationApproval": {
+          "status": "approved",
+          "confirmedBy": "媽媽",
+          "confirmedAt": "2026-12-31",
+          "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+          "approvalScope": "layout-and-release",
+          "fullTextHumanReview": false,
+          "mobilePhysicalReview": false,
+          "additionalManualReview": "waived",
+          "source": "媽媽本次G5 115上期末成語正式發布授權"
+        }
+      },
+      "lessonMetadata": {
+        "questionCount": 4,
+        "optionCount": 6,
+        "textbook": {
+          "publisher": "康軒",
+          "volume": null,
+          "label": "115學年度G5學校成語教材"
+        }
+      },
+      "entries": [
+        {
+          "idiomId": "idiom-000292",
+          "legacyEntryId": "g5-l9-01",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L9",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000242"
+          ],
+          "canonicalId": "idiom-000292",
+          "textbookDefinition": "形容前進後退都無路可走的困窘處境。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-1",
+          "textbookSource": "一般",
+          "textbookVolume": null,
+          "sourceDocumentId": "g5-115-upper-final-page-1",
+          "sourceRecordId": "G5-115U-L09-01",
+          "sourceRowNumber": 1,
+          "sourcePrintedNumber": 1,
+          "sourceSection": "一般",
+          "sourceTermColor": "green",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄐㄧㄣˋ ㄊㄨㄟˋ ㄨㄟˊ ㄍㄨˇ",
+            "baseReading": "ㄐㄧㄣˋ ㄊㄨㄟˋ ㄨㄟˊ ㄍㄨˇ",
+            "textbook": {
+              "reading": "ㄐㄧㄣˋ ㄊㄨㄟˋ ㄨㄟˊ ㄍㄨˇ",
+              "sourceDocumentId": "g5-115-upper-final-page-1",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄐㄧㄣˋ ㄊㄨㄟˋ ㄨㄟˊ ㄍㄨˇ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=23333&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄐㄧㄣˋ ㄊㄨㄟˋ ㄨㄟˊ ㄍㄨˇ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000293",
+          "legacyEntryId": "g5-l9-02",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L9",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000243"
+          ],
+          "canonicalId": "idiom-000293",
+          "textbookDefinition": "形容戒慎恐懼的樣子。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-1",
+          "textbookSource": "一般",
+          "textbookVolume": null,
+          "sourceDocumentId": "g5-115-upper-final-page-1",
+          "sourceRecordId": "G5-115U-L09-02",
+          "sourceRowNumber": 2,
+          "sourcePrintedNumber": 2,
+          "sourceSection": "一般",
+          "sourceTermColor": "green",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄓㄢˋ ㄓㄢˋ ㄐㄧㄥ ㄐㄧㄥ",
+            "baseReading": "ㄓㄢˋ ㄓㄢˋ ㄐㄧㄥ ㄐㄧㄥ",
+            "textbook": {
+              "reading": "ㄓㄢˋ ㄓㄢˋ ㄐㄧㄥ ㄐㄧㄥ",
+              "sourceDocumentId": "g5-115-upper-final-page-1",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄓㄢˋ ㄓㄢˋ ㄐㄧㄥ ㄐㄧㄥ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=29908&la=0&powerMode=1"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄓㄢˋ ㄓㄢˋ ㄐㄧㄥ ㄐㄧㄥ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000294",
+          "legacyEntryId": "g5-l9-03",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L9",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000244"
+          ],
+          "canonicalId": "idiom-000294",
+          "textbookDefinition": "A)指手中空無一物。\nB)形容沒有一點憑藉。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-1",
+          "textbookSource": "一般",
+          "textbookVolume": null,
+          "sourceDocumentId": "g5-115-upper-final-page-1",
+          "sourceRecordId": "G5-115U-L09-03",
+          "sourceRowNumber": 3,
+          "sourcePrintedNumber": 3,
+          "sourceSection": "一般",
+          "sourceTermColor": "green",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄔˋ ㄕㄡˇ ㄎㄨㄥ ㄑㄩㄢˊ",
+            "baseReading": "ㄔˋ ㄕㄡˇ ㄎㄨㄥ ㄑㄩㄢˊ",
+            "textbook": {
+              "reading": "ㄔˋ ㄕㄡˇ ㄎㄨㄥ ㄑㄩㄢˊ",
+              "sourceDocumentId": "g5-115-upper-final-page-1",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄔˋ ㄕㄡˇ ㄎㄨㄥ ㄑㄩㄢˊ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=31494&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄔˋ ㄕㄡˇ ㄎㄨㄥ ㄑㄩㄢˊ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000295",
+          "legacyEntryId": "g5-l9-04",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L9",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000245"
+          ],
+          "canonicalId": "idiom-000295",
+          "textbookDefinition": "A)針對病症開方用藥。\nB)比喻針對癥結所在，做有效的處理。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-1",
+          "textbookSource": "一般",
+          "textbookVolume": null,
+          "sourceDocumentId": "g5-115-upper-final-page-1",
+          "sourceRecordId": "G5-115U-L09-04",
+          "sourceRowNumber": 4,
+          "sourcePrintedNumber": 4,
+          "sourceSection": "一般",
+          "sourceTermColor": "green",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄉㄨㄟˋ ㄓㄥˋ ㄒㄧㄚˋ ㄧㄠˋ",
+            "baseReading": "ㄉㄨㄟˋ ㄓㄥˋ ㄒㄧㄚˋ ㄧㄠˋ",
+            "textbook": {
+              "reading": "ㄉㄨㄟˋ ㄓㄥˋ ㄒㄧㄚˋ ㄧㄠˋ",
+              "sourceDocumentId": "g5-115-upper-final-page-1",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄉㄨㄟˋ ㄓㄥˋ ㄒㄧㄚˋ ㄧㄠˋ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=9549&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄉㄨㄟˋ ㄓㄥˋ ㄒㄧㄚˋ ㄧㄠˋ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000296",
+          "legacyEntryId": "g5-l9-05",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L9",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000246"
+          ],
+          "canonicalId": "idiom-000296",
+          "textbookDefinition": "扶著老人，牽著小孩。指男女老幼全體出動的情況。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-1",
+          "textbookSource": "一般",
+          "textbookVolume": null,
+          "sourceDocumentId": "g5-115-upper-final-page-1",
+          "sourceRecordId": "G5-115U-L09-05",
+          "sourceRowNumber": 5,
+          "sourcePrintedNumber": 5,
+          "sourceSection": "一般",
+          "sourceTermColor": "green",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄈㄨˊ ㄌㄠˇ ㄒㄧ ㄧㄡˋ",
+            "baseReading": "ㄈㄨˊ ㄌㄠˇ ㄒㄧ ㄧㄡˋ",
+            "textbook": {
+              "reading": "ㄈㄨˊ ㄌㄠˇ ㄒㄧ ㄧㄡˋ",
+              "sourceDocumentId": "g5-115-upper-final-page-1",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "重編國語辭典修訂本",
+              "reading": "ㄈㄨˊ ㄌㄠˇ ㄒㄧ ㄧㄡˋ",
+              "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=37901&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄈㄨˊ ㄌㄠˇ ㄒㄧㄝˊ ㄧㄡˋ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000297",
+          "legacyEntryId": "g5-l9-06",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L9",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000247"
+          ],
+          "canonicalId": "idiom-000297",
+          "textbookDefinition": "一經觸動就立即有所感發或反應。\n比喻很緊張的情勢或很危險的時刻。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-1",
+          "textbookSource": "一般",
+          "textbookVolume": null,
+          "sourceDocumentId": "g5-115-upper-final-page-1",
+          "sourceRecordId": "G5-115U-L09-06",
+          "sourceRowNumber": 6,
+          "sourcePrintedNumber": 6,
+          "sourceSection": "一般",
+          "sourceTermColor": "green",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄧˊ ㄔㄨˋ ㄐㄧˊ ㄈㄚ",
+            "baseReading": "ㄧ ㄔㄨˋ ㄐㄧˊ ㄈㄚ",
+            "textbook": {
+              "reading": "ㄧˊ ㄔㄨˋ ㄐㄧˊ ㄈㄚ",
+              "sourceDocumentId": "g5-115-upper-final-page-1",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄧ ㄔㄨˋ ㄐㄧˊ ㄈㄚ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=40174&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄧ ㄔㄨˋ ㄐㄧˊ ㄈㄚ",
+            "status": "verified-against-textbook-and-official"
+          }
+        }
+      ]
+    },
+    {
+      "academicYear": 115,
+      "grade": 5,
+      "lessonCode": "L10",
+      "legacyBankPath": "./data/idioms-g5-l10.json",
+      "bankMetadata": {
+        "schemaVersion": 1,
+        "kind": "idiom-gap-fill",
+        "status": "approved",
+        "sourceDescription": "媽媽本次G5 115上期末四張教材原圖；AI終核、本機驗收候選",
+        "publicationApproval": {
+          "status": "approved",
+          "confirmedBy": "媽媽",
+          "confirmedAt": "2026-12-31",
+          "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+          "approvalScope": "layout-and-release",
+          "fullTextHumanReview": false,
+          "mobilePhysicalReview": false,
+          "additionalManualReview": "waived",
+          "source": "媽媽本次G5 115上期末成語正式發布授權"
+        }
+      },
+      "lessonMetadata": {
+        "questionCount": 12,
+        "optionCount": 14,
+        "textbook": {
+          "publisher": "康軒",
+          "volume": null,
+          "label": "115學年度G5學校成語教材"
+        }
+      },
+      "entries": [
+        {
+          "idiomId": "idiom-000298",
+          "legacyEntryId": "g5-l10-01",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L10",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000248"
+          ],
+          "canonicalId": "idiom-000298",
+          "textbookDefinition": "（誇大而毫無根據。）",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-2",
+          "textbookSource": "大補帖",
+          "textbookVolume": null,
+          "sourceDocumentId": "g5-115-upper-final-page-2",
+          "sourceRecordId": "G5-115U-L10-01",
+          "sourceRowNumber": 1,
+          "sourcePrintedNumber": 1,
+          "sourceSection": "大補帖",
+          "sourceTermColor": "blue",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄏㄨㄤ ㄊㄤˊ ㄨˊ ㄐㄧ",
+            "baseReading": "ㄏㄨㄤ ㄊㄤˊ ㄨˊ ㄐㄧ",
+            "textbook": {
+              "reading": "ㄏㄨㄤ ㄊㄤˊ ㄨˊ ㄐㄧ",
+              "sourceDocumentId": "g5-115-upper-final-page-2",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "重編國語辭典修訂本",
+              "reading": "ㄏㄨㄤ ㄊㄤˊ ㄨˊ ㄐㄧ",
+              "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=86213"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄏㄨㄤ ㄊㄤˊ ㄨˊ ㄐㄧ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000245",
+          "legacyEntryId": "g5-l10-02",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L10",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000249"
+          ],
+          "canonicalId": "idiom-000245",
+          "textbookDefinition": "（形容有過錯卻安然不以為恥。）",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-2",
+          "textbookSource": "大補帖",
+          "textbookVolume": null,
+          "sourceDocumentId": "g5-115-upper-final-page-2",
+          "sourceRecordId": "G5-115U-L10-02",
+          "sourceRowNumber": 2,
+          "sourcePrintedNumber": 2,
+          "sourceSection": "大補帖",
+          "sourceTermColor": "blue",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄊㄧㄢˊ ㄅㄨˋ ㄓ ㄔˇ",
+            "baseReading": "ㄊㄧㄢˊ ㄅㄨˋ ㄓ ㄔˇ",
+            "textbook": {
+              "reading": "ㄊㄧㄢˊ ㄅㄨˋ ㄓ ㄔˇ",
+              "sourceDocumentId": "g5-115-upper-final-page-2",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄊㄧㄢˊ ㄅㄨˋ ㄓ ㄔˇ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=11265&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄊㄧㄢˊ ㄅㄨˋ ㄓ ㄔˇ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000299",
+          "legacyEntryId": "g5-l10-03",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L10",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000250"
+          ],
+          "canonicalId": "idiom-000299",
+          "textbookDefinition": "（本指乾燥的柴薪遇到熾烈的火焰，易使火勢旺盛。）",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-2",
+          "textbookSource": "大補帖",
+          "textbookVolume": null,
+          "sourceDocumentId": "g5-115-upper-final-page-2",
+          "sourceRecordId": "G5-115U-L10-03",
+          "sourceRowNumber": 3,
+          "sourcePrintedNumber": 3,
+          "sourceSection": "大補帖",
+          "sourceTermColor": "blue",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄍㄢ ㄔㄞˊ ㄌㄧㄝˋ ㄏㄨㄛˇ",
+            "baseReading": "ㄍㄢ ㄔㄞˊ ㄌㄧㄝˋ ㄏㄨㄛˇ",
+            "textbook": {
+              "reading": "ㄍㄢ ㄔㄞˊ ㄌㄧㄝˋ ㄏㄨㄛˇ",
+              "sourceDocumentId": "g5-115-upper-final-page-2",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄍㄢ ㄔㄞˊ ㄌㄧㄝˋ ㄏㄨㄛˇ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=16371&la=0&powerMode=1"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄍㄢ ㄔㄞˊ ㄌㄧㄝˋ ㄏㄨㄛˇ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000300",
+          "legacyEntryId": "g5-l10-04",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L10",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000251"
+          ],
+          "canonicalId": "idiom-000300",
+          "textbookDefinition": "（極為恭敬。）",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-2",
+          "textbookSource": "大補帖",
+          "textbookVolume": null,
+          "sourceDocumentId": "g5-115-upper-final-page-2",
+          "sourceRecordId": "G5-115U-L10-04",
+          "sourceRowNumber": 4,
+          "sourcePrintedNumber": 4,
+          "sourceSection": "大補帖",
+          "sourceTermColor": "blue",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄅㄧˋ ㄍㄨㄥ ㄅㄧˋ ㄐㄧㄥˋ",
+            "baseReading": "ㄅㄧˋ ㄍㄨㄥ ㄅㄧˋ ㄐㄧㄥˋ",
+            "textbook": {
+              "reading": "ㄅㄧˋ ㄍㄨㄥ ㄅㄧˋ ㄐㄧㄥˋ",
+              "sourceDocumentId": "g5-115-upper-final-page-2",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄅㄧˋ ㄍㄨㄥ ㄅㄧˋ ㄐㄧㄥˋ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=1360&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄅㄧˋ ㄍㄨㄥ ㄅㄧˋ ㄐㄧㄥˋ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000301",
+          "legacyEntryId": "g5-l10-05",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L10",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000252"
+          ],
+          "canonicalId": "idiom-000301",
+          "textbookDefinition": "（非常確實。）",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-2",
+          "textbookSource": "大補帖",
+          "textbookVolume": null,
+          "sourceDocumentId": "g5-115-upper-final-page-2",
+          "sourceRecordId": "G5-115U-L10-05",
+          "sourceRowNumber": 5,
+          "sourcePrintedNumber": 5,
+          "sourceSection": "大補帖",
+          "sourceTermColor": "blue",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄑㄧㄢ ㄓㄣ ㄨㄢˋ ㄑㄩㄝˋ",
+            "baseReading": "ㄑㄧㄢ ㄓㄣ ㄨㄢˋ ㄑㄩㄝˋ",
+            "textbook": {
+              "reading": "ㄑㄧㄢ ㄓㄣ ㄨㄢˋ ㄑㄩㄝˋ",
+              "sourceDocumentId": "g5-115-upper-final-page-2",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄑㄧㄢ ㄓㄣ ㄨㄢˋ ㄑㄩㄝˋ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=25072&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄑㄧㄢ ㄓㄣ ㄨㄢˋ ㄑㄩㄝˋ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000302",
+          "legacyEntryId": "g5-l10-06",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L10",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000253"
+          ],
+          "canonicalId": "idiom-000302",
+          "textbookDefinition": "（評論是非的話。）",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-2",
+          "textbookSource": "大補帖",
+          "textbookVolume": null,
+          "sourceDocumentId": "g5-115-upper-final-page-2",
+          "sourceRecordId": "G5-115U-L10-06",
+          "sourceRowNumber": 6,
+          "sourcePrintedNumber": 6,
+          "sourceSection": "大補帖",
+          "sourceTermColor": "blue",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄒㄧㄢˊ ㄧㄢˊ ㄒㄧㄢˊ ㄩˇ",
+            "baseReading": "ㄒㄧㄢˊ ㄧㄢˊ ㄒㄧㄢˊ ㄩˇ",
+            "textbook": {
+              "reading": "ㄒㄧㄢˊ ㄧㄢˊ ㄒㄧㄢˊ ㄩˇ",
+              "sourceDocumentId": "g5-115-upper-final-page-2",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄒㄧㄢˊ ㄧㄢˊ ㄒㄧㄢˊ ㄩˇ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=27381&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄒㄧㄢˊ ㄧㄢˊ ㄒㄧㄢˊ ㄩˇ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000303",
+          "legacyEntryId": "g5-l10-07",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L10",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000254"
+          ],
+          "canonicalId": "idiom-000303",
+          "textbookDefinition": "（探訪幽深古跡。）",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-2",
+          "textbookSource": "大補帖",
+          "textbookVolume": null,
+          "sourceDocumentId": "g5-115-upper-final-page-2",
+          "sourceRecordId": "G5-115U-L10-07",
+          "sourceRowNumber": 7,
+          "sourcePrintedNumber": 7,
+          "sourceSection": "大補帖",
+          "sourceTermColor": "blue",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄈㄤˇ ㄍㄨˇ ㄒㄩㄣˊ ㄧㄡ",
+            "baseReading": "ㄈㄤˇ ㄍㄨˇ ㄒㄩㄣˊ ㄧㄡ",
+            "textbook": {
+              "reading": "ㄈㄤˇ ㄍㄨˇ ㄒㄩㄣˊ ㄧㄡ",
+              "sourceDocumentId": "g5-115-upper-final-page-2",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "重編國語辭典修訂本",
+              "reading": "ㄈㄤˇ ㄍㄨˇ ㄒㄩㄣˊ ㄧㄡ",
+              "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=36514&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄈㄤˇ ㄍㄨˇ ㄒㄩㄣˊ ㄧㄡ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000304",
+          "legacyEntryId": "g5-l10-08",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L10",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000255"
+          ],
+          "canonicalId": "idiom-000304",
+          "textbookDefinition": "（不睡覺不休息，不停的做某事。形容十分辛勞。）",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-2",
+          "textbookSource": "大補帖",
+          "textbookVolume": null,
+          "sourceDocumentId": "g5-115-upper-final-page-2",
+          "sourceRecordId": "G5-115U-L10-08",
+          "sourceRowNumber": 8,
+          "sourcePrintedNumber": 8,
+          "sourceSection": "大補帖",
+          "sourceTermColor": "blue",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄅㄨˋ ㄇㄧㄢˊ ㄅㄨˋ ㄒㄧㄡ",
+            "baseReading": "ㄅㄨˋ ㄇㄧㄢˊ ㄅㄨˋ ㄒㄧㄡ",
+            "textbook": {
+              "reading": "ㄅㄨˋ ㄇㄧㄢˊ ㄅㄨˋ ㄒㄧㄡ",
+              "sourceDocumentId": "g5-115-upper-final-page-2",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄅㄨˋ ㄇㄧㄢˊ ㄅㄨˋ ㄒㄧㄡ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=1929&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄅㄨˋ ㄇㄧㄢˊ ㄅㄨˋ ㄒㄧㄡ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000305",
+          "legacyEntryId": "g5-l10-09",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L10",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000256"
+          ],
+          "canonicalId": "idiom-000305",
+          "textbookDefinition": "想要停止卻做不到。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-2",
+          "textbookSource": "乙本生字延伸",
+          "textbookVolume": "乙",
+          "sourceDocumentId": "g5-115-upper-final-page-2",
+          "sourceRecordId": "G5-115U-L10-09",
+          "sourceRowNumber": 1,
+          "sourcePrintedNumber": null,
+          "sourceSection": "乙本生字延伸",
+          "sourceTermColor": "black",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄩˋ ㄅㄚˋ ㄅㄨˋ ㄋㄥˊ",
+            "baseReading": "ㄩˋ ㄅㄚˋ ㄅㄨˋ ㄋㄥˊ",
+            "textbook": {
+              "reading": "ㄩˋ ㄅㄚˋ ㄅㄨˋ ㄋㄥˊ",
+              "sourceDocumentId": "g5-115-upper-final-page-2",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄩˋ ㄅㄚˋ ㄅㄨˋ ㄋㄥˊ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=44431&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄩˋ ㄅㄚˋ ㄅㄨˋ ㄋㄥˊ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000306",
+          "legacyEntryId": "g5-l10-10",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L10",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000257"
+          ],
+          "canonicalId": "idiom-000306",
+          "textbookDefinition": "餵養猴子時，早晨給三升橡樹果實，晚上給四升。\n本為養猴人詐騙猴子的故事，用以比喻只變名目，不改實質。\n後用來比喻人心意不定、反覆無常。亦可比喻事物變化無定。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-2",
+          "textbookSource": "乙本生字延伸",
+          "textbookVolume": "乙",
+          "sourceDocumentId": "g5-115-upper-final-page-2",
+          "sourceRecordId": "G5-115U-L10-10",
+          "sourceRowNumber": 2,
+          "sourcePrintedNumber": null,
+          "sourceSection": "乙本生字延伸",
+          "sourceTermColor": "black",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄓㄠ ㄙㄢ ㄇㄨˋ ㄙˋ",
+            "baseReading": "ㄓㄠ ㄙㄢ ㄇㄨˋ ㄙˋ",
+            "textbook": {
+              "reading": "ㄓㄠ ㄙㄢ ㄇㄨˋ ㄙˋ",
+              "sourceDocumentId": "g5-115-upper-final-page-2",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄓㄠ ㄙㄢ ㄇㄨˋ ㄙˋ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=29649&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄓㄠ ㄙㄢ ㄇㄨˋ ㄙˋ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000307",
+          "legacyEntryId": "g5-l10-11",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L10",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000258"
+          ],
+          "canonicalId": "idiom-000307",
+          "textbookDefinition": "小偷盜鐘時，怕鐘所發出的聲音會引他人前來搶奪，因而急忙掩住自己的耳朵。\n後用比喻妄想瞞騙他人，結果卻只是欺騙自己而已。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-2",
+          "textbookSource": "乙本生字延伸",
+          "textbookVolume": "乙",
+          "sourceDocumentId": "g5-115-upper-final-page-2",
+          "sourceRecordId": "G5-115U-L10-11",
+          "sourceRowNumber": 3,
+          "sourcePrintedNumber": null,
+          "sourceSection": "乙本生字延伸",
+          "sourceTermColor": "black",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄧㄢˇ ㄦˇ ㄉㄠˋ ㄌㄧㄥˊ",
+            "baseReading": "ㄧㄢˇ ㄦˇ ㄉㄠˋ ㄌㄧㄥˊ",
+            "textbook": {
+              "reading": "ㄧㄢˇ ㄦˇ ㄉㄠˋ ㄌㄧㄥˊ",
+              "sourceDocumentId": "g5-115-upper-final-page-2",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄧㄢˇ ㄦˇ ㄉㄠˋ ㄌㄧㄥˊ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=41791&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄧㄢˇ ㄦˇ ㄉㄠˋ ㄌㄧㄥˊ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000308",
+          "legacyEntryId": "g5-l10-12",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L10",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000259"
+          ],
+          "canonicalId": "idiom-000308",
+          "textbookDefinition": "客人來到這裡就好像回到自己的家裡。\n形容主人招待周到親切，使客人感到滿意。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-2",
+          "textbookSource": "乙本生字延伸",
+          "textbookVolume": "乙",
+          "sourceDocumentId": "g5-115-upper-final-page-2",
+          "sourceRecordId": "G5-115U-L10-12",
+          "sourceRowNumber": 4,
+          "sourcePrintedNumber": null,
+          "sourceSection": "乙本生字延伸",
+          "sourceTermColor": "black",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄅㄧㄣ ㄓˋ ㄖㄨˊ ㄍㄨㄟ",
+            "baseReading": "ㄅㄧㄣ ㄓˋ ㄖㄨˊ ㄍㄨㄟ",
+            "textbook": {
+              "reading": "ㄅㄧㄣ ㄓˋ ㄖㄨˊ ㄍㄨㄟ",
+              "sourceDocumentId": "g5-115-upper-final-page-2",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄅㄧㄣ ㄓˋ ㄖㄨˊ ㄍㄨㄟ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=1709&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄅㄧㄣ ㄓˋ ㄖㄨˊ ㄍㄨㄟ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000309",
+          "legacyEntryId": "g5-l10-13",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L10",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000260"
+          ],
+          "canonicalId": "idiom-000309",
+          "textbookDefinition": "形容學識淺薄，見聞不廣。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-2",
+          "textbookSource": "乙本生字延伸",
+          "textbookVolume": "乙",
+          "sourceDocumentId": "g5-115-upper-final-page-2",
+          "sourceRecordId": "G5-115U-L10-13",
+          "sourceRowNumber": 5,
+          "sourcePrintedNumber": null,
+          "sourceSection": "乙本生字延伸",
+          "sourceTermColor": "black",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄍㄨ ㄌㄡˋ ㄍㄨㄚˇ ㄨㄣˊ",
+            "baseReading": "ㄍㄨ ㄌㄡˋ ㄍㄨㄚˇ ㄨㄣˊ",
+            "textbook": {
+              "reading": "ㄍㄨ ㄌㄡˋ ㄍㄨㄚˇ ㄨㄣˊ",
+              "sourceDocumentId": "g5-115-upper-final-page-2",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄍㄨ ㄌㄡˋ ㄍㄨㄚˇ ㄨㄣˊ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=16647&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄍㄨ ㄌㄡˋ ㄍㄨㄚˇ ㄨㄣˊ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000310",
+          "legacyEntryId": "g5-l10-14",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L10",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000261"
+          ],
+          "canonicalId": "idiom-000310",
+          "textbookDefinition": "心情開朗，精神愉悅。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-2",
+          "textbookSource": "乙本生字延伸",
+          "textbookVolume": "乙",
+          "sourceDocumentId": "g5-115-upper-final-page-2",
+          "sourceRecordId": "G5-115U-L10-14",
+          "sourceRowNumber": 6,
+          "sourcePrintedNumber": null,
+          "sourceSection": "乙本生字延伸",
+          "sourceTermColor": "black",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄒㄧㄣ ㄎㄨㄤˋ ㄕㄣˊ ㄧˊ",
+            "baseReading": "ㄒㄧㄣ ㄎㄨㄤˋ ㄕㄣˊ ㄧˊ",
+            "textbook": {
+              "reading": "ㄒㄧㄣ ㄎㄨㄤˋ ㄕㄣˊ ㄧˊ",
+              "sourceDocumentId": "g5-115-upper-final-page-2",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄒㄧㄣ ㄎㄨㄤˋ ㄕㄣˊ ㄧˊ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=27621&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄒㄧㄣ ㄎㄨㄤˋ ㄕㄣˊ ㄧˊ",
+            "status": "verified-against-textbook-and-official"
+          }
+        }
+      ]
+    },
+    {
+      "academicYear": 115,
+      "grade": 5,
+      "lessonCode": "L11",
+      "legacyBankPath": "./data/idioms-g5-l11.json",
+      "bankMetadata": {
+        "schemaVersion": 1,
+        "kind": "idiom-gap-fill",
+        "status": "approved",
+        "sourceDescription": "媽媽本次G5 115上期末四張教材原圖；AI終核、本機驗收候選",
+        "publicationApproval": {
+          "status": "approved",
+          "confirmedBy": "媽媽",
+          "confirmedAt": "2026-12-31",
+          "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+          "approvalScope": "layout-and-release",
+          "fullTextHumanReview": false,
+          "mobilePhysicalReview": false,
+          "additionalManualReview": "waived",
+          "source": "媽媽本次G5 115上期末成語正式發布授權"
+        }
+      },
+      "lessonMetadata": {
+        "questionCount": 9,
+        "optionCount": 11,
+        "textbook": {
+          "publisher": "康軒",
+          "volume": null,
+          "label": "115學年度G5學校成語教材"
+        }
+      },
+      "entries": [
+        {
+          "idiomId": "idiom-000311",
+          "legacyEntryId": "g5-l11-01",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L11",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000262"
+          ],
+          "canonicalId": "idiom-000311",
+          "textbookDefinition": "（指放縱性情於形體之外。後形容縱情放任，不受世俗禮教約束。）",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-3",
+          "textbookSource": "大補帖",
+          "textbookVolume": null,
+          "sourceDocumentId": "g5-115-upper-final-page-3",
+          "sourceRecordId": "G5-115U-L11-01",
+          "sourceRowNumber": 1,
+          "sourcePrintedNumber": 1,
+          "sourceSection": "大補帖",
+          "sourceTermColor": "blue",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄈㄤˋ ㄌㄤˋ ㄒㄧㄥˊ ㄏㄞˊ",
+            "baseReading": "ㄈㄤˋ ㄌㄤˋ ㄒㄧㄥˊ ㄏㄞˊ",
+            "textbook": {
+              "reading": "ㄈㄤˋ ㄌㄤˋ ㄒㄧㄥˊ ㄏㄞˊ",
+              "sourceDocumentId": "g5-115-upper-final-page-3",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄈㄤˋ ㄌㄤˋ ㄒㄧㄥˊ ㄏㄞˊ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=6036&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄈㄤˋ ㄌㄤˋ ㄒㄧㄥˊ ㄏㄞˊ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000312",
+          "legacyEntryId": "g5-l11-02",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L11",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000263"
+          ],
+          "canonicalId": "idiom-000312",
+          "textbookDefinition": "（是初次見面就產生好感、被對方吸引或愛慕。）",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-3",
+          "textbookSource": "大補帖",
+          "textbookVolume": null,
+          "sourceDocumentId": "g5-115-upper-final-page-3",
+          "sourceRecordId": "G5-115U-L11-02",
+          "sourceRowNumber": 2,
+          "sourcePrintedNumber": 2,
+          "sourceSection": "大補帖",
+          "sourceTermColor": "blue",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄧˊ ㄐㄧㄢˋ ㄑㄧㄥ ㄒㄧㄣ",
+            "baseReading": "ㄧ ㄐㄧㄢˋ ㄑㄧㄥ ㄒㄧㄣ",
+            "textbook": {
+              "reading": "ㄧˊ ㄐㄧㄢˋ ㄑㄧㄥ ㄒㄧㄣ",
+              "sourceDocumentId": "g5-115-upper-final-page-3",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄧ ㄐㄧㄢˋ ㄑㄧㄥ ㄒㄧㄣ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=40107&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄧ ㄐㄧㄢˋ ㄑㄧㄥ ㄒㄧㄣ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000313",
+          "legacyEntryId": "g5-l11-03",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L11",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000264"
+          ],
+          "canonicalId": "idiom-000313",
+          "textbookDefinition": "（以違法的手段謀求私利。）",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-3",
+          "textbookSource": "大補帖",
+          "textbookVolume": null,
+          "sourceDocumentId": "g5-115-upper-final-page-3",
+          "sourceRecordId": "G5-115U-L11-03",
+          "sourceRowNumber": 3,
+          "sourcePrintedNumber": 3,
+          "sourceSection": "大補帖",
+          "sourceTermColor": "blue",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄧㄥˊ ㄙ ㄨˇ ㄅㄧˋ",
+            "baseReading": "ㄧㄥˊ ㄙ ㄨˇ ㄅㄧˋ",
+            "textbook": {
+              "reading": "ㄧㄥˊ ㄙ ㄨˇ ㄅㄧˋ",
+              "sourceDocumentId": "g5-115-upper-final-page-3",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "重編國語辭典修訂本",
+              "reading": "ㄧㄥˊ ㄙ ㄨˇ ㄅㄧˋ",
+              "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=158203&q=1&word=%E7%87%9F"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄧㄥˊ ㄙ ㄨˇ ㄅㄧˋ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000314",
+          "legacyEntryId": "g5-l11-04",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L11",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000265"
+          ],
+          "canonicalId": "idiom-000314",
+          "textbookDefinition": "（比喻真心誠意的待人。）",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-3",
+          "textbookSource": "大補帖",
+          "textbookVolume": null,
+          "sourceDocumentId": "g5-115-upper-final-page-3",
+          "sourceRecordId": "G5-115U-L11-04",
+          "sourceRowNumber": 4,
+          "sourcePrintedNumber": 4,
+          "sourceSection": "大補帖",
+          "sourceTermColor": "blue",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄊㄨㄟ ㄒㄧㄣ ㄓˋ ㄈㄨˋ",
+            "baseReading": "ㄊㄨㄟ ㄒㄧㄣ ㄓˋ ㄈㄨˋ",
+            "textbook": {
+              "reading": "ㄊㄨㄟ ㄒㄧㄣ ㄓˋ ㄈㄨˋ",
+              "sourceDocumentId": "g5-115-upper-final-page-3",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄊㄨㄟ ㄒㄧㄣ ㄓˋ ㄈㄨˋ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=11722&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄊㄨㄟ ㄒㄧㄣ ㄓˋ ㄈㄨˋ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000010",
+          "legacyEntryId": "g5-l11-05",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L11",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000266"
+          ],
+          "canonicalId": "idiom-000010",
+          "textbookDefinition": "指沒有翅膀也會飛走。原比喻消息、言論等不待推廣便迅速傳播。\n後來多用於比喻物品無故遺失。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-3",
+          "textbookSource": "大補帖",
+          "textbookVolume": null,
+          "sourceDocumentId": "g5-115-upper-final-page-3",
+          "sourceRecordId": "G5-115U-L11-05",
+          "sourceRowNumber": 5,
+          "sourcePrintedNumber": 5,
+          "sourceSection": "大補帖",
+          "sourceTermColor": "green",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄅㄨˊ ㄧˋ ㄦˊ ㄈㄟ",
+            "baseReading": "ㄅㄨˋ ㄧˋ ㄦˊ ㄈㄟ",
+            "textbook": {
+              "reading": "ㄅㄨˊ ㄧˋ ㄦˊ ㄈㄟ",
+              "sourceDocumentId": "g5-115-upper-final-page-3",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄅㄨˋ ㄧˋ ㄦˊ ㄈㄟ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=2312&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄅㄨˋ ㄧˋ ㄦˊ ㄈㄟ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000315",
+          "legacyEntryId": "g5-l11-06",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L11",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000267"
+          ],
+          "canonicalId": "idiom-000315",
+          "textbookDefinition": "（比喻夫妻恩愛，形影不離。）",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-3",
+          "textbookSource": "大補帖",
+          "textbookVolume": null,
+          "sourceDocumentId": "g5-115-upper-final-page-3",
+          "sourceRecordId": "G5-115U-L11-06",
+          "sourceRowNumber": 6,
+          "sourcePrintedNumber": 6,
+          "sourceSection": "大補帖",
+          "sourceTermColor": "blue",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄅㄧˇ ㄧˋ ㄕㄨㄤ ㄈㄟ",
+            "baseReading": "ㄅㄧˇ ㄧˋ ㄕㄨㄤ ㄈㄟ",
+            "textbook": {
+              "reading": "ㄅㄧˇ ㄧˋ ㄕㄨㄤ ㄈㄟ",
+              "sourceDocumentId": "g5-115-upper-final-page-3",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄅㄧˇ ㄧˋ ㄕㄨㄤ ㄈㄟ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=1241&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄅㄧˇ ㄧˋ ㄕㄨㄤ ㄈㄟ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000316",
+          "legacyEntryId": "g5-l11-07",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L11",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000268"
+          ],
+          "canonicalId": "idiom-000316",
+          "textbookDefinition": "猛烈的風浪。後亦用比喻險惡的環境。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-3",
+          "textbookSource": "甲本生字延伸",
+          "textbookVolume": "甲",
+          "sourceDocumentId": "g5-115-upper-final-page-3",
+          "sourceRecordId": "G5-115U-L11-07",
+          "sourceRowNumber": 1,
+          "sourcePrintedNumber": null,
+          "sourceSection": "甲本生字延伸",
+          "sourceTermColor": "black",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄐㄧㄥ ㄊㄠˊ ㄏㄞˋ ㄌㄤˋ",
+            "baseReading": "ㄐㄧㄥ ㄊㄠˊ ㄏㄞˋ ㄌㄤˋ",
+            "textbook": {
+              "reading": "ㄐㄧㄥ ㄊㄠˊ ㄏㄞˋ ㄌㄤˋ",
+              "sourceDocumentId": "g5-115-upper-final-page-3",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄐㄧㄥ ㄊㄠˊ ㄏㄞˋ ㄌㄤˋ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=23670"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄐㄧㄥ ㄊㄠˊ ㄏㄞˋ ㄌㄤˋ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000317",
+          "legacyEntryId": "g5-l11-08",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L11",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000269"
+          ],
+          "canonicalId": "idiom-000317",
+          "textbookDefinition": "指傾覆城邦家國。形容女子的美豔，會帶來禍害。\n後用來形容女子極為美麗動人。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-3",
+          "textbookSource": "甲本生字延伸",
+          "textbookVolume": "甲",
+          "sourceDocumentId": "g5-115-upper-final-page-3",
+          "sourceRecordId": "G5-115U-L11-08",
+          "sourceRowNumber": 2,
+          "sourcePrintedNumber": null,
+          "sourceSection": "甲本生字延伸",
+          "sourceTermColor": "black",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄑㄧㄥ ㄍㄨㄛˊ ㄑㄧㄥ ㄔㄥˊ",
+            "baseReading": "ㄑㄧㄥ ㄍㄨㄛˊ ㄑㄧㄥ ㄔㄥˊ",
+            "textbook": {
+              "reading": "ㄑㄧㄥ ㄍㄨㄛˊ ㄑㄧㄥ ㄔㄥˊ",
+              "sourceDocumentId": "g5-115-upper-final-page-3",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄑㄧㄥ ㄍㄨㄛˊ ㄑㄧㄥ ㄔㄥˊ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=25731&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄑㄧㄥ ㄍㄨㄛˊ ㄑㄧㄥ ㄔㄥˊ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000318",
+          "legacyEntryId": "g5-l11-09",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L11",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000270"
+          ],
+          "canonicalId": "idiom-000318",
+          "textbookDefinition": "軍隊前進一程，就建立一個營壘，嚴防敵人攻擊。\n後用來比喻行動謹慎，防備周全。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-3",
+          "textbookSource": "甲本生字延伸",
+          "textbookVolume": "甲",
+          "sourceDocumentId": "g5-115-upper-final-page-3",
+          "sourceRecordId": "G5-115U-L11-09",
+          "sourceRowNumber": 3,
+          "sourcePrintedNumber": null,
+          "sourceSection": "甲本生字延伸",
+          "sourceTermColor": "black",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄅㄨˋ ㄅㄨˋ ㄨㄟˊ ㄧㄥˊ",
+            "baseReading": "ㄅㄨˋ ㄅㄨˋ ㄨㄟˊ ㄧㄥˊ",
+            "textbook": {
+              "reading": "ㄅㄨˋ ㄅㄨˋ ㄨㄟˊ ㄧㄥˊ",
+              "sourceDocumentId": "g5-115-upper-final-page-3",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄅㄨˋ ㄅㄨˋ ㄨㄟˊ ㄧㄥˊ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=2367&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄅㄨˋ ㄅㄨˋ ㄨㄟˊ ㄧㄥˊ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000319",
+          "legacyEntryId": "g5-l11-10",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L11",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000271"
+          ],
+          "canonicalId": "idiom-000319",
+          "textbookDefinition": "笑一笑就把它擱放在一旁。形容不當成一回事。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-3",
+          "textbookSource": "甲本生字延伸",
+          "textbookVolume": "甲",
+          "sourceDocumentId": "g5-115-upper-final-page-3",
+          "sourceRecordId": "G5-115U-L11-10",
+          "sourceRowNumber": 4,
+          "sourcePrintedNumber": null,
+          "sourceSection": "甲本生字延伸",
+          "sourceTermColor": "black",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄧˊ ㄒㄧㄠˋ ㄓˋ ㄓ",
+            "baseReading": "ㄧ ㄒㄧㄠˋ ㄓˋ ㄓ",
+            "textbook": {
+              "reading": "ㄧˊ ㄒㄧㄠˋ ㄓˋ ㄓ",
+              "sourceDocumentId": "g5-115-upper-final-page-3",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄧ ㄒㄧㄠˋ ㄓˋ ㄓ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=40138&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄧ ㄒㄧㄠˋ ㄓˋ ㄓ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000212",
+          "legacyEntryId": "g5-l11-11",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L11",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000272"
+          ],
+          "canonicalId": "idiom-000212",
+          "textbookDefinition": "猛虎生出雙翅。比喻強有力者又增添生力軍，使之更強。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-3",
+          "textbookSource": "甲本生字延伸",
+          "textbookVolume": "甲",
+          "sourceDocumentId": "g5-115-upper-final-page-3",
+          "sourceRecordId": "G5-115U-L11-11",
+          "sourceRowNumber": 5,
+          "sourcePrintedNumber": null,
+          "sourceSection": "甲本生字延伸",
+          "sourceTermColor": "black",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄖㄨˊ ㄏㄨˇ ㄊㄧㄢ ㄧˋ",
+            "baseReading": "ㄖㄨˊ ㄏㄨˇ ㄊㄧㄢ ㄧˋ",
+            "textbook": {
+              "reading": "ㄖㄨˊ ㄏㄨˇ ㄊㄧㄢ ㄧˋ",
+              "sourceDocumentId": "g5-115-upper-final-page-3",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄖㄨˊ ㄏㄨˇ ㄊㄧㄢ ㄧˋ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=36327&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄖㄨˊ ㄏㄨˇ ㄊㄧㄢ ㄧˋ",
+            "status": "verified-against-textbook-and-official"
+          }
+        }
+      ]
+    },
+    {
+      "academicYear": 115,
+      "grade": 5,
+      "lessonCode": "L12",
+      "legacyBankPath": "./data/idioms-g5-l12.json",
+      "bankMetadata": {
+        "schemaVersion": 1,
+        "kind": "idiom-gap-fill",
+        "status": "approved",
+        "sourceDescription": "媽媽本次G5 115上期末四張教材原圖；AI終核、本機驗收候選",
+        "publicationApproval": {
+          "status": "approved",
+          "confirmedBy": "媽媽",
+          "confirmedAt": "2026-12-31",
+          "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+          "approvalScope": "layout-and-release",
+          "fullTextHumanReview": false,
+          "mobilePhysicalReview": false,
+          "additionalManualReview": "waived",
+          "source": "媽媽本次G5 115上期末成語正式發布授權"
+        }
+      },
+      "lessonMetadata": {
+        "questionCount": 4,
+        "optionCount": 6,
+        "textbook": {
+          "publisher": "康軒",
+          "volume": null,
+          "label": "115學年度G5學校成語教材"
+        }
+      },
+      "entries": [
+        {
+          "idiomId": "idiom-000320",
+          "legacyEntryId": "g5-l12-01",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L12",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000273"
+          ],
+          "canonicalId": "idiom-000320",
+          "textbookDefinition": "老馬認得走過的路。\n比喻有經驗的人對情況比較熟悉，容易把工作做好。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-4",
+          "textbookSource": "一般",
+          "textbookVolume": null,
+          "sourceDocumentId": "g5-115-upper-final-page-4",
+          "sourceRecordId": "G5-115U-L12-01",
+          "sourceRowNumber": 1,
+          "sourcePrintedNumber": 1,
+          "sourceSection": "一般",
+          "sourceTermColor": "black",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄌㄠˇ ㄇㄚˇ ㄕˋ ㄊㄨˊ",
+            "baseReading": "ㄌㄠˇ ㄇㄚˇ ㄕˋ ㄊㄨˊ",
+            "textbook": {
+              "reading": "ㄌㄠˇ ㄇㄚˇ ㄕˋ ㄊㄨˊ",
+              "sourceDocumentId": "g5-115-upper-final-page-4",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄌㄠˇ ㄇㄚˇ ㄕˋ ㄊㄨˊ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=13494&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄌㄠˇ ㄇㄚˇ ㄕˋ ㄊㄨˊ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000321",
+          "legacyEntryId": "g5-l12-02",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L12",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000274"
+          ],
+          "canonicalId": "idiom-000321",
+          "textbookDefinition": "比喻兵敗後，重組兵力，再次來過。\n後比喻失敗後重新整頓，再次來過。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-4",
+          "textbookSource": "一般",
+          "textbookVolume": null,
+          "sourceDocumentId": "g5-115-upper-final-page-4",
+          "sourceRecordId": "G5-115U-L12-02",
+          "sourceRowNumber": 2,
+          "sourcePrintedNumber": 2,
+          "sourceSection": "一般",
+          "sourceTermColor": "black",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄐㄩㄢˇ ㄊㄨˇ ㄔㄨㄥˊ ㄌㄞˊ",
+            "baseReading": "ㄐㄩㄢˇ ㄊㄨˇ ㄔㄨㄥˊ ㄌㄞˊ",
+            "textbook": {
+              "reading": "ㄐㄩㄢˇ ㄊㄨˇ ㄔㄨㄥˊ ㄌㄞˊ",
+              "sourceDocumentId": "g5-115-upper-final-page-4",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄐㄩㄢˇ ㄊㄨˇ ㄔㄨㄥˊ ㄌㄞˊ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=24217&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄐㄩㄢˇ ㄊㄨˇ ㄔㄨㄥˊ ㄌㄞˊ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000033",
+          "legacyEntryId": "g5-l12-03",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L12",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000275"
+          ],
+          "canonicalId": "idiom-000033",
+          "textbookDefinition": "低垂著頭，意氣消沉。形容失意沮喪的樣子。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-4",
+          "textbookSource": "一般",
+          "textbookVolume": null,
+          "sourceDocumentId": "g5-115-upper-final-page-4",
+          "sourceRecordId": "G5-115U-L12-03",
+          "sourceRowNumber": 3,
+          "sourcePrintedNumber": 3,
+          "sourceSection": "一般",
+          "sourceTermColor": "black",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄔㄨㄟˊ ㄊㄡˊ ㄙㄤˋ ㄑㄧˋ",
+            "baseReading": "ㄔㄨㄟˊ ㄊㄡˊ ㄙㄤˋ ㄑㄧˋ",
+            "textbook": {
+              "reading": "ㄔㄨㄟˊ ㄊㄡˊ ㄙㄤˋ ㄑㄧˋ",
+              "sourceDocumentId": "g5-115-upper-final-page-4",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄔㄨㄟˊ ㄊㄡˊ ㄙㄤˋ ㄑㄧˋ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=32752&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄔㄨㄟˊ ㄊㄡˊ ㄙㄤˋ ㄑㄧˋ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000322",
+          "legacyEntryId": "g5-l12-04",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L12",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000276"
+          ],
+          "canonicalId": "idiom-000322",
+          "textbookDefinition": "被圍困的野獸尚且作最後的搏鬥。比喻處於絕境，仍然奮力抵抗。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-4",
+          "textbookSource": "一般",
+          "textbookVolume": null,
+          "sourceDocumentId": "g5-115-upper-final-page-4",
+          "sourceRecordId": "G5-115U-L12-04",
+          "sourceRowNumber": 4,
+          "sourcePrintedNumber": 4,
+          "sourceSection": "一般",
+          "sourceTermColor": "black",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄎㄨㄣˋ ㄕㄡˋ ㄧㄡˊ ㄉㄡˋ",
+            "baseReading": "ㄎㄨㄣˋ ㄕㄡˋ ㄧㄡˊ ㄉㄡˋ",
+            "textbook": {
+              "reading": "ㄎㄨㄣˋ ㄕㄡˋ ㄧㄡˊ ㄉㄡˋ",
+              "sourceDocumentId": "g5-115-upper-final-page-4",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄎㄨㄣˋ ㄕㄡˋ ㄧㄡˊ ㄉㄡˋ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=18838&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄎㄨㄣˋ ㄕㄡˋ ㄧㄡˊ ㄉㄡˋ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000323",
+          "legacyEntryId": "g5-l12-05",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L12",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000277"
+          ],
+          "canonicalId": "idiom-000323",
+          "textbookDefinition": "形容心意已定，不再改變。也用來表示心裡踏實或放心之意。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-4",
+          "textbookSource": "一般",
+          "textbookVolume": null,
+          "sourceDocumentId": "g5-115-upper-final-page-4",
+          "sourceRecordId": "G5-115U-L12-05",
+          "sourceRowNumber": 5,
+          "sourcePrintedNumber": 5,
+          "sourceSection": "一般",
+          "sourceTermColor": "black",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄙˇ ㄒㄧㄣ ㄊㄚ ㄉㄧˋ",
+            "baseReading": "ㄙˇ ㄒㄧㄣ ㄊㄚ ㄉㄧˋ",
+            "textbook": {
+              "reading": "ㄙˇ ㄒㄧㄣ ㄊㄚ ㄉㄧˋ",
+              "sourceDocumentId": "g5-115-upper-final-page-4",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄙˇ ㄒㄧㄣ ㄊㄚ ㄉㄧˋ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=38613&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄙˇ ㄒㄧㄣ ㄊㄚ ㄉㄧˋ",
+            "status": "verified-against-textbook-and-official"
+          }
+        },
+        {
+          "idiomId": "idiom-000324",
+          "legacyEntryId": "g5-l12-06",
+          "academicYear": 115,
+          "grade": 5,
+          "lessonCode": "L12",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "questionIds": [
+            "question-000278"
+          ],
+          "canonicalId": "idiom-000324",
+          "textbookDefinition": "比喻另立門戶。也比喻捨棄舊事物，重新來過。",
+          "definitionKind": "textbook-verbatim",
+          "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-4",
+          "textbookSource": "一般",
+          "textbookVolume": null,
+          "sourceDocumentId": "g5-115-upper-final-page-4",
+          "sourceRecordId": "G5-115U-L12-06",
+          "sourceRowNumber": 6,
+          "sourcePrintedNumber": 6,
+          "sourceSection": "一般",
+          "sourceTermColor": "black",
+          "sourceReview": {
+            "status": "ai-verified-against-image",
+            "humanFullTextReview": false
+          },
+          "pronunciation": {
+            "reading": "ㄌㄧㄥˋ ㄑㄧˇ ㄌㄨˊ ㄗㄠˋ",
+            "baseReading": "ㄌㄧㄥˋ ㄑㄧˇ ㄌㄨˊ ㄗㄠˋ",
+            "textbook": {
+              "reading": "ㄌㄧㄥˋ ㄑㄧˇ ㄌㄨˊ ㄗㄠˋ",
+              "sourceDocumentId": "g5-115-upper-final-page-4",
+              "status": "ai-read-from-provided-image"
+            },
+            "official": {
+              "dictionary": "國語辭典簡編本",
+              "reading": "ㄌㄧㄥˋ ㄑㄧˇ ㄌㄨˊ ㄗㄠˋ",
+              "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=15230&la=0&powerMode=0"
+            },
+            "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+            "candidateReading": "ㄌㄧㄥˋ ㄑㄧˇ ㄌㄨˊ ㄗㄠˋ",
+            "status": "verified-against-textbook-and-official"
+          }
+        }
+      ]
     }
   ],
   "unassignedMaterials": [
@@ -8382,6 +11173,38 @@
         "status": "ai-semantic-reviewed",
         "manualReview": "not-performed"
       }
+    },
+    {
+      "documentId": "g5-115-upper-final-page-1",
+      "grade": 5,
+      "academicYear": 115,
+      "kind": "provided-textbook-image",
+      "privateOriginal": true,
+      "label": "G5期末成語教材第1張"
+    },
+    {
+      "documentId": "g5-115-upper-final-page-2",
+      "grade": 5,
+      "academicYear": 115,
+      "kind": "provided-textbook-image",
+      "privateOriginal": true,
+      "label": "G5期末成語教材第2張"
+    },
+    {
+      "documentId": "g5-115-upper-final-page-3",
+      "grade": 5,
+      "academicYear": 115,
+      "kind": "provided-textbook-image",
+      "privateOriginal": true,
+      "label": "G5期末成語教材第3張"
+    },
+    {
+      "documentId": "g5-115-upper-final-page-4",
+      "grade": 5,
+      "academicYear": 115,
+      "kind": "provided-textbook-image",
+      "privateOriginal": true,
+      "label": "G5期末成語教材第4張"
     }
   ]
 }

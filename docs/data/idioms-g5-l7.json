@@ -1,0 +1,557 @@
+{
+  "schemaVersion": 1,
+  "kind": "idiom-gap-fill",
+  "status": "approved",
+  "sourceDescription": "媽媽本次G5 115上期末四張教材原圖；AI終核、本機驗收候選",
+  "publicationApproval": {
+    "status": "approved",
+    "confirmedBy": "媽媽",
+    "confirmedAt": "2026-12-31",
+    "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+    "approvalScope": "layout-and-release",
+    "fullTextHumanReview": false,
+    "mobilePhysicalReview": false,
+    "additionalManualReview": "waived",
+    "source": "媽媽本次G5 115上期末成語正式發布授權"
+  },
+  "lesson": {
+    "academicYear": 115,
+    "grade": 5,
+    "code": "L7",
+    "questionCount": 4,
+    "optionCount": 6,
+    "textbook": {
+      "publisher": "康軒",
+      "volume": null,
+      "label": "115學年度G5學校成語教材"
+    }
+  },
+  "entries": [
+    {
+      "id": "g5-l7-01",
+      "term": "莫逆之交",
+      "definition": "指心意相投的朋友。",
+      "academicYear": 115,
+      "grade": 5,
+      "lesson": "L7",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "媽媽本次G5 115上期末成語正式發布授權"
+      },
+      "canonicalId": "idiom-000287",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-1",
+      "textbookSource": "一般",
+      "textbookVolume": null,
+      "sourceDocumentId": "g5-115-upper-final-page-1",
+      "sourceRecordId": "G5-115U-L07-01",
+      "sourceRowNumber": 1,
+      "sourcePrintedNumber": 1,
+      "sourceSection": "一般",
+      "sourceTermColor": "green",
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄇㄛˋ ㄋㄧˋ ㄓ ㄐㄧㄠ",
+        "baseReading": "ㄇㄛˋ ㄋㄧˋ ㄓ ㄐㄧㄠ",
+        "textbook": {
+          "reading": "ㄇㄛˋ ㄋㄧˋ ㄓ ㄐㄧㄠ",
+          "sourceDocumentId": "g5-115-upper-final-page-1",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄇㄛˋ ㄋㄧˋ ㄓ ㄐㄧㄠ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=3730&la=0&powerMode=0"
+        },
+        "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+        "candidateReading": "ㄇㄛˋ ㄋㄧˋ ㄓ ㄐㄧㄠ",
+        "status": "verified-against-textbook-and-official"
+      },
+      "examples": [
+        {
+          "id": "g5-l7-01-final-v1",
+          "text": "他們從小就是好朋友，彼此心意相通，無話不談，是一對＿＿＿＿。",
+          "answerId": "g5-l7-01",
+          "answer": "莫逆之交",
+          "source": "姐姐自編情境題，非教材原句",
+          "sourceRecordId": "G5-115U-L07-01",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 5,
+              "lessonCode": "L7"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [],
+            "excludedOptionIds": [],
+            "note": "同課逐句檢查；跨課可能多解者依既有引擎排除同回合選項。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g5-l7-02",
+      "term": "十拿九穩",
+      "definition": "比喻很有把握。",
+      "academicYear": 115,
+      "grade": 5,
+      "lesson": "L7",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "媽媽本次G5 115上期末成語正式發布授權"
+      },
+      "canonicalId": "idiom-000055",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-1",
+      "textbookSource": "一般",
+      "textbookVolume": null,
+      "sourceDocumentId": "g5-115-upper-final-page-1",
+      "sourceRecordId": "G5-115U-L07-02",
+      "sourceRowNumber": 2,
+      "sourcePrintedNumber": 2,
+      "sourceSection": "一般",
+      "sourceTermColor": "green",
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄕˊ ㄋㄚˊ ㄐㄧㄡˇ ㄨㄣˇ",
+        "baseReading": "ㄕˊ ㄋㄚˊ ㄐㄧㄡˇ ㄨㄣˇ",
+        "textbook": {
+          "reading": "ㄕˊ ㄋㄚˊ ㄐㄧㄡˇ ㄨㄣˇ",
+          "sourceDocumentId": "g5-115-upper-final-page-1",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄕˊ ㄋㄚˊ ㄐㄧㄡˇ ㄨㄣˇ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=33268&la=0&powerMode=0"
+        },
+        "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+        "candidateReading": "ㄕˊ ㄋㄚˊ ㄐㄧㄡˇ ㄨㄣˇ",
+        "status": "verified-against-textbook-and-official"
+      },
+      "examples": [
+        {
+          "id": "g5-l7-02-final-v1",
+          "text": "所有模擬題都練得很熟，老師認為她通過這次檢定應該＿＿＿＿。",
+          "answerId": "g5-l7-02",
+          "answer": "十拿九穩",
+          "source": "姐姐自編情境題，非教材原句",
+          "sourceRecordId": "G5-115U-L07-02",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 5,
+              "lessonCode": "L7"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [
+              "千真萬確"
+            ],
+            "excludedOptionIds": [
+              "idiom-000301"
+            ],
+            "note": "同課逐句檢查；跨課可能多解者依既有引擎排除同回合選項。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g5-l7-03",
+      "term": "同病相憐",
+      "definition": "有同樣不幸遭遇的人互相同情。",
+      "academicYear": 115,
+      "grade": 5,
+      "lesson": "L7",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "媽媽本次G5 115上期末成語正式發布授權"
+      },
+      "canonicalId": "idiom-000288",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-1",
+      "textbookSource": "一般",
+      "textbookVolume": null,
+      "sourceDocumentId": "g5-115-upper-final-page-1",
+      "sourceRecordId": "G5-115U-L07-03",
+      "sourceRowNumber": 3,
+      "sourcePrintedNumber": 3,
+      "sourceSection": "一般",
+      "sourceTermColor": "green",
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄊㄨㄥˊ ㄅㄧㄥˋ ㄒㄧㄤ ㄌㄧㄢˊ",
+        "baseReading": "ㄊㄨㄥˊ ㄅㄧㄥˋ ㄒㄧㄤ ㄌㄧㄢˊ",
+        "textbook": {
+          "reading": "ㄊㄨㄥˊ ㄅㄧㄥˋ ㄒㄧㄤ ㄌㄧㄢˊ",
+          "sourceDocumentId": "g5-115-upper-final-page-1",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄊㄨㄥˊ ㄅㄧㄥˋ ㄒㄧㄤ ㄌㄧㄢˊ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=11949&la=0&powerMode=0"
+        },
+        "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+        "candidateReading": "ㄊㄨㄥˊ ㄅㄧㄥˋ ㄒㄧㄤ ㄌㄧㄢˊ",
+        "status": "verified-against-textbook-and-official"
+      },
+      "examples": [
+        {
+          "id": "g5-l7-03-final-v1",
+          "text": "兩位同學都因受傷無法參加運動會，因此＿＿＿＿，彼此鼓勵。",
+          "answerId": "g5-l7-03",
+          "answer": "同病相憐",
+          "source": "姐姐自編情境題，非教材原句",
+          "sourceRecordId": "G5-115U-L07-03",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 5,
+              "lessonCode": "L7"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [
+              "推心置腹"
+            ],
+            "excludedOptionIds": [
+              "idiom-000314"
+            ],
+            "note": "同課逐句檢查；跨課可能多解者依既有引擎排除同回合選項。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g5-l7-04",
+      "term": "分庭抗禮",
+      "definition": "指分處庭中，相對設禮，以平等的禮節相見。\n比喻地位相當。",
+      "academicYear": 115,
+      "grade": 5,
+      "lesson": "L7",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "媽媽本次G5 115上期末成語正式發布授權"
+      },
+      "canonicalId": "idiom-000289",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-1",
+      "textbookSource": "一般",
+      "textbookVolume": null,
+      "sourceDocumentId": "g5-115-upper-final-page-1",
+      "sourceRecordId": "G5-115U-L07-04",
+      "sourceRowNumber": 4,
+      "sourcePrintedNumber": 4,
+      "sourceSection": "一般",
+      "sourceTermColor": "green",
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄈㄣ ㄊㄧㄥˊ ㄎㄤˋ ㄌㄧˇ",
+        "baseReading": "ㄈㄣ ㄊㄧㄥˊ ㄎㄤˋ ㄌㄧˇ",
+        "textbook": {
+          "reading": "ㄈㄣ ㄊㄧㄥˊ ㄎㄤˋ ㄌㄧˇ",
+          "sourceDocumentId": "g5-115-upper-final-page-1",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "重編國語辭典修訂本",
+          "reading": "ㄈㄣ ㄊㄧㄥˊ ㄎㄤˋ ㄌㄧˇ",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=35523&la=0&powerMode=0"
+        },
+        "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+        "candidateReading": "ㄈㄣ ㄊㄧㄥˊ ㄎㄤˋ ㄌㄧˇ",
+        "status": "verified-against-textbook-and-official"
+      },
+      "examples": [
+        {
+          "id": "g5-l7-04-final-v1",
+          "text": "兩支球隊實力相當，戰績不分高下，足以＿＿＿＿。",
+          "answerId": "g5-l7-04",
+          "answer": "分庭抗禮",
+          "source": "姐姐自編情境題，非教材原句",
+          "sourceRecordId": "G5-115U-L07-04",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 5,
+              "lessonCode": "L7"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [],
+            "excludedOptionIds": [],
+            "note": "同課逐句檢查；跨課可能多解者依既有引擎排除同回合選項。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g5-l7-05",
+      "term": "絡繹不絕",
+      "definition": "形容連續不斷的樣子。",
+      "academicYear": 115,
+      "grade": 5,
+      "lesson": "L7",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "媽媽本次G5 115上期末成語正式發布授權"
+      },
+      "canonicalId": "idiom-000290",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-1",
+      "textbookSource": "一般",
+      "textbookVolume": null,
+      "sourceDocumentId": "g5-115-upper-final-page-1",
+      "sourceRecordId": "G5-115U-L07-05",
+      "sourceRowNumber": 5,
+      "sourcePrintedNumber": 5,
+      "sourceSection": "一般",
+      "sourceTermColor": "green",
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄌㄨㄛˋ ㄧˋ ㄅㄨˋ ㄐㄩㄝˊ",
+        "baseReading": "ㄌㄨㄛˋ ㄧˋ ㄅㄨˋ ㄐㄩㄝˊ",
+        "textbook": {
+          "reading": "ㄌㄨㄛˋ ㄧˋ ㄅㄨˋ ㄐㄩㄝˊ",
+          "sourceDocumentId": "g5-115-upper-final-page-1",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄌㄨㄛˋ ㄧˋ ㄅㄨˋ ㄐㄩㄝˊ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=15452&la=0&powerMode=0"
+        },
+        "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+        "candidateReading": "ㄌㄨㄛˋ ㄧˋ ㄅㄨˋ ㄐㄩㄝˊ",
+        "status": "verified-against-textbook-and-official"
+      },
+      "examples": [
+        {
+          "id": "g5-l7-05-final-v1",
+          "text": "花展開始後，遊客一批接一批走進園區，整天＿＿＿＿。",
+          "answerId": "g5-l7-05",
+          "answer": "絡繹不絕",
+          "source": "姐姐自編情境題，非教材原句",
+          "sourceRecordId": "G5-115U-L07-05",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 5,
+              "lessonCode": "L7"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [
+              "不眠不休"
+            ],
+            "excludedOptionIds": [
+              "idiom-000304"
+            ],
+            "note": "同課逐句檢查；跨課可能多解者依既有引擎排除同回合選項。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g5-l7-06",
+      "term": "弱肉強食",
+      "definition": "本指動物中弱者被強者吞食，用來比喻強者欺凌、吞併弱者。",
+      "academicYear": 115,
+      "grade": 5,
+      "lesson": "L7",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+        "approvalScope": "layout-and-release",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "媽媽本次G5 115上期末成語正式發布授權"
+      },
+      "canonicalId": "idiom-000291",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "媽媽提供教材原圖／g5-115-upper-final-page-1",
+      "textbookSource": "一般",
+      "textbookVolume": null,
+      "sourceDocumentId": "g5-115-upper-final-page-1",
+      "sourceRecordId": "G5-115U-L07-06",
+      "sourceRowNumber": 6,
+      "sourcePrintedNumber": 6,
+      "sourceSection": "一般",
+      "sourceTermColor": "green",
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄖㄨㄛˋ ㄖㄡˋ ㄑㄧㄤˊ ㄕˊ",
+        "baseReading": "ㄖㄨㄛˋ ㄖㄡˋ ㄑㄧㄤˊ ㄕˊ",
+        "textbook": {
+          "reading": "ㄖㄨㄛˋ ㄖㄡˋ ㄑㄧㄤˊ ㄕˊ",
+          "sourceDocumentId": "g5-115-upper-final-page-1",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄖㄨㄛˋ ㄖㄡˋ ㄑㄧㄤˊ ㄕˊ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=36490&la=0&powerMode=0"
+        },
+        "selectionBasis": "教材優先；本調與教材明示一、不變調分別保存",
+        "candidateReading": "ㄖㄨㄛˋ ㄖㄡˋ ㄑㄧㄤˊ ㄕˊ",
+        "status": "verified-against-textbook-and-official"
+      },
+      "examples": [
+        {
+          "id": "g5-l7-06-final-v1",
+          "text": "叢林中強大的掠食動物捕食較弱的動物，呈現了＿＿＿＿的現象。",
+          "answerId": "g5-l7-06",
+          "answer": "弱肉強食",
+          "source": "姐姐自編情境題，非教材原句",
+          "sourceRecordId": "G5-115U-L07-06",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "label": "初步版面驗收通過並授權正式發布；全文人工複核未執行",
+            "approvalScope": "layout-and-release",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "媽媽本次G5 115上期末成語正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 5,
+              "lessonCode": "L7"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [
+              "橫行霸道"
+            ],
+            "excludedOptionIds": [
+              "idiom-000039"
+            ],
+            "note": "同課逐句檢查；跨課可能多解者依既有引擎排除同回合選項。"
+          }
+        }
+      ]
+    }
+  ]
+}
