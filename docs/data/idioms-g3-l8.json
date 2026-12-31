@@ -1,0 +1,372 @@
+{
+  "schemaVersion": 1,
+  "kind": "idiom-gap-fill",
+  "status": "approved",
+  "sourceDescription": "媽媽本次G3甲乙本第一批教材原圖；練習僅採自編情境，原教材造句私人封存。",
+  "publicationApproval": {
+    "status": "approved",
+    "confirmedBy": "媽媽",
+    "confirmedAt": "2026-12-31",
+    "approvalScope": "release-with-ai-content-check",
+    "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+    "fullTextHumanReview": false,
+    "mobilePhysicalReview": false,
+    "additionalManualReview": "waived",
+    "source": "G3甲乙本第一批正式發布授權"
+  },
+  "lesson": {
+    "academicYear": 115,
+    "grade": 3,
+    "code": "L8",
+    "questionCount": 2,
+    "optionCount": 4,
+    "textbook": {
+      "publisher": null,
+      "volume": null,
+      "title": "寄居蟹找新家",
+      "section": "甲乙本／成語小站"
+    }
+  },
+  "entries": [
+    {
+      "id": "g3-l8-01",
+      "term": "寄人籬下",
+      "definition": "依賴他人，不能自立。",
+      "academicYear": 115,
+      "grade": 3,
+      "lesson": "L8",
+      "canonicalId": "idiom-000073",
+      "batchId": "115-g3-upper-final-batch1",
+      "sourceRecordId": "G3-115U-L08-01",
+      "sourceRowNumber": 1,
+      "anchorCharacter": "寄",
+      "sourceDocumentId": "g3-115-upper-final-page-2",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g3-115-upper-final-page-2",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄐㄧˋ ㄖㄣˊ ㄌㄧˊ ㄒㄧㄚˋ",
+        "baseReading": "ㄐㄧˋ ㄖㄣˊ ㄌㄧˊ ㄒㄧㄚˋ",
+        "textbook": {
+          "reading": "ㄐㄧˋ ㄖㄣˊ ㄌㄧˊ ㄒㄧㄚˋ",
+          "sourceDocumentId": "g3-115-upper-final-page-2",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄐㄧˋ ㄖㄣˊ ㄌㄧˊ ㄒㄧㄚˋ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=21666&la=0&powerMode=0"
+        },
+        "candidateReading": "ㄐㄧˋ ㄖㄣˊ ㄌㄧˊ ㄒㄧㄚˋ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；一的教材變調及辭典本調分開保存。"
+      },
+      "examples": [
+        {
+          "id": "g3-l8-01-final-batch1",
+          "text": "故事中的人物失去住所，暫時依靠別人的生活照應，過著＿＿＿＿的日子。",
+          "answerId": "g3-l8-01",
+          "answer": "寄人籬下",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G3-115U-L08-01",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G3甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 3,
+              "lessonCode": "L8",
+              "batchId": "115-g3-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [],
+            "excludedOptionIds": [],
+            "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g3-l8-02",
+      "term": "物以類聚",
+      "definition": "同類的人或事物常聚集在一起。後亦比喻壞人互相勾結。",
+      "academicYear": 115,
+      "grade": 3,
+      "lesson": "L8",
+      "canonicalId": "idiom-000163",
+      "batchId": "115-g3-upper-final-batch1",
+      "sourceRecordId": "G3-115U-L08-02",
+      "sourceRowNumber": 2,
+      "anchorCharacter": "類",
+      "sourceDocumentId": "g3-115-upper-final-page-2",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g3-115-upper-final-page-2",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄨˋ ㄧˇ ㄌㄟˋ ㄐㄩˋ",
+        "baseReading": "ㄨˋ ㄧˇ ㄌㄟˋ ㄐㄩˋ",
+        "textbook": {
+          "reading": "ㄨˋ ㄧˇ ㄌㄟˋ ㄐㄩˋ",
+          "sourceDocumentId": "g3-115-upper-final-page-2",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄨˋ ㄧˇ ㄌㄟˋ ㄐㄩˋ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=43046&la=0&powerMode=0"
+        },
+        "candidateReading": "ㄨˋ ㄧˇ ㄌㄟˋ ㄐㄩˋ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；一的教材變調及辭典本調分開保存。"
+      },
+      "examples": [
+        {
+          "id": "g3-l8-02-final-batch1",
+          "text": "教室的圖書按照種類擺放，童話放一起，科學書也放一起，正是＿＿＿＿。",
+          "answerId": "g3-l8-02",
+          "answer": "物以類聚",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G3-115U-L08-02",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G3甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 3,
+              "lessonCode": "L8",
+              "batchId": "115-g3-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [],
+            "excludedOptionIds": [],
+            "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g3-l8-03",
+      "term": "守口如瓶",
+      "definition": "比喻嚴守祕密，不輕易告訴別人。",
+      "academicYear": 115,
+      "grade": 3,
+      "lesson": "L8",
+      "canonicalId": "idiom-000164",
+      "batchId": "115-g3-upper-final-batch1",
+      "sourceRecordId": "G3-115U-L08-03",
+      "sourceRowNumber": 3,
+      "anchorCharacter": "瓶",
+      "sourceDocumentId": "g3-115-upper-final-page-2",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g3-115-upper-final-page-2",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄕㄡˇ ㄎㄡˇ ㄖㄨˊ ㄆㄧㄥˊ",
+        "baseReading": "ㄕㄡˇ ㄎㄡˇ ㄖㄨˊ ㄆㄧㄥˊ",
+        "textbook": {
+          "reading": "ㄕㄡˇ ㄎㄡˇ ㄖㄨˊ ㄆㄧㄥˊ",
+          "sourceDocumentId": "g3-115-upper-final-page-2",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄕㄡˇ ㄎㄡˇ ㄖㄨˊ ㄆㄧㄥˊ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=34240&la=0&powerMode=0"
+        },
+        "candidateReading": "ㄕㄡˇ ㄎㄡˇ ㄖㄨˊ ㄆㄧㄥˊ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；一的教材變調及辭典本調分開保存。"
+      },
+      "examples": [
+        {
+          "id": "g3-l8-03-final-batch1",
+          "text": "姐姐請我保密生日驚喜，我答應＿＿＿＿，不把計畫告訴壽星。",
+          "answerId": "g3-l8-03",
+          "answer": "守口如瓶",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G3-115U-L08-03",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G3甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 3,
+              "lessonCode": "L8",
+              "batchId": "115-g3-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [],
+            "excludedOptionIds": [],
+            "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g3-l8-04",
+      "term": "志同道合",
+      "definition": "彼此的志趣和理想相同。",
+      "academicYear": 115,
+      "grade": 3,
+      "lesson": "L8",
+      "canonicalId": "idiom-000165",
+      "batchId": "115-g3-upper-final-batch1",
+      "sourceRecordId": "G3-115U-L08-04",
+      "sourceRowNumber": 4,
+      "anchorCharacter": "志",
+      "sourceDocumentId": "g3-115-upper-final-page-2",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g3-115-upper-final-page-2",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄓˋ ㄊㄨㄥˊ ㄉㄠˋ ㄏㄜˊ",
+        "baseReading": "ㄓˋ ㄊㄨㄥˊ ㄉㄠˋ ㄏㄜˊ",
+        "textbook": {
+          "reading": "ㄓˋ ㄊㄨㄥˊ ㄉㄠˋ ㄏㄜˊ",
+          "sourceDocumentId": "g3-115-upper-final-page-2",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄓˋ ㄊㄨㄥˊ ㄉㄠˋ ㄏㄜˊ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=29298&la=0&powerMode=0"
+        },
+        "candidateReading": "ㄓˋ ㄊㄨㄥˊ ㄉㄠˋ ㄏㄜˊ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；一的教材變調及辭典本調分開保存。"
+      },
+      "examples": [
+        {
+          "id": "g3-l8-04-final-batch1",
+          "text": "語文課上，老師問：「哪個成語是指彼此的志趣和理想相同？」小安想到自己和好友都想保護海洋，便回答：「＿＿＿＿。」",
+          "answerId": "g3-l8-04",
+          "answer": "志同道合",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G3-115U-L08-04",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G3甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 3,
+              "lessonCode": "L8",
+              "batchId": "115-g3-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [],
+            "excludedOptionIds": [],
+            "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    }
+  ]
+}

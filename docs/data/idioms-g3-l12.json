@@ -1,0 +1,380 @@
+{
+  "schemaVersion": 1,
+  "kind": "idiom-gap-fill",
+  "status": "approved",
+  "sourceDescription": "媽媽本次G3甲乙本第一批教材原圖；練習僅採自編情境，原教材造句私人封存。",
+  "publicationApproval": {
+    "status": "approved",
+    "confirmedBy": "媽媽",
+    "confirmedAt": "2026-12-31",
+    "approvalScope": "release-with-ai-content-check",
+    "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+    "fullTextHumanReview": false,
+    "mobilePhysicalReview": false,
+    "additionalManualReview": "waived",
+    "source": "G3甲乙本第一批正式發布授權"
+  },
+  "lesson": {
+    "academicYear": 115,
+    "grade": 3,
+    "code": "L12",
+    "questionCount": 2,
+    "optionCount": 4,
+    "textbook": {
+      "publisher": null,
+      "volume": null,
+      "title": "不一樣的團圓",
+      "section": "甲乙本／成語小站"
+    }
+  },
+  "entries": [
+    {
+      "id": "g3-l12-01",
+      "term": "一團和氣",
+      "definition": "一片祥和的氣氛。",
+      "academicYear": 115,
+      "grade": 3,
+      "lesson": "L12",
+      "canonicalId": "idiom-000332",
+      "batchId": "115-g3-upper-final-batch1",
+      "sourceRecordId": "G3-115U-L12-01",
+      "sourceRowNumber": 1,
+      "anchorCharacter": "團",
+      "sourceDocumentId": "g3-115-upper-final-page-6",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g3-115-upper-final-page-6",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄧˋ ㄊㄨㄢˊ ㄏㄜˊ ㄑㄧˋ",
+        "baseReading": "ㄧ ㄊㄨㄢˊ ㄏㄜˊ ㄑㄧˋ",
+        "textbook": {
+          "reading": "ㄧˋ ㄊㄨㄢˊ ㄏㄜˊ ㄑㄧˋ",
+          "sourceDocumentId": "g3-115-upper-final-page-6",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄧ ㄊㄨㄢˊ ㄏㄜˊ ㄑㄧˋ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=40047"
+        },
+        "candidateReading": "ㄧ ㄊㄨㄢˊ ㄏㄜˊ ㄑㄧˋ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；一的教材變調及辭典本調分開保存。"
+      },
+      "examples": [
+        {
+          "id": "g3-l12-01-final-batch1",
+          "text": "聚餐時大家有說有笑，沒有爭吵，整個餐桌上＿＿＿＿。",
+          "answerId": "g3-l12-01",
+          "answer": "一團和氣",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G3-115U-L12-01",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G3甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 3,
+              "lessonCode": "L12",
+              "batchId": "115-g3-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [
+              "相敬如賓"
+            ],
+            "excludedOptionIds": [
+              "idiom-000172"
+            ],
+            "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g3-l12-02",
+      "term": "潛移默化",
+      "definition": "人的思想、性格或習慣受到影響，不知不覺中起了變化。",
+      "academicYear": 115,
+      "grade": 3,
+      "lesson": "L12",
+      "canonicalId": "idiom-000180",
+      "batchId": "115-g3-upper-final-batch1",
+      "sourceRecordId": "G3-115U-L12-02",
+      "sourceRowNumber": 2,
+      "anchorCharacter": "默",
+      "sourceDocumentId": "g3-115-upper-final-page-7",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g3-115-upper-final-page-7",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄑㄧㄢˊ ㄧˊ ㄇㄛˋ ㄏㄨㄚˋ",
+        "baseReading": "ㄑㄧㄢˊ ㄧˊ ㄇㄛˋ ㄏㄨㄚˋ",
+        "textbook": {
+          "reading": "ㄑㄧㄢˊ ㄧˊ ㄇㄛˋ ㄏㄨㄚˋ",
+          "sourceDocumentId": "g3-115-upper-final-page-7",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄑㄧㄢˊ ㄧˊ ㄇㄛˋ ㄏㄨㄚˋ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=25257&la=0&powerMode=0"
+        },
+        "candidateReading": "ㄑㄧㄢˊ ㄧˊ ㄇㄛˋ ㄏㄨㄚˋ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；一的教材變調及辭典本調分開保存。"
+      },
+      "examples": [
+        {
+          "id": "g3-l12-02-final-batch1",
+          "text": "爸爸每天閱讀，我看著看著也慢慢養成讀書習慣，這就是＿＿＿＿的影響。",
+          "answerId": "g3-l12-02",
+          "answer": "潛移默化",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G3-115U-L12-02",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G3甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 3,
+              "lessonCode": "L12",
+              "batchId": "115-g3-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [
+              "發人深省"
+            ],
+            "excludedOptionIds": [
+              "idiom-000161"
+            ],
+            "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g3-l12-03",
+      "term": "人去樓空",
+      "definition": "表示舊地重遊時人事已非，或對故人的思念。",
+      "academicYear": 115,
+      "grade": 3,
+      "lesson": "L12",
+      "canonicalId": "idiom-000125",
+      "batchId": "115-g3-upper-final-batch1",
+      "sourceRecordId": "G3-115U-L12-03",
+      "sourceRowNumber": 3,
+      "anchorCharacter": "樓",
+      "sourceDocumentId": "g3-115-upper-final-page-7",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g3-115-upper-final-page-7",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄖㄣˊ ㄑㄩˋ ㄌㄡˊ ㄎㄨㄥ",
+        "baseReading": "ㄖㄣˊ ㄑㄩˋ ㄌㄡˊ ㄎㄨㄥ",
+        "textbook": {
+          "reading": "ㄖㄣˊ ㄑㄩˋ ㄌㄡˊ ㄎㄨㄥ",
+          "sourceDocumentId": "g3-115-upper-final-page-7",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄖㄣˊ ㄑㄩˋ ㄌㄡˊ ㄎㄨㄥ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=36123&la=0&powerMode=0"
+        },
+        "candidateReading": "ㄖㄣˊ ㄑㄩˋ ㄌㄡˊ ㄎㄨㄥ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；一的教材變調及辭典本調分開保存。"
+      },
+      "examples": [
+        {
+          "id": "g3-l12-03-final-batch1",
+          "text": "多年後，我回到以前的鄰居家探望，才發現他們早已搬走，只剩空屋，真是＿＿＿＿。",
+          "answerId": "g3-l12-03",
+          "answer": "人去樓空",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G3-115U-L12-03",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G3甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 3,
+              "lessonCode": "L12",
+              "batchId": "115-g3-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [],
+            "excludedOptionIds": [],
+            "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g3-l12-04",
+      "term": "一視同仁",
+      "definition": "平等對待，毫無歧視。",
+      "academicYear": 115,
+      "grade": 3,
+      "lesson": "L12",
+      "canonicalId": "idiom-000333",
+      "batchId": "115-g3-upper-final-batch1",
+      "sourceRecordId": "G3-115U-L12-04",
+      "sourceRowNumber": 4,
+      "anchorCharacter": "視",
+      "sourceDocumentId": "g3-115-upper-final-page-7",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g3-115-upper-final-page-7",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄧˊ ㄕˋ ㄊㄨㄥˊ ㄖㄣˊ",
+        "baseReading": "ㄧ ㄕˋ ㄊㄨㄥˊ ㄖㄣˊ",
+        "textbook": {
+          "reading": "ㄧˊ ㄕˋ ㄊㄨㄥˊ ㄖㄣˊ",
+          "sourceDocumentId": "g3-115-upper-final-page-7",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄧ ㄕˋ ㄊㄨㄥˊ ㄖㄣˊ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=40180&la=0&powerMode=0"
+        },
+        "candidateReading": "ㄧ ㄕˋ ㄊㄨㄥˊ ㄖㄣˊ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；一的教材變調及辭典本調分開保存。"
+      },
+      "examples": [
+        {
+          "id": "g3-l12-04-final-batch1",
+          "text": "老師對每位學生都用相同的標準給分，不偏袒任何人，做到＿＿＿＿。",
+          "answerId": "g3-l12-04",
+          "answer": "一視同仁",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G3-115U-L12-04",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G3甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 3,
+              "lessonCode": "L12",
+              "batchId": "115-g3-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [],
+            "excludedOptionIds": [],
+            "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    }
+  ]
+}

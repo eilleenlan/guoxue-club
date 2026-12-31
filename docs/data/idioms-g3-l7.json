@@ -1,0 +1,376 @@
+{
+  "schemaVersion": 1,
+  "kind": "idiom-gap-fill",
+  "status": "approved",
+  "sourceDescription": "媽媽本次G3甲乙本第一批教材原圖；練習僅採自編情境，原教材造句私人封存。",
+  "publicationApproval": {
+    "status": "approved",
+    "confirmedBy": "媽媽",
+    "confirmedAt": "2026-12-31",
+    "approvalScope": "release-with-ai-content-check",
+    "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+    "fullTextHumanReview": false,
+    "mobilePhysicalReview": false,
+    "additionalManualReview": "waived",
+    "source": "G3甲乙本第一批正式發布授權"
+  },
+  "lesson": {
+    "academicYear": 115,
+    "grade": 3,
+    "code": "L7",
+    "questionCount": 2,
+    "optionCount": 4,
+    "textbook": {
+      "publisher": null,
+      "volume": null,
+      "title": "風的味道",
+      "section": "甲乙本／成語小站"
+    }
+  },
+  "entries": [
+    {
+      "id": "g3-l7-01",
+      "term": "乘風破浪",
+      "definition": "順著風，破浪前進。後亦比喻人志向遠大，不畏艱難，奮勇前進。",
+      "academicYear": 115,
+      "grade": 3,
+      "lesson": "L7",
+      "canonicalId": "idiom-000159",
+      "batchId": "115-g3-upper-final-batch1",
+      "sourceRecordId": "G3-115U-L07-01",
+      "sourceRowNumber": 1,
+      "anchorCharacter": "乘",
+      "sourceDocumentId": "g3-115-upper-final-page-1",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g3-115-upper-final-page-1",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄔㄥˊ ㄈㄥ ㄆㄛˋ ㄌㄤˋ",
+        "baseReading": "ㄔㄥˊ ㄈㄥ ㄆㄛˋ ㄌㄤˋ",
+        "textbook": {
+          "reading": "ㄔㄥˊ ㄈㄥ ㄆㄛˋ ㄌㄤˋ",
+          "sourceDocumentId": "g3-115-upper-final-page-1",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄔㄥˊ ㄈㄥ ㄆㄛˋ ㄌㄤˋ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=32411"
+        },
+        "candidateReading": "ㄔㄥˊ ㄈㄥ ㄆㄛˋ ㄌㄤˋ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；一的教材變調及辭典本調分開保存。"
+      },
+      "examples": [
+        {
+          "id": "g3-l7-01-final-batch1",
+          "text": "小船順著海風向前航行，穿過一道又一道浪花，真有＿＿＿＿的氣勢。",
+          "answerId": "g3-l7-01",
+          "answer": "乘風破浪",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G3-115U-L07-01",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G3甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 3,
+              "lessonCode": "L7",
+              "batchId": "115-g3-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [],
+            "excludedOptionIds": [],
+            "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g3-l7-02",
+      "term": "野心勃勃",
+      "definition": "形容狂妄非分之心或企圖。",
+      "academicYear": 115,
+      "grade": 3,
+      "lesson": "L7",
+      "canonicalId": "idiom-000160",
+      "batchId": "115-g3-upper-final-batch1",
+      "sourceRecordId": "G3-115U-L07-02",
+      "sourceRowNumber": 2,
+      "anchorCharacter": "野",
+      "sourceDocumentId": "g3-115-upper-final-page-1",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g3-115-upper-final-page-1",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄧㄝˇ ㄒㄧㄣ ㄅㄛˊ ㄅㄛˊ",
+        "baseReading": "ㄧㄝˇ ㄒㄧㄣ ㄅㄛˊ ㄅㄛˊ",
+        "textbook": {
+          "reading": "ㄧㄝˇ ㄒㄧㄣ ㄅㄛˊ ㄅㄛˊ",
+          "sourceDocumentId": "g3-115-upper-final-page-1",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄧㄝˇ ㄒㄧㄣ ㄅㄛˊ ㄅㄛˊ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=40902&la=0&powerMode=0"
+        },
+        "candidateReading": "ㄧㄝˇ ㄒㄧㄣ ㄅㄛˊ ㄅㄛˊ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；一的教材變調及辭典本調分開保存。"
+      },
+      "examples": [
+        {
+          "id": "g3-l7-02-final-batch1",
+          "text": "故事裡的大臣不滿足於原有地位，還想奪取不屬於自己的權力，真是＿＿＿＿。",
+          "answerId": "g3-l7-02",
+          "answer": "野心勃勃",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G3-115U-L07-02",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G3甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 3,
+              "lessonCode": "L7",
+              "batchId": "115-g3-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [],
+            "excludedOptionIds": [],
+            "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g3-l7-03",
+      "term": "發人深省",
+      "definition": "啟發人深刻思考而有所醒悟。",
+      "academicYear": 115,
+      "grade": 3,
+      "lesson": "L7",
+      "canonicalId": "idiom-000161",
+      "batchId": "115-g3-upper-final-batch1",
+      "sourceRecordId": "G3-115U-L07-03",
+      "sourceRowNumber": 3,
+      "anchorCharacter": "深",
+      "sourceDocumentId": "g3-115-upper-final-page-1",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g3-115-upper-final-page-1",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄈㄚ ㄖㄣˊ ㄕㄣ ㄒㄧㄥˇ",
+        "baseReading": "ㄈㄚ ㄖㄣˊ ㄕㄣ ㄒㄧㄥˇ",
+        "textbook": {
+          "reading": "ㄈㄚ ㄖㄣˊ ㄕㄣ ㄒㄧㄥˇ",
+          "sourceDocumentId": "g3-115-upper-final-page-1",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄈㄚ ㄖㄣˊ ㄕㄣ ㄒㄧㄥˇ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=5194&la=0&powerMode=0"
+        },
+        "candidateReading": "ㄈㄚ ㄖㄣˊ ㄕㄣ ㄒㄧㄥˇ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；一的教材變調及辭典本調分開保存。"
+      },
+      "examples": [
+        {
+          "id": "g3-l7-03-final-batch1",
+          "text": "這篇故事讓我重新思考自己對朋友的態度，十分＿＿＿＿。",
+          "answerId": "g3-l7-03",
+          "answer": "發人深省",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G3-115U-L07-03",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G3甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 3,
+              "lessonCode": "L7",
+              "batchId": "115-g3-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [
+              "潛移默化"
+            ],
+            "excludedOptionIds": [
+              "idiom-000180"
+            ],
+            "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g3-l7-04",
+      "term": "欣欣向榮",
+      "definition": "草木生長繁盛的樣子。比喻事物蓬勃發展、繁榮興盛。",
+      "academicYear": 115,
+      "grade": 3,
+      "lesson": "L7",
+      "canonicalId": "idiom-000325",
+      "batchId": "115-g3-upper-final-batch1",
+      "sourceRecordId": "G3-115U-L07-04",
+      "sourceRowNumber": 4,
+      "anchorCharacter": "欣",
+      "sourceDocumentId": "g3-115-upper-final-page-1",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g3-115-upper-final-page-1",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄒㄧㄣ ㄒㄧㄣ ㄒㄧㄤˋ ㄖㄨㄥˊ",
+        "baseReading": "ㄒㄧㄣ ㄒㄧㄣ ㄒㄧㄤˋ ㄖㄨㄥˊ",
+        "textbook": {
+          "reading": "ㄒㄧㄣ ㄒㄧㄣ ㄒㄧㄤˋ ㄖㄨㄥˊ",
+          "sourceDocumentId": "g3-115-upper-final-page-1",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "重編國語辭典修訂本",
+          "reading": "ㄒㄧㄣ ㄒㄧㄣ ㄒㄧㄤˋ ㄖㄨㄥˊ",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=109048"
+        },
+        "candidateReading": "ㄒㄧㄣ ㄒㄧㄣ ㄒㄧㄤˋ ㄖㄨㄥˊ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；一的教材變調及辭典本調分開保存。"
+      },
+      "examples": [
+        {
+          "id": "g3-l7-04-final-batch1",
+          "text": "春天到了，花草樹木茂盛生長，公園呈現一片＿＿＿＿的景象。",
+          "answerId": "g3-l7-04",
+          "answer": "欣欣向榮",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G3-115U-L07-04",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G3甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 3,
+              "lessonCode": "L7",
+              "batchId": "115-g3-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [],
+            "excludedOptionIds": [],
+            "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+{
+  "schemaVersion": 1,
+  "kind": "idiom-gap-fill",
+  "status": "approved",
+  "sourceDescription": "媽媽本次G3甲乙本第一批教材原圖；練習僅採自編情境，原教材造句私人封存。",
+  "publicationApproval": {
+    "status": "approved",
+    "confirmedBy": "媽媽",
+    "confirmedAt": "2026-12-31",
+    "approvalScope": "release-with-ai-content-check",
+    "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+    "fullTextHumanReview": false,
+    "mobilePhysicalReview": false,
+    "additionalManualReview": "waived",
+    "source": "G3甲乙本第一批正式發布授權"
+  },
+  "lesson": {
+    "academicYear": 115,
+    "grade": 3,
+    "code": "L11",
+    "questionCount": 2,
+    "optionCount": 4,
+    "textbook": {
+      "publisher": null,
+      "volume": null,
+      "title": "一路平安",
+      "section": "甲乙本／成語小站"
+    }
+  },
+  "entries": [
+    {
+      "id": "g3-l11-01",
+      "term": "斬草除根",
+      "definition": "要砍除雜草，必須除去其根部，以免再長。比喻除去禍根，不留後患。",
+      "academicYear": 115,
+      "grade": 3,
+      "lesson": "L11",
+      "canonicalId": "idiom-000173",
+      "batchId": "115-g3-upper-final-batch1",
+      "sourceRecordId": "G3-115U-L11-01",
+      "sourceRowNumber": 1,
+      "anchorCharacter": "除",
+      "sourceDocumentId": "g3-115-upper-final-page-5",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g3-115-upper-final-page-5",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄓㄢˇ ㄘㄠˇ ㄔㄨˊ ㄍㄣ",
+        "baseReading": "ㄓㄢˇ ㄘㄠˇ ㄔㄨˊ ㄍㄣ",
+        "textbook": {
+          "reading": "ㄓㄢˇ ㄘㄠˇ ㄔㄨˊ ㄍㄣ",
+          "sourceDocumentId": "g3-115-upper-final-page-5",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄓㄢˇ ㄘㄠˇ ㄔㄨˊ ㄍㄣ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=29838&la=0&powerMode=0"
+        },
+        "candidateReading": "ㄓㄢˇ ㄘㄠˇ ㄔㄨˊ ㄍㄣ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；一的教材變調及辭典本調分開保存。"
+      },
+      "examples": [
+        {
+          "id": "g3-l11-01-final-batch1",
+          "text": "為了不讓雜草再次長出來，園丁連草根一起拔除，做到＿＿＿＿。",
+          "answerId": "g3-l11-01",
+          "answer": "斬草除根",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G3-115U-L11-01",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G3甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 3,
+              "lessonCode": "L11",
+              "batchId": "115-g3-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [],
+            "excludedOptionIds": [],
+            "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g3-l11-02",
+      "term": "烏煙瘴氣",
+      "definition": "形容人事或氣氛黑暗混亂。",
+      "academicYear": 115,
+      "grade": 3,
+      "lesson": "L11",
+      "canonicalId": "idiom-000174",
+      "batchId": "115-g3-upper-final-batch1",
+      "sourceRecordId": "G3-115U-L11-02",
+      "sourceRowNumber": 2,
+      "anchorCharacter": "煙",
+      "sourceDocumentId": "g3-115-upper-final-page-5",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g3-115-upper-final-page-5",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄨ ㄧㄢ ㄓㄤˋ ㄑㄧˋ",
+        "baseReading": "ㄨ ㄧㄢ ㄓㄤˋ ㄑㄧˋ",
+        "textbook": {
+          "reading": "ㄨ ㄧㄢ ㄓㄤˋ ㄑㄧˋ",
+          "sourceDocumentId": "g3-115-upper-final-page-5",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄨ ㄧㄢ ㄓㄤˋ ㄑㄧˋ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=42662"
+        },
+        "candidateReading": "ㄨ ㄧㄢ ㄓㄤˋ ㄑㄧˋ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；一的教材變調及辭典本調分開保存。"
+      },
+      "examples": [
+        {
+          "id": "g3-l11-02-final-batch1",
+          "text": "原本安靜的會場突然有人大吵大鬧，秩序混亂，整個場面被弄得＿＿＿＿。",
+          "answerId": "g3-l11-02",
+          "answer": "烏煙瘴氣",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G3-115U-L11-02",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G3甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 3,
+              "lessonCode": "L11",
+              "batchId": "115-g3-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [],
+            "excludedOptionIds": [],
+            "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g3-l11-03",
+      "term": "幸災樂禍",
+      "definition": "指對於他人的不幸遭遇引以為樂。",
+      "academicYear": 115,
+      "grade": 3,
+      "lesson": "L11",
+      "canonicalId": "idiom-000176",
+      "batchId": "115-g3-upper-final-batch1",
+      "sourceRecordId": "G3-115U-L11-03",
+      "sourceRowNumber": 3,
+      "anchorCharacter": "幸",
+      "sourceDocumentId": "g3-115-upper-final-page-5",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g3-115-upper-final-page-5",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄒㄧㄥˋ ㄗㄞ ㄌㄜˋ ㄏㄨㄛˋ",
+        "baseReading": "ㄒㄧㄥˋ ㄗㄞ ㄌㄜˋ ㄏㄨㄛˋ",
+        "textbook": {
+          "reading": "ㄒㄧㄥˋ ㄗㄞ ㄌㄜˋ ㄏㄨㄛˋ",
+          "sourceDocumentId": "g3-115-upper-final-page-5",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄒㄧㄥˋ ㄗㄞ ㄌㄜˋ ㄏㄨㄛˋ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=28332&la=0&powerMode=0"
+        },
+        "candidateReading": "ㄒㄧㄥˋ ㄗㄞ ㄌㄜˋ ㄏㄨㄛˋ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；一的教材變調及辭典本調分開保存。"
+      },
+      "examples": [
+        {
+          "id": "g3-l11-03-final-batch1",
+          "text": "同學跌倒受傷，有人不但不同情，還開心地嘲笑他，這是＿＿＿＿的行為。",
+          "answerId": "g3-l11-03",
+          "answer": "幸災樂禍",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G3-115U-L11-03",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G3甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 3,
+              "lessonCode": "L11",
+              "batchId": "115-g3-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [
+              "隔岸觀火"
+            ],
+            "excludedOptionIds": [
+              "idiom-000328"
+            ],
+            "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g3-l11-04",
+      "term": "七零八落",
+      "definition": "形容零散的樣子。",
+      "academicYear": 115,
+      "grade": 3,
+      "lesson": "L11",
+      "canonicalId": "idiom-000177",
+      "batchId": "115-g3-upper-final-batch1",
+      "sourceRecordId": "G3-115U-L11-04",
+      "sourceRowNumber": 4,
+      "anchorCharacter": "零",
+      "sourceDocumentId": "g3-115-upper-final-page-5",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g3-115-upper-final-page-5",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄑㄧ ㄌㄧㄥˊ ㄅㄚ ㄌㄨㄛˋ",
+        "baseReading": "ㄑㄧ ㄌㄧㄥˊ ㄅㄚ ㄌㄨㄛˋ",
+        "textbook": {
+          "reading": "ㄑㄧ ㄌㄧㄥˊ ㄅㄚ ㄌㄨㄛˋ",
+          "sourceDocumentId": "g3-115-upper-final-page-5",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄑㄧ ㄌㄧㄥˊ ㄅㄚ ㄌㄨㄛˋ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=24348&la=0&powerMode=0"
+        },
+        "candidateReading": "ㄑㄧ ㄌㄧㄥˊ ㄅㄚ ㄌㄨㄛˋ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；一的教材變調及辭典本調分開保存。"
+      },
+      "examples": [
+        {
+          "id": "g3-l11-04-final-batch1",
+          "text": "玩具原本整齊排在架上，現在卻散落在房間各個角落，＿＿＿＿。",
+          "answerId": "g3-l11-04",
+          "answer": "七零八落",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G3-115U-L11-04",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G3甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 3,
+              "lessonCode": "L11",
+              "batchId": "115-g3-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [],
+            "excludedOptionIds": [],
+            "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -7279,6 +7279,852 @@
         "originalText": "原本的設計完全不合需求，大家決定放棄舊方案，＿＿，從頭設計新作品。",
         "reason": "區分同課捲土重來與另起爐灶：原團隊失敗後再戰／離開舊團體自立門戶。"
       }
+    },
+    {
+      "questionId": "question-000279",
+      "idiomId": "idiom-000159",
+      "answerId": "idiom-000159",
+      "answer": "乘風破浪",
+      "text": "小船順著海風向前航行，穿過一道又一道浪花，真有＿＿＿＿的氣勢。",
+      "source": "姐姐自編情境，非教材造句",
+      "sourceRecordId": "G3-115U-L07-01",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 3,
+          "lessonCode": "L7",
+          "batchId": "115-g3-upper-final-batch1"
+        }
+      ],
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionTerms": [],
+        "excludedOptionIds": [],
+        "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+      }
+    },
+    {
+      "questionId": "question-000280",
+      "idiomId": "idiom-000160",
+      "answerId": "idiom-000160",
+      "answer": "野心勃勃",
+      "text": "故事裡的大臣不滿足於原有地位，還想奪取不屬於自己的權力，真是＿＿＿＿。",
+      "source": "姐姐自編情境，非教材造句",
+      "sourceRecordId": "G3-115U-L07-02",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 3,
+          "lessonCode": "L7",
+          "batchId": "115-g3-upper-final-batch1"
+        }
+      ],
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionTerms": [],
+        "excludedOptionIds": [],
+        "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+      }
+    },
+    {
+      "questionId": "question-000281",
+      "idiomId": "idiom-000161",
+      "answerId": "idiom-000161",
+      "answer": "發人深省",
+      "text": "這篇故事讓我重新思考自己對朋友的態度，十分＿＿＿＿。",
+      "source": "姐姐自編情境，非教材造句",
+      "sourceRecordId": "G3-115U-L07-03",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 3,
+          "lessonCode": "L7",
+          "batchId": "115-g3-upper-final-batch1"
+        }
+      ],
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionTerms": [
+          "潛移默化"
+        ],
+        "excludedOptionIds": [
+          "idiom-000180"
+        ],
+        "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+      }
+    },
+    {
+      "questionId": "question-000282",
+      "idiomId": "idiom-000325",
+      "answerId": "idiom-000325",
+      "answer": "欣欣向榮",
+      "text": "春天到了，花草樹木茂盛生長，公園呈現一片＿＿＿＿的景象。",
+      "source": "姐姐自編情境，非教材造句",
+      "sourceRecordId": "G3-115U-L07-04",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 3,
+          "lessonCode": "L7",
+          "batchId": "115-g3-upper-final-batch1"
+        }
+      ],
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionTerms": [],
+        "excludedOptionIds": [],
+        "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+      }
+    },
+    {
+      "questionId": "question-000283",
+      "idiomId": "idiom-000073",
+      "answerId": "idiom-000073",
+      "answer": "寄人籬下",
+      "text": "故事中的人物失去住所，暫時依靠別人的生活照應，過著＿＿＿＿的日子。",
+      "source": "姐姐自編情境，非教材造句",
+      "sourceRecordId": "G3-115U-L08-01",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 3,
+          "lessonCode": "L8",
+          "batchId": "115-g3-upper-final-batch1"
+        }
+      ],
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionTerms": [],
+        "excludedOptionIds": [],
+        "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+      }
+    },
+    {
+      "questionId": "question-000284",
+      "idiomId": "idiom-000163",
+      "answerId": "idiom-000163",
+      "answer": "物以類聚",
+      "text": "教室的圖書按照種類擺放，童話放一起，科學書也放一起，正是＿＿＿＿。",
+      "source": "姐姐自編情境，非教材造句",
+      "sourceRecordId": "G3-115U-L08-02",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 3,
+          "lessonCode": "L8",
+          "batchId": "115-g3-upper-final-batch1"
+        }
+      ],
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionTerms": [],
+        "excludedOptionIds": [],
+        "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+      }
+    },
+    {
+      "questionId": "question-000285",
+      "idiomId": "idiom-000164",
+      "answerId": "idiom-000164",
+      "answer": "守口如瓶",
+      "text": "姐姐請我保密生日驚喜，我答應＿＿＿＿，不把計畫告訴壽星。",
+      "source": "姐姐自編情境，非教材造句",
+      "sourceRecordId": "G3-115U-L08-03",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 3,
+          "lessonCode": "L8",
+          "batchId": "115-g3-upper-final-batch1"
+        }
+      ],
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionTerms": [],
+        "excludedOptionIds": [],
+        "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+      }
+    },
+    {
+      "questionId": "question-000286",
+      "idiomId": "idiom-000165",
+      "answerId": "idiom-000165",
+      "answer": "志同道合",
+      "text": "語文課上，老師問：「哪個成語是指彼此的志趣和理想相同？」小安想到自己和好友都想保護海洋，便回答：「＿＿＿＿。」",
+      "source": "姐姐自編情境，非教材造句",
+      "sourceRecordId": "G3-115U-L08-04",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 3,
+          "lessonCode": "L8",
+          "batchId": "115-g3-upper-final-batch1"
+        }
+      ],
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionTerms": [],
+        "excludedOptionIds": [],
+        "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+      }
+    },
+    {
+      "questionId": "question-000287",
+      "idiomId": "idiom-000166",
+      "answerId": "idiom-000166",
+      "answer": "交頭接耳",
+      "text": "老師正在上課，後排兩個同學把頭靠得很近，小聲說話，正在＿＿＿＿。",
+      "source": "姐姐自編情境，非教材造句",
+      "sourceRecordId": "G3-115U-L09-01",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 3,
+          "lessonCode": "L9",
+          "batchId": "115-g3-upper-final-batch1"
+        }
+      ],
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionTerms": [],
+        "excludedOptionIds": [],
+        "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+      }
+    },
+    {
+      "questionId": "question-000288",
+      "idiomId": "idiom-000326",
+      "answerId": "idiom-000326",
+      "answer": "如影隨形",
+      "text": "小鴨緊緊跟在鴨媽媽身後，不管牠走到哪裡，都＿＿＿＿。",
+      "source": "姐姐自編情境，非教材造句",
+      "sourceRecordId": "G3-115U-L09-02",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 3,
+          "lessonCode": "L9",
+          "batchId": "115-g3-upper-final-batch1"
+        }
+      ],
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionTerms": [
+          "相敬如賓"
+        ],
+        "excludedOptionIds": [
+          "idiom-000172"
+        ],
+        "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+      }
+    },
+    {
+      "questionId": "question-000289",
+      "idiomId": "idiom-000327",
+      "answerId": "idiom-000327",
+      "answer": "夜以繼日",
+      "text": "救援隊輪班工作，從白天到深夜仍不停歇，＿＿＿＿地清理道路。",
+      "source": "姐姐自編情境，非教材造句",
+      "sourceRecordId": "G3-115U-L09-03",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 3,
+          "lessonCode": "L9",
+          "batchId": "115-g3-upper-final-batch1"
+        }
+      ],
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionTerms": [],
+        "excludedOptionIds": [],
+        "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+      }
+    },
+    {
+      "questionId": "question-000290",
+      "idiomId": "idiom-000328",
+      "answerId": "idiom-000328",
+      "answer": "隔岸觀火",
+      "text": "同學遇到困難需要幫忙，我們應伸出援手，而不是＿＿＿＿，假裝與自己無關。",
+      "source": "姐姐自編情境，非教材造句",
+      "sourceRecordId": "G3-115U-L09-04",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 3,
+          "lessonCode": "L9",
+          "batchId": "115-g3-upper-final-batch1"
+        }
+      ],
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionTerms": [
+          "幸災樂禍"
+        ],
+        "excludedOptionIds": [
+          "idiom-000176"
+        ],
+        "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+      }
+    },
+    {
+      "questionId": "question-000291",
+      "idiomId": "idiom-000329",
+      "answerId": "idiom-000329",
+      "answer": "不同凡響",
+      "text": "這幅畫的構圖和色彩都非常出色，與一般作品相比果然＿＿＿＿。",
+      "source": "姐姐自編情境，非教材造句",
+      "sourceRecordId": "G3-115U-L10-01",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 3,
+          "lessonCode": "L10",
+          "batchId": "115-g3-upper-final-batch1"
+        }
+      ],
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionTerms": [],
+        "excludedOptionIds": [],
+        "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+      }
+    },
+    {
+      "questionId": "question-000292",
+      "idiomId": "idiom-000330",
+      "answerId": "idiom-000330",
+      "answer": "有福同享",
+      "text": "我們一起種的草莓豐收了，大家平分甜美的果實，做到＿＿＿＿。",
+      "source": "姐姐自編情境，非教材造句",
+      "sourceRecordId": "G3-115U-L10-02",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 3,
+          "lessonCode": "L10",
+          "batchId": "115-g3-upper-final-batch1"
+        }
+      ],
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionTerms": [],
+        "excludedOptionIds": [],
+        "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+      }
+    },
+    {
+      "questionId": "question-000293",
+      "idiomId": "idiom-000172",
+      "answerId": "idiom-000172",
+      "answer": "相敬如賓",
+      "text": "爺爺奶奶結婚多年，始終互相尊重、以禮相待，＿＿＿＿。",
+      "source": "姐姐自編情境，非教材造句",
+      "sourceRecordId": "G3-115U-L10-03",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 3,
+          "lessonCode": "L10",
+          "batchId": "115-g3-upper-final-batch1"
+        }
+      ],
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionTerms": [
+          "一團和氣",
+          "如影隨形"
+        ],
+        "excludedOptionIds": [
+          "idiom-000332",
+          "idiom-000326"
+        ],
+        "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+      }
+    },
+    {
+      "questionId": "question-000294",
+      "idiomId": "idiom-000331",
+      "answerId": "idiom-000331",
+      "answer": "笑裡藏刀",
+      "text": "故事中的反派表面微笑著向人問好，心裡卻盤算如何陷害對方，真是＿＿＿＿。",
+      "source": "姐姐自編情境，非教材造句",
+      "sourceRecordId": "G3-115U-L10-04",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 3,
+          "lessonCode": "L10",
+          "batchId": "115-g3-upper-final-batch1"
+        }
+      ],
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionTerms": [],
+        "excludedOptionIds": [],
+        "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+      }
+    },
+    {
+      "questionId": "question-000295",
+      "idiomId": "idiom-000173",
+      "answerId": "idiom-000173",
+      "answer": "斬草除根",
+      "text": "為了不讓雜草再次長出來，園丁連草根一起拔除，做到＿＿＿＿。",
+      "source": "姐姐自編情境，非教材造句",
+      "sourceRecordId": "G3-115U-L11-01",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 3,
+          "lessonCode": "L11",
+          "batchId": "115-g3-upper-final-batch1"
+        }
+      ],
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionTerms": [],
+        "excludedOptionIds": [],
+        "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+      }
+    },
+    {
+      "questionId": "question-000296",
+      "idiomId": "idiom-000174",
+      "answerId": "idiom-000174",
+      "answer": "烏煙瘴氣",
+      "text": "原本安靜的會場突然有人大吵大鬧，秩序混亂，整個場面被弄得＿＿＿＿。",
+      "source": "姐姐自編情境，非教材造句",
+      "sourceRecordId": "G3-115U-L11-02",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 3,
+          "lessonCode": "L11",
+          "batchId": "115-g3-upper-final-batch1"
+        }
+      ],
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionTerms": [],
+        "excludedOptionIds": [],
+        "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+      }
+    },
+    {
+      "questionId": "question-000297",
+      "idiomId": "idiom-000176",
+      "answerId": "idiom-000176",
+      "answer": "幸災樂禍",
+      "text": "同學跌倒受傷，有人不但不同情，還開心地嘲笑他，這是＿＿＿＿的行為。",
+      "source": "姐姐自編情境，非教材造句",
+      "sourceRecordId": "G3-115U-L11-03",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 3,
+          "lessonCode": "L11",
+          "batchId": "115-g3-upper-final-batch1"
+        }
+      ],
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionTerms": [
+          "隔岸觀火"
+        ],
+        "excludedOptionIds": [
+          "idiom-000328"
+        ],
+        "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+      }
+    },
+    {
+      "questionId": "question-000298",
+      "idiomId": "idiom-000177",
+      "answerId": "idiom-000177",
+      "answer": "七零八落",
+      "text": "玩具原本整齊排在架上，現在卻散落在房間各個角落，＿＿＿＿。",
+      "source": "姐姐自編情境，非教材造句",
+      "sourceRecordId": "G3-115U-L11-04",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 3,
+          "lessonCode": "L11",
+          "batchId": "115-g3-upper-final-batch1"
+        }
+      ],
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionTerms": [],
+        "excludedOptionIds": [],
+        "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+      }
+    },
+    {
+      "questionId": "question-000299",
+      "idiomId": "idiom-000332",
+      "answerId": "idiom-000332",
+      "answer": "一團和氣",
+      "text": "聚餐時大家有說有笑，沒有爭吵，整個餐桌上＿＿＿＿。",
+      "source": "姐姐自編情境，非教材造句",
+      "sourceRecordId": "G3-115U-L12-01",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 3,
+          "lessonCode": "L12",
+          "batchId": "115-g3-upper-final-batch1"
+        }
+      ],
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionTerms": [
+          "相敬如賓"
+        ],
+        "excludedOptionIds": [
+          "idiom-000172"
+        ],
+        "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+      }
+    },
+    {
+      "questionId": "question-000300",
+      "idiomId": "idiom-000180",
+      "answerId": "idiom-000180",
+      "answer": "潛移默化",
+      "text": "爸爸每天閱讀，我看著看著也慢慢養成讀書習慣，這就是＿＿＿＿的影響。",
+      "source": "姐姐自編情境，非教材造句",
+      "sourceRecordId": "G3-115U-L12-02",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 3,
+          "lessonCode": "L12",
+          "batchId": "115-g3-upper-final-batch1"
+        }
+      ],
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionTerms": [
+          "發人深省"
+        ],
+        "excludedOptionIds": [
+          "idiom-000161"
+        ],
+        "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+      }
+    },
+    {
+      "questionId": "question-000301",
+      "idiomId": "idiom-000125",
+      "answerId": "idiom-000125",
+      "answer": "人去樓空",
+      "text": "多年後，我回到以前的鄰居家探望，才發現他們早已搬走，只剩空屋，真是＿＿＿＿。",
+      "source": "姐姐自編情境，非教材造句",
+      "sourceRecordId": "G3-115U-L12-03",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 3,
+          "lessonCode": "L12",
+          "batchId": "115-g3-upper-final-batch1"
+        }
+      ],
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionTerms": [],
+        "excludedOptionIds": [],
+        "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+      }
+    },
+    {
+      "questionId": "question-000302",
+      "idiomId": "idiom-000333",
+      "answerId": "idiom-000333",
+      "answer": "一視同仁",
+      "text": "老師對每位學生都用相同的標準給分，不偏袒任何人，做到＿＿＿＿。",
+      "source": "姐姐自編情境，非教材造句",
+      "sourceRecordId": "G3-115U-L12-04",
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "applicability": [
+        {
+          "academicYear": 115,
+          "grade": 3,
+          "lessonCode": "L12",
+          "batchId": "115-g3-upper-final-batch1"
+        }
+      ],
+      "semanticReview": {
+        "status": "ai-reviewed",
+        "excludedOptionTerms": [],
+        "excludedOptionIds": [],
+        "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+      }
     }
   ]
 }

@@ -1,0 +1,378 @@
+{
+  "schemaVersion": 1,
+  "kind": "idiom-gap-fill",
+  "status": "approved",
+  "sourceDescription": "媽媽本次G3甲乙本第一批教材原圖；練習僅採自編情境，原教材造句私人封存。",
+  "publicationApproval": {
+    "status": "approved",
+    "confirmedBy": "媽媽",
+    "confirmedAt": "2026-12-31",
+    "approvalScope": "release-with-ai-content-check",
+    "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+    "fullTextHumanReview": false,
+    "mobilePhysicalReview": false,
+    "additionalManualReview": "waived",
+    "source": "G3甲乙本第一批正式發布授權"
+  },
+  "lesson": {
+    "academicYear": 115,
+    "grade": 3,
+    "code": "L10",
+    "questionCount": 2,
+    "optionCount": 4,
+    "textbook": {
+      "publisher": null,
+      "volume": null,
+      "title": "秋千上的婚禮",
+      "section": "甲乙本／成語小站"
+    }
+  },
+  "entries": [
+    {
+      "id": "g3-l10-01",
+      "term": "不同凡響",
+      "definition": "比一般事物出色、不平凡。",
+      "academicYear": 115,
+      "grade": 3,
+      "lesson": "L10",
+      "canonicalId": "idiom-000329",
+      "batchId": "115-g3-upper-final-batch1",
+      "sourceRecordId": "G3-115U-L10-01",
+      "sourceRowNumber": 1,
+      "anchorCharacter": "響",
+      "sourceDocumentId": "g3-115-upper-final-page-4",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g3-115-upper-final-page-4",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄅㄨˋ ㄊㄨㄥˊ ㄈㄢˊ ㄒㄧㄤˇ",
+        "baseReading": "ㄅㄨˋ ㄊㄨㄥˊ ㄈㄢˊ ㄒㄧㄤˇ",
+        "textbook": {
+          "reading": "ㄅㄨˋ ㄊㄨㄥˊ ㄈㄢˊ ㄒㄧㄤˇ",
+          "sourceDocumentId": "g3-115-upper-final-page-4",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄅㄨˋ ㄊㄨㄥˊ ㄈㄢˊ ㄒㄧㄤˇ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=1984&la=0&powerMode=0"
+        },
+        "candidateReading": "ㄅㄨˋ ㄊㄨㄥˊ ㄈㄢˊ ㄒㄧㄤˇ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；一的教材變調及辭典本調分開保存。"
+      },
+      "examples": [
+        {
+          "id": "g3-l10-01-final-batch1",
+          "text": "這幅畫的構圖和色彩都非常出色，與一般作品相比果然＿＿＿＿。",
+          "answerId": "g3-l10-01",
+          "answer": "不同凡響",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G3-115U-L10-01",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G3甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 3,
+              "lessonCode": "L10",
+              "batchId": "115-g3-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [],
+            "excludedOptionIds": [],
+            "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g3-l10-02",
+      "term": "有福同享",
+      "definition": "共同分享幸福、成果。",
+      "academicYear": 115,
+      "grade": 3,
+      "lesson": "L10",
+      "canonicalId": "idiom-000330",
+      "batchId": "115-g3-upper-final-batch1",
+      "sourceRecordId": "G3-115U-L10-02",
+      "sourceRowNumber": 2,
+      "anchorCharacter": "福",
+      "sourceDocumentId": "g3-115-upper-final-page-4",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g3-115-upper-final-page-4",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄧㄡˇ ㄈㄨˊ ㄊㄨㄥˊ ㄒㄧㄤˇ",
+        "baseReading": "ㄧㄡˇ ㄈㄨˊ ㄊㄨㄥˊ ㄒㄧㄤˇ",
+        "textbook": {
+          "reading": "ㄧㄡˇ ㄈㄨˊ ㄊㄨㄥˊ ㄒㄧㄤˇ",
+          "sourceDocumentId": "g3-115-upper-final-page-4",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄧㄡˇ ㄈㄨˊ ㄊㄨㄥˊ ㄒㄧㄤˇ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=41421&la=0&powerMode=0"
+        },
+        "candidateReading": "ㄧㄡˇ ㄈㄨˊ ㄊㄨㄥˊ ㄒㄧㄤˇ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；一的教材變調及辭典本調分開保存。"
+      },
+      "examples": [
+        {
+          "id": "g3-l10-02-final-batch1",
+          "text": "我們一起種的草莓豐收了，大家平分甜美的果實，做到＿＿＿＿。",
+          "answerId": "g3-l10-02",
+          "answer": "有福同享",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G3-115U-L10-02",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G3甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 3,
+              "lessonCode": "L10",
+              "batchId": "115-g3-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [],
+            "excludedOptionIds": [],
+            "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g3-l10-03",
+      "term": "相敬如賓",
+      "definition": "形容夫妻間相處融洽，互相敬愛，如同對待賓客一樣。",
+      "academicYear": 115,
+      "grade": 3,
+      "lesson": "L10",
+      "canonicalId": "idiom-000172",
+      "batchId": "115-g3-upper-final-batch1",
+      "sourceRecordId": "G3-115U-L10-03",
+      "sourceRowNumber": 3,
+      "anchorCharacter": "敬",
+      "sourceDocumentId": "g3-115-upper-final-page-4",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g3-115-upper-final-page-4",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄒㄧㄤ ㄐㄧㄥˋ ㄖㄨˊ ㄅㄧㄣ",
+        "baseReading": "ㄒㄧㄤ ㄐㄧㄥˋ ㄖㄨˊ ㄅㄧㄣ",
+        "textbook": {
+          "reading": "ㄒㄧㄤ ㄐㄧㄥˋ ㄖㄨˊ ㄅㄧㄣ",
+          "sourceDocumentId": "g3-115-upper-final-page-4",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄒㄧㄤ ㄐㄧㄥˋ ㄖㄨˊ ㄅㄧㄣ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=27883&la=0&powerMode=0"
+        },
+        "candidateReading": "ㄒㄧㄤ ㄐㄧㄥˋ ㄖㄨˊ ㄅㄧㄣ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；一的教材變調及辭典本調分開保存。"
+      },
+      "examples": [
+        {
+          "id": "g3-l10-03-final-batch1",
+          "text": "爺爺奶奶結婚多年，始終互相尊重、以禮相待，＿＿＿＿。",
+          "answerId": "g3-l10-03",
+          "answer": "相敬如賓",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G3-115U-L10-03",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G3甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 3,
+              "lessonCode": "L10",
+              "batchId": "115-g3-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [
+              "一團和氣",
+              "如影隨形"
+            ],
+            "excludedOptionIds": [
+              "idiom-000332",
+              "idiom-000326"
+            ],
+            "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g3-l10-04",
+      "term": "笑裡藏刀",
+      "definition": "比喻外貌和善可親，內心卻陰險。",
+      "academicYear": 115,
+      "grade": 3,
+      "lesson": "L10",
+      "canonicalId": "idiom-000331",
+      "batchId": "115-g3-upper-final-batch1",
+      "sourceRecordId": "G3-115U-L10-04",
+      "sourceRowNumber": 4,
+      "anchorCharacter": "藏",
+      "sourceDocumentId": "g3-115-upper-final-page-4",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g3-115-upper-final-page-4",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄒㄧㄠˋ ㄌㄧˇ ㄘㄤˊ ㄉㄠ",
+        "baseReading": "ㄒㄧㄠˋ ㄌㄧˇ ㄘㄤˊ ㄉㄠ",
+        "textbook": {
+          "reading": "ㄒㄧㄠˋ ㄌㄧˇ ㄘㄤˊ ㄉㄠ",
+          "sourceDocumentId": "g3-115-upper-final-page-4",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄒㄧㄠˋ ㄌㄧˇ ㄘㄤˊ ㄉㄠ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=27139&la=0&powerMode=0"
+        },
+        "candidateReading": "ㄒㄧㄠˋ ㄌㄧˇ ㄘㄤˊ ㄉㄠ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；一的教材變調及辭典本調分開保存。"
+      },
+      "examples": [
+        {
+          "id": "g3-l10-04-final-batch1",
+          "text": "故事中的反派表面微笑著向人問好，心裡卻盤算如何陷害對方，真是＿＿＿＿。",
+          "answerId": "g3-l10-04",
+          "answer": "笑裡藏刀",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G3-115U-L10-04",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G3甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 3,
+              "lessonCode": "L10",
+              "batchId": "115-g3-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [],
+            "excludedOptionIds": [],
+            "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "schemaVersion": 1,
+  "kind": "idiom-gap-fill",
+  "status": "approved",
+  "sourceDescription": "媽媽本次G3甲乙本第一批教材原圖；練習僅採自編情境，原教材造句私人封存。",
+  "publicationApproval": {
+    "status": "approved",
+    "confirmedBy": "媽媽",
+    "confirmedAt": "2026-12-31",
+    "approvalScope": "release-with-ai-content-check",
+    "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+    "fullTextHumanReview": false,
+    "mobilePhysicalReview": false,
+    "additionalManualReview": "waived",
+    "source": "G3甲乙本第一批正式發布授權"
+  },
+  "lesson": {
+    "academicYear": 115,
+    "grade": 3,
+    "code": "L9",
+    "questionCount": 2,
+    "optionCount": 4,
+    "textbook": {
+      "publisher": null,
+      "volume": null,
+      "title": "阿塱壹古道",
+      "section": "甲乙本／成語小站"
+    }
+  },
+  "entries": [
+    {
+      "id": "g3-l9-01",
+      "term": "交頭接耳",
+      "definition": "形容低聲私語。",
+      "academicYear": 115,
+      "grade": 3,
+      "lesson": "L9",
+      "canonicalId": "idiom-000166",
+      "batchId": "115-g3-upper-final-batch1",
+      "sourceRecordId": "G3-115U-L09-01",
+      "sourceRowNumber": 1,
+      "anchorCharacter": "交",
+      "sourceDocumentId": "g3-115-upper-final-page-3",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g3-115-upper-final-page-3",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄐㄧㄠ ㄊㄡˊ ㄐㄧㄝ ㄦˇ",
+        "baseReading": "ㄐㄧㄠ ㄊㄡˊ ㄐㄧㄝ ㄦˇ",
+        "textbook": {
+          "reading": "ㄐㄧㄠ ㄊㄡˊ ㄐㄧㄝ ㄦˇ",
+          "sourceDocumentId": "g3-115-upper-final-page-3",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄐㄧㄠ ㄊㄡˊ ㄐㄧㄝ ㄦˇ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=22299&la=0&powerMode=0"
+        },
+        "candidateReading": "ㄐㄧㄠ ㄊㄡˊ ㄐㄧㄝ ㄦˇ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；一的教材變調及辭典本調分開保存。"
+      },
+      "examples": [
+        {
+          "id": "g3-l9-01-final-batch1",
+          "text": "老師正在上課，後排兩個同學把頭靠得很近，小聲說話，正在＿＿＿＿。",
+          "answerId": "g3-l9-01",
+          "answer": "交頭接耳",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G3-115U-L09-01",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G3甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 3,
+              "lessonCode": "L9",
+              "batchId": "115-g3-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [],
+            "excludedOptionIds": [],
+            "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g3-l9-02",
+      "term": "如影隨形",
+      "definition": "本比喻彼此間密切的因果關係。後多用來比喻緊緊跟隨，互不分離。",
+      "academicYear": 115,
+      "grade": 3,
+      "lesson": "L9",
+      "canonicalId": "idiom-000326",
+      "batchId": "115-g3-upper-final-batch1",
+      "sourceRecordId": "G3-115U-L09-02",
+      "sourceRowNumber": 2,
+      "anchorCharacter": "隨",
+      "sourceDocumentId": "g3-115-upper-final-page-3",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g3-115-upper-final-page-3",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄖㄨˊ ㄧㄥˇ ㄙㄨㄟˊ ㄒㄧㄥˊ",
+        "baseReading": "ㄖㄨˊ ㄧㄥˇ ㄙㄨㄟˊ ㄒㄧㄥˊ",
+        "textbook": {
+          "reading": "ㄖㄨˊ ㄧㄥˇ ㄙㄨㄟˊ ㄒㄧㄥˊ",
+          "sourceDocumentId": "g3-115-upper-final-page-3",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄖㄨˊ ㄧㄥˇ ㄙㄨㄟˊ ㄒㄧㄥˊ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=36362&la=0&powerMode=0"
+        },
+        "candidateReading": "ㄖㄨˊ ㄧㄥˇ ㄙㄨㄟˊ ㄒㄧㄥˊ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；一的教材變調及辭典本調分開保存。"
+      },
+      "examples": [
+        {
+          "id": "g3-l9-02-final-batch1",
+          "text": "小鴨緊緊跟在鴨媽媽身後，不管牠走到哪裡，都＿＿＿＿。",
+          "answerId": "g3-l9-02",
+          "answer": "如影隨形",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G3-115U-L09-02",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G3甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 3,
+              "lessonCode": "L9",
+              "batchId": "115-g3-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [
+              "相敬如賓"
+            ],
+            "excludedOptionIds": [
+              "idiom-000172"
+            ],
+            "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g3-l9-03",
+      "term": "夜以繼日",
+      "definition": "以夜晚接續白天，晝夜都不歇息。亦用來形容工作勤奮，日夜不停。",
+      "academicYear": 115,
+      "grade": 3,
+      "lesson": "L9",
+      "canonicalId": "idiom-000327",
+      "batchId": "115-g3-upper-final-batch1",
+      "sourceRecordId": "G3-115U-L09-03",
+      "sourceRowNumber": 3,
+      "anchorCharacter": "繼",
+      "sourceDocumentId": "g3-115-upper-final-page-3",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g3-115-upper-final-page-3",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄧㄝˋ ㄧˇ ㄐㄧˋ ㄖˋ",
+        "baseReading": "ㄧㄝˋ ㄧˇ ㄐㄧˋ ㄖˋ",
+        "textbook": {
+          "reading": "ㄧㄝˋ ㄧˇ ㄐㄧˋ ㄖˋ",
+          "sourceDocumentId": "g3-115-upper-final-page-3",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄧㄝˋ ㄧˇ ㄐㄧˋ ㄖˋ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=40945&la=0&powerMode=0"
+        },
+        "candidateReading": "ㄧㄝˋ ㄧˇ ㄐㄧˋ ㄖˋ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；一的教材變調及辭典本調分開保存。"
+      },
+      "examples": [
+        {
+          "id": "g3-l9-03-final-batch1",
+          "text": "救援隊輪班工作，從白天到深夜仍不停歇，＿＿＿＿地清理道路。",
+          "answerId": "g3-l9-03",
+          "answer": "夜以繼日",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G3-115U-L09-03",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G3甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 3,
+              "lessonCode": "L9",
+              "batchId": "115-g3-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [],
+            "excludedOptionIds": [],
+            "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g3-l9-04",
+      "term": "隔岸觀火",
+      "definition": "在河水對岸看火災。比喻事不干己，袖手旁觀，漠不關心。",
+      "academicYear": 115,
+      "grade": 3,
+      "lesson": "L9",
+      "canonicalId": "idiom-000328",
+      "batchId": "115-g3-upper-final-batch1",
+      "sourceRecordId": "G3-115U-L09-04",
+      "sourceRowNumber": 4,
+      "anchorCharacter": "岸",
+      "sourceDocumentId": "g3-115-upper-final-page-3",
+      "definitionKind": "textbook-verbatim",
+      "definitionSource": "g3-115-upper-final-page-3",
+      "textbookSource": "甲乙本／成語小站",
+      "textbookVolume": null,
+      "review": {
+        "status": "approved",
+        "confirmedBy": "媽媽",
+        "confirmedAt": "2026-12-31",
+        "approvalScope": "release-with-ai-content-check",
+        "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+        "fullTextHumanReview": false,
+        "mobilePhysicalReview": false,
+        "additionalManualReview": "waived",
+        "source": "G3甲乙本第一批正式發布授權"
+      },
+      "sourceReview": {
+        "status": "ai-verified-against-image",
+        "humanFullTextReview": false
+      },
+      "pronunciation": {
+        "reading": "ㄍㄜˊ ㄢˋ ㄍㄨㄢ ㄏㄨㄛˇ",
+        "baseReading": "ㄍㄜˊ ㄢˋ ㄍㄨㄢ ㄏㄨㄛˇ",
+        "textbook": {
+          "reading": "ㄍㄜˊ ㄢˋ ㄍㄨㄢ ㄏㄨㄛˇ",
+          "sourceDocumentId": "g3-115-upper-final-page-3",
+          "status": "ai-read-from-provided-image"
+        },
+        "official": {
+          "dictionary": "國語辭典簡編本",
+          "reading": "ㄍㄜˊ ㄢˋ ㄍㄨㄢ ㄏㄨㄛˇ",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=15920&la=0&powerMode=0"
+        },
+        "candidateReading": "ㄍㄜˊ ㄢˋ ㄍㄨㄢ ㄏㄨㄛˇ",
+        "status": "verified-against-textbook-and-official",
+        "selectionBasis": "教材優先；一的教材變調及辭典本調分開保存。"
+      },
+      "examples": [
+        {
+          "id": "g3-l9-04-final-batch1",
+          "text": "同學遇到困難需要幫忙，我們應伸出援手，而不是＿＿＿＿，假裝與自己無關。",
+          "answerId": "g3-l9-04",
+          "answer": "隔岸觀火",
+          "source": "姐姐自編情境，非教材造句",
+          "sourceRecordId": "G3-115U-L09-04",
+          "review": {
+            "status": "approved",
+            "confirmedBy": "媽媽",
+            "confirmedAt": "2026-12-31",
+            "approvalScope": "release-with-ai-content-check",
+            "label": "依總控室快速發布授權採用AI終核成果；全文人工複核及手機實機未執行",
+            "fullTextHumanReview": false,
+            "mobilePhysicalReview": false,
+            "additionalManualReview": "waived",
+            "source": "G3甲乙本第一批正式發布授權"
+          },
+          "applicability": [
+            {
+              "academicYear": 115,
+              "grade": 3,
+              "lessonCode": "L9",
+              "batchId": "115-g3-upper-final-batch1"
+            }
+          ],
+          "semanticReview": {
+            "status": "ai-reviewed",
+            "excludedOptionTerms": [
+              "幸災樂禍"
+            ],
+            "excludedOptionIds": [
+              "idiom-000176"
+            ],
+            "note": "單課四選項逐句檢查；跨課易混語意依既有排歧功能分開出現。"
+          }
+        }
+      ]
+    }
+  ]
+}
